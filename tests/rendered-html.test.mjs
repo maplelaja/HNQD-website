@@ -1,0 +1,121 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+
+const routes = [
+  "/",
+  "/about",
+  "/services",
+  "/team",
+  "/professionals/feng-liu",
+  "/insights",
+  "/insights/vietnam-market-entry-decision-sequence",
+  "/insights/vietnam-data-compliance",
+  "/contact",
+];
+
+let workerPromise;
+
+async function getWorker() {
+  if (!workerPromise) {
+    const workerUrl = new URL("../dist/server/index.js", import.meta.url);
+    workerUrl.searchParams.set("test", `${process.pid}-${Date.now()}`);
+    workerPromise = import(workerUrl.href).then((module) => module.default);
+  }
+  return workerPromise;
+}
+
+async function render(path = "/") {
+  const worker = await getWorker();
+  return worker.fetch(
+    new Request(`https://hnqd-vietnam.test${path}`, {
+      headers: {
+        accept: "text/html",
+        host: "hnqd-vietnam.test",
+        "x-forwarded-host": "hnqd-vietnam.test",
+        "x-forwarded-proto": "https",
+      },
+    }),
+    {
+      ASSETS: {
+        fetch: async () => new Response("Not found", { status: 404 }),
+      },
+    },
+    {
+      waitUntil() {},
+      passThroughOnException() {},
+    },
+  );
+}
+
+test("renders every public HTML route", async () => {
+  for (const route of routes) {
+    const response = await render(route);
+    assert.equal(response.status, 200, route);
+    assert.match(
+      response.headers.get("content-type") ?? "",
+      /^text\/html\b/i,
+      route,
+    );
+
+    const html = await response.text();
+    assert.match(html, /<html[^>]*lang="zh-CN"/i, route);
+    assert.match(html, /<title>.+?<\/title>/i, route);
+    assert.match(html, /<h1[\s>]/i, route);
+    assert.doesNotMatch(html, /codex-preview|Your site is taking shape/i, route);
+  }
+});
+
+test("homepage contains the finished brand, navigation, and social metadata", async () => {
+  const response = await render("/");
+  const html = await response.text();
+
+  assert.match(html, /越南和义观达律师事务所/);
+  assert.match(html, /在越南，[\s\S]*把复杂问题变成/);
+  assert.match(html, /专业服务/);
+  assert.match(html, /刘锋律师/);
+  assert.match(html, /预约事项研判/);
+  assert.match(html, /property="og:image"/);
+  assert.match(html, /https:\/\/hnqd-vietnam\.test\/og\.png/);
+  assert.match(html, /application\/ld\+json/);
+});
+
+test("content pages expose GEO and accessibility basics", async () => {
+  for (const route of [
+    "/",
+    "/about",
+    "/professionals/feng-liu",
+    "/insights/vietnam-market-entry-decision-sequence",
+    "/insights/vietnam-data-compliance",
+  ]) {
+    const response = await render(route);
+    const html = await response.text();
+    const images = [...html.matchAll(/<img\b[^>]*>/gi)].map((match) => match[0]);
+
+    for (const image of images) {
+      assert.match(image, /\balt="[^"]+"/i, `${route}: ${image}`);
+    }
+
+    assert.match(html, /<meta name="description" content="[^"]+"/i, route);
+  }
+
+  const person = await (await render("/professionals/feng-liu")).text();
+  assert.match(person, /"alternateName":\["刘锋","Franc Liu"\]/);
+
+  const article = await (
+    await render("/insights/vietnam-data-compliance")
+  ).text();
+  assert.match(article, /"@type":"Article"/);
+  assert.match(article, /最后核验/);
+});
+
+test("robots and sitemap routes are available", async () => {
+  const robots = await render("/robots.txt");
+  assert.equal(robots.status, 200);
+  assert.match(await robots.text(), /OAI-SearchBot/);
+
+  const sitemap = await render("/sitemap.xml");
+  assert.equal(sitemap.status, 200);
+  const xml = await sitemap.text();
+  assert.match(xml, /\/professionals\/feng-liu/);
+  assert.match(xml, /\/insights\/vietnam-data-compliance/);
+});

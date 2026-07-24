@@ -1,0 +1,57 @@
+import Link from "next/link";
+import { primaryNav, site } from "@/lib/site";
+
+export function SiteHeader() {
+  return (
+    <>
+      <div className="legal-strip">
+        <div className="container legal-strip__inner">
+          <span>{site.vietnameseName}</span>
+          <span className="legal-strip__meta">HANOI · VIETNAM</span>
+        </div>
+      </div>
+      <header className="site-header">
+        <div className="container site-header__inner">
+          <Link className="brand" href="/" aria-label="返回越南和义观达律师事务所首页">
+            <span className="brand__mark">和</span>
+            <span className="brand__type">
+              <strong>越南和义观达</strong>
+              <small>HNQD VIETNAM LAW FIRM</small>
+            </span>
+          </Link>
+
+          <nav className="desktop-nav" aria-label="主导航">
+            {primaryNav.map((item) => (
+              <Link href={item.href} key={item.href}>
+                {item.label}
+              </Link>
+            ))}
+          </nav>
+
+          <Link className="button button--small button--dark header-cta" href="/contact">
+            预约事项研判
+          </Link>
+
+          <details className="mobile-menu">
+            <summary aria-label="打开导航">
+              <span />
+              <span />
+              <span />
+            </summary>
+            <nav aria-label="移动端导航">
+              {primaryNav.map((item) => (
+                <Link href={item.href} key={item.href}>
+                  {item.label}
+                </Link>
+              ))}
+              <Link className="button button--dark" href="/contact">
+                预约事项研判
+              </Link>
+            </nav>
+          </details>
+        </div>
+      </header>
+    </>
+  );
+}
+
