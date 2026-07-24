@@ -13,19 +13,22 @@ const people = [
     initials: "陈",
     name: "陈金林律师",
     role: "主任 · 高级合伙人",
-    bio: "持中国、越南律师执业资质，可使用中文、越南语工作。自2019年起持续深耕越南市场，主要从事中越跨境投资、劳动与人力资源、商业秘密、建设工程及争议解决。",
+    bio: "持中国、越南律师执业资质，可使用中文、越南语工作。自2019年起持续深耕越南市场，主要从事中越跨境投资、劳动与人力资源、商业秘密、建设工程及争议解决，是中文专业内容与在地服务的主要负责人。",
+    portrait: "/images/chen-jinlin-portrait.webp",
+    href: "/professionals/chen-jinlin",
   },
   {
     initials: "张",
     name: "张建立律师",
     role: "高级合伙人",
-    bio: "持中国、越南律师执业资质，拥有长期跨境投资并购、境内外投融资、收购重组与复杂商事争议经验，关注公司治理和交易结构的系统性风险。",
+    bio: "持中国、越南律师执业资质，拥有二十余年中国律师执业经验及美国学习经历，重点处理跨境投资并购、境内外投融资、重组、治理和复杂商事争议。主要承担中国端交易结构与重大项目协同，不以常驻越南为定位。",
+    href: "/professionals/zhang-jianli",
   },
   {
     initials: "刘",
     name: "刘锋律师",
-    role: "合伙人",
-    bio: "跨境律师、前CFO/COO及PE/VC专业人士，同时具备美国注册会计师和中国税务师背景。聚焦股权与交易架构、投融资、并购、跨境财税、治理与内控。",
+    role: "跨境业务合伙人",
+    bio: "跨境律师、前CFO/COO及PE/VC专业人士，同时具备美国注册会计师和中国税务师背景。其中国律师执业机构为上海瀛东律师事务所；在越南和义观达参与跨境业务、英文内容与越南语专业传播。",
     portrait: "/images/liufeng-portrait.webp",
     href: "/professionals/feng-liu",
   },
@@ -37,7 +40,7 @@ export default function TeamPage() {
       <PageHero
         eyebrow="PROFESSIONAL TEAM"
         title="理解中国企业，也理解越南如何真正运行。"
-        lead="中方律师与越南律师共同工作。团队既关注法域和程序，也关注交易、财务、税务、人员与运营结果。具体项目团队将根据事项范围和依法执业要求确定。"
+        lead="中文服务与专业传播由长期在越南工作的陈金林律师重点负责；张建立律师主要提供中国端交易与复杂项目协同；刘锋律师侧重英文沟通、财务资本和企业经营视角。具体项目团队根据事项范围、所在法域与依法执业要求确定。"
       />
       <section className="content-section">
         <div className="container team-grid">
@@ -90,4 +93,3 @@ export default function TeamPage() {
     </>
   );
 }
-

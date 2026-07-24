@@ -15,10 +15,14 @@ export const site = {
 export const primaryNav = [
   { href: "/about", label: "关于我们" },
   { href: "/services", label: "专业服务" },
-  { href: "/team", label: "专业团队" },
-  { href: "/professionals/feng-liu", label: "刘锋律师" },
+  { href: "/team", label: "专业人士" },
   { href: "/insights", label: "洞察" },
   { href: "/contact", label: "联系" },
+];
+
+export const languageNav = [
+  { href: "/", label: "中", longLabel: "中文" },
+  { href: "/vi", label: "VI", longLabel: "Tiếng Việt" },
 ];
 
 export const serviceStages = [
@@ -55,4 +59,3 @@ export const serviceStages = [
     items: ["并购与交易架构", "融资、担保与债务重组", "商务谈判与争议解决", "清算、撤资与经营终止"],
   },
 ];
-

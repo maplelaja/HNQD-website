@@ -7,7 +7,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about",
     "/services",
     "/team",
+    "/professionals/chen-jinlin",
+    "/professionals/zhang-jianli",
     "/professionals/feng-liu",
+    "/vi",
+    "/vi/chuyen-gia/chen-jinlin",
+    "/vi/chuyen-gia/feng-liu",
     "/insights",
     "/insights/vietnam-market-entry-decision-sequence",
     "/insights/vietnam-data-compliance",
@@ -18,6 +23,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}${route}`,
     lastModified: new Date("2026-07-24"),
     changeFrequency: route.startsWith("/insights") ? "monthly" : "quarterly",
-    priority: route === "" ? 1 : route === "/contact" ? 0.8 : 0.7,
+    priority:
+      route === ""
+        ? 1
+        : ["/professionals/chen-jinlin", "/vi"].includes(route)
+          ? 0.9
+          : route === "/contact"
+            ? 0.8
+            : 0.7,
   }));
 }

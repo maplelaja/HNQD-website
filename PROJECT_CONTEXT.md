@@ -4,8 +4,9 @@
 
 - Project: HNQD Vietnam law firm website
 - Primary audience: Chinese enterprise decision-makers, management teams, CFOs, legal teams, Chinese law firms and international referral partners
-- Primary language for version 1: Simplified Chinese
-- Future languages: English and professionally reviewed Vietnamese
+- Primary language: Simplified Chinese
+- Core language routes: Simplified Chinese and Vietnamese (Vietnamese requires professional review before publication)
+- English firm pages are deferred; Feng Liu's English profile and English GEO content belong to his later personal-brand project
 
 ## Positioning
 
@@ -22,12 +23,35 @@ Primary message:
 3. Law, finance, tax, transactions and operations perspective
 4. Vietnam-centered Southeast Asia professional network
 
+## Professional visibility by language
+
+- Chinese: Chen Jinlin is the primary professional voice; Jianli Zhang receives selective visibility for transactions and China-side coordination; Feng Liu receives lower visibility.
+- Vietnamese: Chen Jinlin and Feng Liu receive balanced visibility.
+
+## Chen Jinlin entity
+
+- Chinese name: 陈金林
+- Main English professional name: Jinlin Chen / Chen Jinlin
+- Role: Director and Senior Partner of HNQD Vietnam
+- Positioning: Vietnam-based China–Vietnam lawyer focused on investment, employment, trade secrets, construction and disputes
+- Detailed roles and professional appointments require documentary verification before publication
+
+## Jianli Zhang entity
+
+- Chinese name: 张建立
+- Main English professional name: Jianli Zhang / Zhang Jianli
+- Positioning: senior China-side transaction and complex-project counsel
+- Not positioned as resident in Vietnam
+
 ## Feng Liu entity
 
 - Chinese name: 刘锋
 - Main English professional name: Feng Liu
 - Published author name: Franc Liu
 - Positioning: cross-border lawyer with CFO/COO, PE/VC, finance, tax and AI perspective
+- China practice institution: Shanghai Yingdong Law Firm
+- Affiliation: HNQD Vietnam cross-border business partner
+- Does not practise at Ningbo HNQD Law Firm
 - Institution and license relationships must be stated separately and verified before public release
 
 ## Content safety
@@ -36,4 +60,3 @@ Primary message:
 - Do not publish commercial terms or client confidential information.
 - Legal and tax content must show jurisdiction, audience, verification date and boundaries.
 - Vietnamese language content requires professional review.
-

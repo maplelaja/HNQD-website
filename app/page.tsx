@@ -202,30 +202,38 @@ export default function Home() {
         <div className="container personal-feature__grid">
           <div className="portrait-frame">
             <img
-              src="/images/liufeng-portrait.webp"
-              alt="越南和义观达律师事务所合伙人刘锋律师"
+              src="/images/chen-jinlin-portrait.webp"
+              alt="越南和义观达律师事务所主任陈金林律师"
             />
             <div>
-              <span>FENG LIU</span>
-              <span>刘锋律师</span>
+              <span>JINLIN CHEN</span>
+              <span>陈金林律师</span>
             </div>
           </div>
           <div>
-            <p className="eyebrow eyebrow--light">LAW · FINANCE · CAPITAL · OPERATIONS</p>
-            <h2>懂经营、财务与资本的越南跨境律师</h2>
+            <p className="eyebrow eyebrow--light">VIETNAM-BASED · BILINGUAL · CROSS-BORDER</p>
+            <h2>长期在越南工作的中越跨境律师</h2>
             <p className="feature-lead">
-              刘锋律师将PE/VC、十五年CFO/COO经历以及中越法律、财税和国际教育背景带入跨境项目，帮助董事会把专业意见转化为经营动作。
+              陈金林律师担任越南和义观达主任、高级合伙人，具备中国与越南律师资格，可使用中文和越南语工作。自2019年起持续深耕越南，重点处理投资落地、劳动人事、商业秘密、建设工程与争议解决。
             </p>
             <div className="credential-line">
-              <span>跨境律师</span>
-              <span>前CFO/COO</span>
-              <span>PE/VC经历</span>
-              <span>美国注册会计师</span>
-              <span>中国税务师</span>
+              <span>事务所主任</span>
+              <span>中越律师资格</span>
+              <span>中文与越南语工作</span>
+              <span>自2019年深耕越南</span>
+              <span>仲裁与争议解决</span>
             </div>
-            <Link className="button button--outline-light" href="/professionals/feng-liu">
-              了解刘锋律师 <span aria-hidden="true">→</span>
+            <Link className="button button--outline-light" href="/professionals/chen-jinlin">
+              了解陈金林律师 <span aria-hidden="true">→</span>
             </Link>
+            <div className="feature-secondary">
+              <Link href="/professionals/zhang-jianli">
+                张建立律师 · 中国端交易与复杂项目协同
+              </Link>
+              <Link href="/professionals/feng-liu">
+                刘锋律师 · 财务、资本与企业经营视角
+              </Link>
+            </div>
           </div>
         </div>
       </section>

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { primaryNav, site } from "@/lib/site";
+import { languageNav, primaryNav, site } from "@/lib/site";
 
 export function SiteHeader() {
   return (
@@ -28,6 +28,14 @@ export function SiteHeader() {
             ))}
           </nav>
 
+          <nav className="language-nav" aria-label="语言选择">
+            {languageNav.map((item) => (
+              <Link href={item.href} key={item.href} title={item.longLabel}>
+                {item.label}
+              </Link>
+            ))}
+          </nav>
+
           <Link className="button button--small button--dark header-cta" href="/contact">
             预约事项研判
           </Link>
@@ -44,6 +52,13 @@ export function SiteHeader() {
                   {item.label}
                 </Link>
               ))}
+              <div className="mobile-language-nav" aria-label="语言选择">
+                {languageNav.map((item) => (
+                  <Link href={item.href} key={item.href}>
+                    {item.longLabel}
+                  </Link>
+                ))}
+              </div>
               <Link className="button button--dark" href="/contact">
                 预约事项研判
               </Link>
@@ -54,4 +69,3 @@ export function SiteHeader() {
     </>
   );
 }
-

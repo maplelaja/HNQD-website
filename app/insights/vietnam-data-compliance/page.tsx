@@ -26,7 +26,7 @@ export default function DataComplianceArticle() {
     <>
       <JsonLd data={article} />
       <PageHero
-        eyebrow="刘锋律师越南数据法观察"
+        eyebrow="HNQD越南数据法观察"
         title="越南数据项目为什么必须从业务场景出发"
         lead="合规清单不能替代数据地图。先理解员工、消费者、供应商、系统与跨境链条，再确定责任、规则和文件。"
         meta="作者：越南和义观达律师事务所 · 发布及核验：2026年7月24日"
@@ -95,4 +95,3 @@ export default function DataComplianceArticle() {
     </>
   );
 }
-

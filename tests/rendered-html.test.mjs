@@ -6,7 +6,12 @@ const routes = [
   "/about",
   "/services",
   "/team",
+  "/professionals/chen-jinlin",
+  "/professionals/zhang-jianli",
   "/professionals/feng-liu",
+  "/vi",
+  "/vi/chuyen-gia/chen-jinlin",
+  "/vi/chuyen-gia/feng-liu",
   "/insights",
   "/insights/vietnam-market-entry-decision-sequence",
   "/insights/vietnam-data-compliance",
@@ -72,7 +77,7 @@ test("homepage contains the finished brand, navigation, and social metadata", as
   assert.match(html, /越南和义观达律师事务所/);
   assert.match(html, /在越南，[\s\S]*把复杂问题变成/);
   assert.match(html, /专业服务/);
-  assert.match(html, /刘锋律师/);
+  assert.match(html, /陈金林律师/);
   assert.match(html, /预约事项研判/);
   assert.match(html, /property="og:image"/);
   assert.match(html, /https:\/\/hnqd-vietnam\.test\/og\.png/);
@@ -83,7 +88,10 @@ test("content pages expose GEO and accessibility basics", async () => {
   for (const route of [
     "/",
     "/about",
+    "/professionals/chen-jinlin",
+    "/professionals/zhang-jianli",
     "/professionals/feng-liu",
+    "/vi",
     "/insights/vietnam-market-entry-decision-sequence",
     "/insights/vietnam-data-compliance",
   ]) {
@@ -100,6 +108,16 @@ test("content pages expose GEO and accessibility basics", async () => {
 
   const person = await (await render("/professionals/feng-liu")).text();
   assert.match(person, /"alternateName":\["刘锋","Franc Liu"\]/);
+  assert.match(person, /上海瀛东律师事务所/);
+  assert.match(person, /"affiliation":\{"@type":"LegalService","@id":"\/#organization"/);
+
+  const chen = await (await render("/professionals/chen-jinlin")).text();
+  assert.match(chen, /"alternateName":\["陈金林","Chen Jinlin"\]/);
+  assert.match(chen, /中文和越南语/);
+
+  const vietnamese = await (await render("/vi")).text();
+  assert.match(vietnamese, /Chen Jinlin/);
+  assert.match(vietnamese, /Feng Liu/);
 
   const article = await (
     await render("/insights/vietnam-data-compliance")
@@ -116,6 +134,15 @@ test("robots and sitemap routes are available", async () => {
   const sitemap = await render("/sitemap.xml");
   assert.equal(sitemap.status, 200);
   const xml = await sitemap.text();
+  assert.match(xml, /\/professionals\/chen-jinlin/);
+  assert.match(xml, /\/professionals\/zhang-jianli/);
   assert.match(xml, /\/professionals\/feng-liu/);
+  assert.match(xml, /\/vi\/chuyen-gia\/chen-jinlin/);
   assert.match(xml, /\/insights\/vietnam-data-compliance/);
+  assert.doesNotMatch(xml, /\/en(?:\/|<)/);
+});
+
+test("English firm routes remain deferred", async () => {
+  assert.equal((await render("/en")).status, 404);
+  assert.equal((await render("/en/professionals/feng-liu")).status, 404);
 });

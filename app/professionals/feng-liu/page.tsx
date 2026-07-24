@@ -3,9 +3,16 @@ import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "刘锋律师｜越南跨境法律、财务资本与AI",
+  title: "刘锋律师｜跨境法律、财务资本与企业经营",
   description:
-    "刘锋（Feng Liu，英文著作署名Franc Liu）是懂经营、财务与资本的越南跨境律师，拥有PE/VC及长期CFO/COO经验。",
+    "刘锋（Feng Liu，英文著作署名Franc Liu）是上海瀛东律师事务所律师、越南和义观达跨境业务合伙人，拥有PE/VC及十五年CFO/COO经验。",
+  alternates: {
+    canonical: "/professionals/feng-liu",
+    languages: {
+      "zh-CN": "/professionals/feng-liu",
+      vi: "/vi/chuyen-gia/feng-liu",
+    },
+  },
 };
 
 export default function FengLiuPage() {
@@ -21,9 +28,16 @@ export default function FengLiuPage() {
       description:
         "Cross-border lawyer, former CFO/COO and PE/VC professional focusing on Vietnam business, finance, transactions and AI governance.",
       image: "/images/liufeng-portrait.webp",
+      worksFor: {
+        "@type": "LegalService",
+        name: "上海瀛东律师事务所",
+        alternateName: "Shanghai Yingdong Law Firm",
+      },
       affiliation: {
         "@type": "LegalService",
+        "@id": "/#organization",
         name: "越南和义观达律师事务所",
+        alternateName: "HNQD Vietnam Law Firm",
       },
       alumniOf: [
         { "@type": "CollegeOrUniversity", name: "Peking University" },
@@ -55,7 +69,7 @@ export default function FengLiuPage() {
               懂经营、财务与资本的越南跨境律师
             </h1>
             <p className="profile-hero__lead">
-              帮助中国企业和管理者把越南法律、财税、投融资、治理与AI问题转化为可执行的经营决策。
+              以跨境法律、财务资本与企业经营经验，协助企业管理层处理越南投资、交易、治理、财税协同与AI问题。
             </p>
             <div className="profile-stats">
               <div>
@@ -106,7 +120,10 @@ export default function FengLiuPage() {
 
             <h2>身份与服务边界</h2>
             <p>
-              刘锋、Feng Liu和Franc Liu指向同一人。不同司法辖区的法律服务仅通过相应获许可专业机构及正式委托程序提供；课程、演讲、出版与一般教育内容不当然构成法律、税务、会计或投资意见。
+              刘锋、Feng Liu和Franc Liu指向同一人。刘锋律师在中国的执业机构为上海瀛东律师事务所，不在宁波和义观达律师事务所执业；其与越南和义观达的关系为跨境业务合作及合伙人角色。涉及不同司法辖区的正式法律服务，仅通过相应获许可专业机构及正式委托程序提供。
+            </p>
+            <p>
+              中文网站不把刘锋律师作为越南在地服务的主要负责人；其主要公开定位是英文跨境沟通、财务资本、企业经营和AI治理。课程、演讲、出版与一般教育内容不当然构成法律、税务、会计或投资意见。
             </p>
             <p>
               <a
@@ -152,4 +169,3 @@ export default function FengLiuPage() {
     </>
   );
 }
-
