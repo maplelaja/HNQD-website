@@ -129,11 +129,18 @@ test("content pages expose GEO and accessibility basics", async () => {
 test("robots and sitemap routes are available", async () => {
   const robots = await render("/robots.txt");
   assert.equal(robots.status, 200);
-  assert.match(await robots.text(), /OAI-SearchBot/);
+  const robotsText = await robots.text();
+  assert.match(robotsText, /OAI-SearchBot/);
+  assert.match(
+    robotsText,
+    /https:\/\/vn-law-firm\.hnqd\.workers\.dev\/sitemap\.xml/,
+  );
 
   const sitemap = await render("/sitemap.xml");
   assert.equal(sitemap.status, 200);
   const xml = await sitemap.text();
+  assert.match(xml, /https:\/\/vn-law-firm\.hnqd\.workers\.dev/);
+  assert.doesNotMatch(xml, /localhost/);
   assert.match(xml, /\/professionals\/chen-jinlin/);
   assert.match(xml, /\/professionals\/zhang-jianli/);
   assert.match(xml, /\/professionals\/feng-liu/);

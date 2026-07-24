@@ -47,6 +47,20 @@ npx vinext build
 node --test tests/rendered-html.test.mjs
 ```
 
-## 上线前
+## 公网部署
+
+当前Cloudflare Workers公开地址：
+
+<https://vn-law-firm.hnqd.workers.dev>
+
+部署命令：
+
+```powershell
+npm run deploy:cloudflare
+```
+
+`SITE_URL`已配置为上述生产地址，`robots.txt`与`sitemap.xml`会输出该正式基址。
+
+## 后续上线事项
 
 请先完成[部署与上线指南](./DEPLOYMENT_GUIDE_zh-CN.md)中的事实核验、越南语复核、域名、隐私及搜索平台配置。

@@ -1,7 +1,8 @@
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.SITE_URL || "http://localhost:3000";
+  const baseUrl =
+    process.env.SITE_URL || "https://vn-law-firm.hnqd.workers.dev";
   const routes = [
     "",
     "/about",
