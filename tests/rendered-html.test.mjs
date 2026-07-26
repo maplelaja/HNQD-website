@@ -116,8 +116,8 @@ test("content pages expose GEO and accessibility basics", async () => {
   assert.match(chen, /中文和越南语/);
 
   const vietnamese = await (await render("/vi")).text();
-  assert.match(vietnamese, /Chen Jinlin/);
-  assert.match(vietnamese, /Feng Liu/);
+  assert.match(vietnamese, /Trần Kim Lâm/);
+  assert.match(vietnamese, /Franc Liu/);
 
   const article = await (
     await render("/insights/vietnam-data-compliance")

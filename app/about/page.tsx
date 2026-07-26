@@ -40,6 +40,23 @@ export default function AboutPage() {
         meta="资料最后更新：2026年7月"
       />
 
+      <section className="content-section content-section--sand">
+        <div className="container content-grid">
+          <aside className="content-grid__aside">
+            <p className="eyebrow">WHY VIETNAM</p>
+            <h2>越南不仅是经营所在地，也是区域连接点</h2>
+          </aside>
+          <div className="content-grid__body">
+            <p>
+              越南的价值，不应仅被概括为土地、劳动力或人口红利。它位于东盟关键位置，与中国经贸联系紧密，并通过区域和双边经贸安排连接主要市场。对跨境投资者而言，越南既是经营所在地，也是供应链、贸易和资本流动的重要连接点。
+            </p>
+            <p>
+              因此，我们关注的不只是企业设立或单一交易，而是中国企业在跨境分工、供应链协同、投资合作与长期经营中的法律、合规和商业需求。涉及法规、政策、数据或市场事实的具体表述，应以发布时可核验的权威资料为准。
+            </p>
+          </div>
+        </div>
+      </section>
+
       <section className="content-section">
         <div className="container content-grid">
           <aside className="content-grid__aside">
@@ -52,6 +69,9 @@ export default function AboutPage() {
             </p>
             <p>
               越南和义观达由中国律师与越南律师组成服务团队。中方律师负责理解中国企业的决策方式、项目目标与中文沟通；越南律师负责越南法核验、越文文件、本地程序以及依法应由越南律师办理的事项。
+            </p>
+            <p>
+              跨境经营的基础不仅是商业机会，更是对规则的理解、设计与执行。我们从客户的具体业务目标出发，兼顾法律、商业、财税及执行层面的协调，协助识别风险、搭建路径并推动方案落地；在客户需要时，也协助组织与协调相应的越南专业服务资源。
             </p>
 
             <div className="fact-grid">

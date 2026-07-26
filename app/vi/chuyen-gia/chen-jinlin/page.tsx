@@ -4,10 +4,10 @@ import { JsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Luật sư Chen Jinlin | Đầu tư, lao động và tranh chấp tại Việt Nam",
+    absolute: "Luật sư Trần Kim Lâm | Đầu tư, lao động và tranh chấp tại Việt Nam",
   },
   description:
-    "Luật sư Chen Jinlin là Giám đốc, thành viên hợp danh cấp cao của HNQD Việt Nam, có năng lực làm việc bằng tiếng Trung và tiếng Việt, tập trung vào đầu tư, lao động, bí mật kinh doanh, xây dựng và tranh chấp.",
+    "Luật sư Trần Kim Lâm là Giám đốc, thành viên hợp danh cấp cao của HNQD Việt Nam, có năng lực làm việc bằng tiếng Trung và tiếng Việt, tập trung vào đầu tư, lao động, bí mật kinh doanh, xây dựng và tranh chấp.",
   alternates: {
     canonical: "/vi/chuyen-gia/chen-jinlin",
     languages: {
@@ -25,7 +25,7 @@ export default function ChenJinlinVietnamesePage() {
     mainEntity: {
       "@type": "Person",
       "@id": "/professionals/chen-jinlin/#person",
-      name: "Jinlin Chen",
+      name: "Trần Kim Lâm",
       alternateName: ["陈金林", "Chen Jinlin"],
       image: "/images/chen-jinlin-portrait.webp",
       worksFor: {
@@ -41,12 +41,12 @@ export default function ChenJinlinVietnamesePage() {
       <JsonLd data={schema} />
       <section className="profile-hero">
         <div className="container profile-hero__grid">
-          <img src="/images/chen-jinlin-portrait.webp" alt="Luật sư Chen Jinlin" />
+          <img src="/images/chen-jinlin-portrait.webp" alt="Luật sư Trần Kim Lâm" />
           <div>
-            <p className="eyebrow eyebrow--light">CHEN JINLIN · 陈金林</p>
+            <p className="eyebrow eyebrow--light">TRẦN KIM LÂM · 陈金林</p>
             <h1>
               <span>GIÁM ĐỐC · THÀNH VIÊN HỢP DANH CẤP CAO</span>
-              Luật sư Chen Jinlin
+              Luật sư Trần Kim Lâm
             </h1>
             <p className="profile-hero__lead">
               Luật sư xuyên biên giới Trung Quốc – Việt Nam, làm việc thường xuyên tại Việt Nam và có khả năng trao đổi trực tiếp bằng tiếng Trung và tiếng Việt.
@@ -62,7 +62,7 @@ export default function ChenJinlinVietnamesePage() {
           </aside>
           <div className="content-grid__body">
             <p>
-              Luật sư Chen Jinlin bắt đầu hành nghề độc lập từ năm 2008 và tập trung nghiên cứu, làm việc với thị trường Việt Nam từ năm 2019. Kinh nghiệm của ông bao gồm đầu tư Trung Quốc – Việt Nam, lao động và nhân sự, bí mật kinh doanh, quản trị hành vi nội bộ, dự án xây dựng và giải quyết tranh chấp.
+              Luật sư Trần Kim Lâm bắt đầu hành nghề độc lập từ năm 2008 và tập trung nghiên cứu, làm việc với thị trường Việt Nam từ năm 2019. Kinh nghiệm của ông bao gồm đầu tư Trung Quốc – Việt Nam, lao động và nhân sự, bí mật kinh doanh, quản trị hành vi nội bộ, dự án xây dựng và giải quyết tranh chấp.
             </p>
             <ul>
               <li>Đầu tư, thành lập và vận hành doanh nghiệp tại Việt Nam;</li>

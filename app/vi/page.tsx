@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     absolute: "HNQD Việt Nam | Dịch vụ pháp lý xuyên biên giới tại Việt Nam",
   },
   description:
-    "Công ty Luật TNHH Hòa Nghĩa Quan Đạt Việt Nam hỗ trợ doanh nghiệp đầu tư, giao dịch, quản trị, lao động, dữ liệu và giải quyết tranh chấp tại Việt Nam. Nội dung tiếng Việt giới thiệu cân bằng luật sư Chen Jinlin và Feng Liu.",
+    "Công ty Luật TNHH Hòa Nghĩa Quan Đạt Việt Nam hỗ trợ doanh nghiệp đầu tư, giao dịch, quản trị, lao động, dữ liệu và giải quyết tranh chấp tại Việt Nam. Nội dung tiếng Việt giới thiệu luật sư Trần Kim Lâm và Franc Liu.",
   alternates: {
     canonical: "/vi",
     languages: {
@@ -48,15 +48,15 @@ export default function VietnameseHomePage() {
           </div>
           <div className="language-person-pair">
             <article>
-              <img src="/images/chen-jinlin-portrait.webp" alt="Luật sư Chen Jinlin" />
+              <img src="/images/chen-jinlin-portrait.webp" alt="Luật sư Trần Kim Lâm" />
               <p>LUẬT SƯ LÀM VIỆC THƯỜNG XUYÊN TẠI VIỆT NAM</p>
-              <h2>Chen Jinlin</h2>
+              <h2>Trần Kim Lâm</h2>
               <Link href="/vi/chuyen-gia/chen-jinlin">Xem hồ sơ →</Link>
             </article>
             <article>
-              <img src="/images/liufeng-portrait.webp" alt="Luật sư Feng Liu" />
+              <img src="/images/liufeng-portrait.webp" alt="Luật sư Franc Liu" />
               <p>PHÁP LÝ · TÀI CHÍNH · QUẢN TRỊ</p>
-              <h2>Feng Liu</h2>
+              <h2>Franc Liu</h2>
               <Link href="/vi/chuyen-gia/feng-liu">Xem hồ sơ →</Link>
             </article>
           </div>
@@ -70,7 +70,7 @@ export default function VietnameseHomePage() {
             <h2>Hai góc nhìn bổ trợ cho doanh nghiệp tại Việt Nam</h2>
           </div>
           <p>
-            Luật sư Chen Jinlin tập trung vào pháp luật Việt Nam, ngôn ngữ địa phương và triển khai tại chỗ. Luật sư Feng Liu bổ sung kinh nghiệm CFO/COO, đầu tư PE/VC, tài chính và quản trị doanh nghiệp. Phạm vi công việc cụ thể được xác định theo thẩm quyền hành nghề và văn bản ủy quyền.
+            Luật sư Trần Kim Lâm tập trung vào pháp luật Việt Nam, ngôn ngữ địa phương và triển khai tại chỗ. Luật sư Franc Liu bổ sung kinh nghiệm CFO/COO, đầu tư PE/VC, tài chính và quản trị doanh nghiệp. Phạm vi công việc cụ thể được xác định theo thẩm quyền hành nghề và văn bản ủy quyền.
           </p>
         </div>
         <div className="container proof-grid">
