@@ -44,7 +44,7 @@ export default function FengLiuVietnamesePage() {
           <div>
             <p className="eyebrow eyebrow--light">FRANC LIU · 刘锋</p>
             <h1>
-              <span>LUẬT SƯ XUYÊN BIÊN GIỚI · CỰU CFO/COO</span>
+              <span>ĐỐI TÁC CẤP CAO · LUẬT SƯ XUYÊN BIÊN GIỚI · CỰU CFO/COO</span>
               Luật sư Franc Liu
             </h1>
             <p className="profile-hero__lead">
@@ -64,7 +64,7 @@ export default function FengLiuVietnamesePage() {
               Kinh nghiệm của Franc Liu bao gồm năm năm trong lĩnh vực PE/VC, mười lăm năm ở vị trí CFO/COO, hành nghề pháp lý xuyên biên giới, tài chính, thuế và quản trị AI. Ông tập trung vào đầu tư, M&A, tài chính, quản trị doanh nghiệp, kiểm soát nội bộ và phối hợp thuế xuyên biên giới.
             </p>
             <p>
-              Franc Liu hợp tác với HNQD Việt Nam trong vai trò đối tác kinh doanh xuyên biên giới. Dịch vụ pháp lý tại mỗi quốc gia được cung cấp thông qua tổ chức có giấy phép phù hợp và hợp đồng dịch vụ chính thức.
+              Franc Liu là Đối tác cấp cao của HNQD Việt Nam và tham gia hợp tác trong các công việc xuyên biên giới. Dịch vụ pháp lý tại mỗi quốc gia được cung cấp thông qua tổ chức có giấy phép phù hợp và hợp đồng dịch vụ chính thức.
             </p>
             <Link className="button button--dark" href="/contact">
               Liên hệ đội ngũ <span aria-hidden="true">↗</span>

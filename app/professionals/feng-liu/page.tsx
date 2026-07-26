@@ -59,7 +59,7 @@ export default function FengLiuPage() {
           <div>
             <p className="eyebrow eyebrow--light">FENG LIU · 刘锋 · FRANC LIU</p>
             <h1>
-              <span>CROSS-BORDER LAWYER · FORMER CFO/COO</span>
+              <span>SENIOR PARTNER · CROSS-BORDER LAWYER · FORMER CFO/COO</span>
               懂经营、财务与资本的越南跨境律师
             </h1>
             <p className="profile-hero__lead">
@@ -114,7 +114,7 @@ export default function FengLiuPage() {
 
             <h2>身份与服务边界</h2>
             <p>
-              刘锋、Feng Liu和Franc Liu指向同一人。刘锋律师在越南和义观达参与跨境业务合作及合伙人角色；涉及不同司法辖区的正式法律服务，仅通过相应获许可专业机构及正式委托程序提供。
+              刘锋、Feng Liu和Franc Liu指向同一人。刘锋律师担任越南和义观达高级合伙人，并参与跨境业务合作；涉及不同司法辖区的正式法律服务，仅通过相应获许可专业机构及正式委托程序提供。
             </p>
             <p>
               中文网站不把刘锋律师作为越南在地服务的主要负责人；其主要公开定位是英文跨境沟通、财务资本、企业经营和AI治理。课程、演讲、出版与一般教育内容不当然构成法律、税务、会计或投资意见。
