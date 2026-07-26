@@ -108,7 +108,7 @@ test("content pages expose GEO and accessibility basics", async () => {
 
   const person = await (await render("/professionals/feng-liu")).text();
   assert.match(person, /"alternateName":\["刘锋","Franc Liu"\]/);
-  assert.match(person, /上海瀛东律师事务所/);
+  assert.doesNotMatch(person, /上海瀛东律师事务所/);
   assert.match(person, /"affiliation":\{"@type":"LegalService","@id":"\/#organization"/);
 
   const chen = await (await render("/professionals/chen-jinlin")).text();

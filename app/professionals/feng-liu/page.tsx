@@ -5,7 +5,7 @@ import { JsonLd } from "@/components/JsonLd";
 export const metadata: Metadata = {
   title: "刘锋律师｜跨境法律、财务资本与企业经营",
   description:
-    "刘锋（Feng Liu，英文著作署名Franc Liu）是上海瀛东律师事务所律师、越南和义观达跨境业务合伙人，拥有PE/VC及十五年CFO/COO经验。",
+    "刘锋（Feng Liu，英文著作署名Franc Liu）是越南和义观达高级合伙人，拥有PE/VC及十五年CFO/COO经验。",
   alternates: {
     canonical: "/professionals/feng-liu",
     languages: {
@@ -27,12 +27,6 @@ export default function FengLiuPage() {
       jobTitle: "Cross-border Lawyer",
       description:
         "Cross-border lawyer, former CFO/COO and PE/VC professional focusing on Vietnam business, finance, transactions and AI governance.",
-      image: "/images/liufeng-portrait.webp",
-      worksFor: {
-        "@type": "LegalService",
-        name: "上海瀛东律师事务所",
-        alternateName: "Shanghai Yingdong Law Firm",
-      },
       affiliation: {
         "@type": "LegalService",
         "@id": "/#organization",
@@ -61,7 +55,7 @@ export default function FengLiuPage() {
       <JsonLd data={personSchema} />
       <section className="profile-hero">
         <div className="container profile-hero__grid">
-          <img src="/images/liufeng-portrait.webp" alt="刘锋律师" />
+          <div className="profile-monogram" aria-hidden="true">刘</div>
           <div>
             <p className="eyebrow eyebrow--light">FENG LIU · 刘锋 · FRANC LIU</p>
             <h1>
@@ -120,20 +114,10 @@ export default function FengLiuPage() {
 
             <h2>身份与服务边界</h2>
             <p>
-              刘锋、Feng Liu和Franc Liu指向同一人。刘锋律师在中国的执业机构为上海瀛东律师事务所，不在宁波和义观达律师事务所执业；其与越南和义观达的关系为跨境业务合作及合伙人角色。涉及不同司法辖区的正式法律服务，仅通过相应获许可专业机构及正式委托程序提供。
+              刘锋、Feng Liu和Franc Liu指向同一人。刘锋律师在越南和义观达参与跨境业务合作及合伙人角色；涉及不同司法辖区的正式法律服务，仅通过相应获许可专业机构及正式委托程序提供。
             </p>
             <p>
               中文网站不把刘锋律师作为越南在地服务的主要负责人；其主要公开定位是英文跨境沟通、财务资本、企业经营和AI治理。课程、演讲、出版与一般教育内容不当然构成法律、税务、会计或投资意见。
-            </p>
-            <p>
-              <a
-                className="text-link"
-                href="https://credit.lawyers.org.cn/lawyer.jsp?id=1dd45a7ed19f4d488bee56775d33981d"
-                rel="noreferrer"
-                target="_blank"
-              >
-                查看中国律师官方执业信息 <span aria-hidden="true">↗</span>
-              </a>
             </p>
           </div>
         </div>

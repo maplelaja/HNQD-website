@@ -27,9 +27,8 @@ const people = [
   {
     initials: "刘",
     name: "刘锋律师",
-    role: "跨境业务合伙人",
-    bio: "跨境律师、前CFO/COO及PE/VC专业人士，同时具备美国注册会计师和中国税务师背景。其中国律师执业机构为上海瀛东律师事务所；在越南和义观达参与跨境业务、英文内容与越南语专业传播。",
-    portrait: "/images/liufeng-portrait.webp",
+    role: "高级合伙人",
+    bio: "跨境律师、前CFO/COO及PE/VC专业人士，同时具备美国注册会计师和中国税务师背景，侧重跨境业务、英文内容与越南语专业传播。",
     href: "/professionals/feng-liu",
   },
 ];

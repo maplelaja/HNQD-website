@@ -54,7 +54,7 @@ export default function VietnameseHomePage() {
               <Link href="/vi/chuyen-gia/chen-jinlin">Xem hồ sơ →</Link>
             </article>
             <article>
-              <img src="/images/liufeng-portrait.webp" alt="Luật sư Franc Liu" />
+              <div className="language-person-mark" aria-hidden="true">刘</div>
               <p>PHÁP LÝ · TÀI CHÍNH · QUẢN TRỊ</p>
               <h2>Franc Liu</h2>
               <Link href="/vi/chuyen-gia/feng-liu">Xem hồ sơ →</Link>

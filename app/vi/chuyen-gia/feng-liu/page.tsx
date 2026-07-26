@@ -27,11 +27,6 @@ export default function FengLiuVietnamesePage() {
       "@id": "/professionals/feng-liu/#person",
       name: "Franc Liu",
       alternateName: ["刘锋", "Franc Liu"],
-      image: "/images/liufeng-portrait.webp",
-      worksFor: {
-        "@type": "LegalService",
-        name: "Shanghai Yingdong Law Firm",
-      },
       affiliation: {
         "@type": "LegalService",
         "@id": "/#organization",
@@ -45,7 +40,7 @@ export default function FengLiuVietnamesePage() {
       <JsonLd data={schema} />
       <section className="profile-hero">
         <div className="container profile-hero__grid">
-          <img src="/images/liufeng-portrait.webp" alt="Luật sư Franc Liu" />
+          <div className="profile-monogram" aria-hidden="true">刘</div>
           <div>
             <p className="eyebrow eyebrow--light">FRANC LIU · 刘锋</p>
             <h1>
@@ -69,7 +64,7 @@ export default function FengLiuVietnamesePage() {
               Kinh nghiệm của Franc Liu bao gồm năm năm trong lĩnh vực PE/VC, mười lăm năm ở vị trí CFO/COO, hành nghề pháp lý xuyên biên giới, tài chính, thuế và quản trị AI. Ông tập trung vào đầu tư, M&A, tài chính, quản trị doanh nghiệp, kiểm soát nội bộ và phối hợp thuế xuyên biên giới.
             </p>
             <p>
-              Tại Trung Quốc, Franc Liu hành nghề thông qua Shanghai Yingdong Law Firm; ông hợp tác với HNQD Việt Nam với vai trò đối tác kinh doanh xuyên biên giới và không hành nghề tại Ningbo HNQD Law Firm. Dịch vụ pháp lý tại mỗi quốc gia được cung cấp thông qua tổ chức có giấy phép phù hợp và hợp đồng dịch vụ chính thức.
+              Franc Liu hợp tác với HNQD Việt Nam trong vai trò đối tác kinh doanh xuyên biên giới. Dịch vụ pháp lý tại mỗi quốc gia được cung cấp thông qua tổ chức có giấy phép phù hợp và hợp đồng dịch vụ chính thức.
             </p>
             <Link className="button button--dark" href="/contact">
               Liên hệ đội ngũ <span aria-hidden="true">↗</span>
