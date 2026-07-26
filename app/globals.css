@@ -389,6 +389,10 @@ select {
   grid-template-columns: minmax(0, 1fr) minmax(460px, 0.88fr);
 }
 
+.home-hero__grid--single {
+  grid-template-columns: minmax(0, 920px);
+}
+
 .home-hero__copy h1 {
   color: var(--ink);
   font-family: var(--serif);

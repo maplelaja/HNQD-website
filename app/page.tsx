@@ -9,13 +9,6 @@ export const metadata: Metadata = {
     "立足河内、连接中国资源，越南和义观达律师事务所帮助跨境企业把越南法律、交易、财税与经营问题转化为可执行决策。",
 };
 
-const decisionTopics = [
-  ["市场进入", "准入、选址、许可与投资路径"],
-  ["公司治理", "股权、章程、授权与控制"],
-  ["交易与资本", "尽调、并购、融资与退出"],
-  ["持续经营", "劳动、数据、合同与合规"],
-];
-
 const proofPoints = [
   {
     title: "正式设立",
@@ -84,7 +77,7 @@ export default function Home() {
       <JsonLd data={organizationSchema} />
 
       <section className="home-hero">
-        <div className="container home-hero__grid">
+        <div className="container home-hero__grid home-hero__grid--single">
           <div className="home-hero__copy">
             <p className="eyebrow">VIETNAM · CHINA · CROSS-BORDER</p>
             <h1>
@@ -94,7 +87,7 @@ export default function Home() {
               <span>可执行决策。</span>
             </h1>
             <p className="home-hero__lead">
-              越南和义观达律师事务所立足河内，帮助中国企业及国际客户处理市场进入、公司治理、交易并购、财税协同、数据合规与争议解决。
+              越南和义观达律师事务所立足河内，为中国企业及国际客户提供市场进入、合规经营、财税与经营优化、企业信贷与融资IPO、企业境外经营保险、企业退出及跨境争议解决与维权等法律服务。
             </p>
             <div className="hero-actions">
               <Link className="button button--gold" href="/contact">
@@ -106,44 +99,6 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="decision-panel" aria-label="越南企业决策主题">
-            <div className="decision-panel__top">
-              <span>HNQD / DECISION MAP</span>
-              <span>01—04</span>
-            </div>
-            <div className="decision-panel__grid">
-              {decisionTopics.map(([title, text], index) => (
-                <div className="decision-cell" key={title}>
-                  <span>0{index + 1}</span>
-                  <h2>{title}</h2>
-                  <p>{text}</p>
-                </div>
-              ))}
-            </div>
-            <div className="decision-panel__foot">
-              <p>中国企业的目标</p>
-              <span aria-hidden="true">×</span>
-              <p>越南本地的规则与执行</p>
-            </div>
-          </div>
-        </div>
-        <div className="container hero-proof">
-          <div>
-            <strong>2024</strong>
-            <span>获批设立并正式运营</span>
-          </div>
-          <div>
-            <strong>HANOI</strong>
-            <span>团队常驻河内</span>
-          </div>
-          <div>
-            <strong>中越协同</strong>
-            <span>中国律师与越南律师组成服务团队</span>
-          </div>
-          <div>
-            <strong>2019</strong>
-            <span>核心团队持续深耕越南</span>
-          </div>
         </div>
       </section>
 
@@ -172,7 +127,7 @@ export default function Home() {
         <div className="container section-heading">
           <div>
             <p className="eyebrow">SERVICES AROUND THE BUSINESS LIFECYCLE</p>
-            <h2>围绕企业在越南的完整生命周期</h2>
+            <h2>围绕企业在越南经营的七大法律服务</h2>
           </div>
           <Link className="text-link" href="/services">
             查看全部服务 <span aria-hidden="true">→</span>

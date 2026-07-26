@@ -79,9 +79,26 @@ test("homepage contains the finished brand, navigation, and social metadata", as
   assert.match(html, /专业服务/);
   assert.match(html, /陈金林律师/);
   assert.match(html, /预约事项研判/);
+  assert.doesNotMatch(html, /HNQD \/ DECISION MAP/);
+  assert.doesNotMatch(html, /获批设立并正式运营/);
   assert.match(html, /property="og:image"/);
   assert.match(html, /https:\/\/hnqd-vietnam\.test\/og\.png/);
   assert.match(html, /application\/ld\+json/);
+});
+
+test("services follow the seven-module framework", async () => {
+  const services = await (await render("/services")).text();
+  for (const title of [
+    "市场进入",
+    "合规经营",
+    "财税与经营优化",
+    "企业信贷与融资IPO",
+    "企业境外经营保险",
+    "企业退出（含注销）",
+    "跨境争议解决与维权",
+  ]) {
+    assert.match(services, new RegExp(title));
+  }
 });
 
 test("content pages expose GEO and accessibility basics", async () => {
