@@ -137,14 +137,13 @@ export default function Home() {
             <span>团队常驻河内</span>
           </div>
           <div>
-            <strong>3+3</strong>
-            <span>中越律师协同配置*</span>
+            <strong>中越协同</strong>
+            <span>中国律师与越南律师组成服务团队</span>
           </div>
           <div>
             <strong>2019</strong>
             <span>核心团队持续深耕越南</span>
           </div>
-          <small>* 团队配置以正式委托时确认的信息为准。</small>
         </div>
       </section>
 
