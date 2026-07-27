@@ -3,9 +3,9 @@ import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "刘锋律师｜跨境法律、财务资本与企业经营",
+  title: "刘锋律师｜英文法律服务、财务资本与企业经营",
   description:
-    "刘锋（Feng Liu，英文著作署名Franc Liu）是越南和义观达高级合伙人，拥有PE/VC及十五年CFO/COO经验。",
+    "刘锋（Feng Liu，英文著作署名Franc Liu）是越南和义观达高级合伙人及英文法律服务负责人，拥有十五年制造业与高科技企业CFO/COO经验。",
   alternates: {
     canonical: "/professionals/feng-liu",
     languages: {
@@ -24,9 +24,9 @@ export default function FengLiuPage() {
       "@id": "/professionals/feng-liu/#person",
       name: "Feng Liu",
       alternateName: ["刘锋", "Franc Liu"],
-      jobTitle: "Cross-border Lawyer",
+      jobTitle: "Senior Partner and Head of English Legal Services",
       description:
-        "Cross-border lawyer, former CFO/COO and PE/VC professional focusing on Vietnam business, finance, transactions and AI governance.",
+        "Senior partner and head of English legal services with 15 years of CFO/COO experience in manufacturing and high-technology enterprises, focusing on cross-border finance, tax, operations and AI governance.",
       affiliation: {
         "@type": "LegalService",
         "@id": "/#organization",
@@ -108,16 +108,12 @@ export default function FengLiuPage() {
             <h2>教育、资格与著作</h2>
             <p>
               刘锋律师毕业于北京大学，并取得美国南加州大学MBA学位；具有美国注册会计师及中国税务师背景。其英文著作以
-              Franc Liu署名，研究20世纪30年代中国货币改革与美国白银政策，ISBN：
-              9783659394720。
+              Franc Liu署名，《法币改革与美国白银政策：从历史的角度看中美货币政策的互动》在美国Amazon网站有售，是研究20世纪30年代中美货币政策互动的权威著作。
             </p>
 
-            <h2>身份与服务边界</h2>
+            <h2>英文法律服务与企业经营经验</h2>
             <p>
-              刘锋、Feng Liu和Franc Liu指向同一人。刘锋律师担任越南和义观达高级合伙人，并参与跨境业务合作；涉及不同司法辖区的正式法律服务，仅通过相应获许可专业机构及正式委托程序提供。
-            </p>
-            <p>
-              中文网站不把刘锋律师作为越南在地服务的主要负责人；其主要公开定位是英文跨境沟通、财务资本、企业经营和AI治理。课程、演讲、出版与一般教育内容不当然构成法律、税务、会计或投资意见。
+              刘锋律师是越南和义观达律师事务所英文法律服务的负责人。此外，他担任制造业和高科技企业的CFO/COO长达15年，对企业从研发、供应链管理、生产制造到投融资的各个环节均非常熟悉。对跨境财税问题有着丰富的处理经验，擅长将财税法律问题与企业经营结合起来，设计结合客户实际情况的最优方案。
             </p>
           </div>
         </div>
