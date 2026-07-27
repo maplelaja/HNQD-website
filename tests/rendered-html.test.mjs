@@ -15,6 +15,9 @@ const routes = [
   "/insights",
   "/insights/vietnam-market-entry-decision-sequence",
   "/insights/vietnam-data-compliance",
+  "/insights/vietnam-foreign-investment-establishment",
+  "/insights/vietnam-foreign-employee-permit-residency",
+  "/insights/vietnam-internal-labor-regulations",
   "/contact",
 ];
 
@@ -111,6 +114,9 @@ test("content pages expose GEO and accessibility basics", async () => {
     "/vi",
     "/insights/vietnam-market-entry-decision-sequence",
     "/insights/vietnam-data-compliance",
+    "/insights/vietnam-foreign-investment-establishment",
+    "/insights/vietnam-foreign-employee-permit-residency",
+    "/insights/vietnam-internal-labor-regulations",
   ]) {
     const response = await render(route);
     const html = await response.text();
@@ -141,6 +147,19 @@ test("content pages expose GEO and accessibility basics", async () => {
   ).text();
   assert.match(article, /"@type":"Article"/);
   assert.match(article, /最后核验/);
+
+  const foreignEmployee = await (
+    await render("/insights/vietnam-foreign-employee-permit-residency")
+  ).text();
+  assert.match(foreignEmployee, /219\/2025\/NĐ-CP/);
+  assert.match(foreignEmployee, /陈金林律师/);
+  assert.doesNotMatch(foreignEmployee, /人民币|VND|越南盾|服务费|收费/);
+
+  const laborRules = await (
+    await render("/insights/vietnam-internal-labor-regulations")
+  ).text();
+  assert.match(laborRules, /45\/2019\/QH14/);
+  assert.match(laborRules, /职场性骚扰防治/);
 });
 
 test("robots and sitemap routes are available", async () => {
@@ -163,6 +182,9 @@ test("robots and sitemap routes are available", async () => {
   assert.match(xml, /\/professionals\/feng-liu/);
   assert.match(xml, /\/vi\/chuyen-gia\/chen-jinlin/);
   assert.match(xml, /\/insights\/vietnam-data-compliance/);
+  assert.match(xml, /\/insights\/vietnam-foreign-investment-establishment/);
+  assert.match(xml, /\/insights\/vietnam-foreign-employee-permit-residency/);
+  assert.match(xml, /\/insights\/vietnam-internal-labor-regulations/);
   assert.doesNotMatch(xml, /\/en(?:\/|<)/);
 });
 

@@ -44,11 +44,11 @@ const insights = [
     href: "/insights/vietnam-data-compliance",
   },
   {
-    tag: "交易与CFO",
-    title: "越南并购：法律尽调与财税尽调如何真正衔接",
+    tag: "劳动管理",
+    title: "越南劳动内规：为什么中文版员工手册不能替代可执行的本地内规",
     excerpt:
-      "把许可、土地、劳动、税务与现金流放进同一张风险—估值—交割矩阵。",
-    href: "/insights",
+      "劳动内规、员工告知、版本控制和纪律证据，必须构成可执行闭环。",
+    href: "/insights/vietnam-internal-labor-regulations",
   },
 ];
 

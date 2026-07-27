@@ -22,22 +22,22 @@ const items = [
     href: "/insights/vietnam-data-compliance",
   },
   {
-    tag: "CFO看越南",
-    title: "法律尽调与财税尽调如何进入同一张交易矩阵",
-    excerpt: "把风险发现、估值影响、交易文件、交割条件和投后整改连接起来。",
-    href: "/contact",
+    tag: "市场进入 · 设立实务",
+    title: "在越设立外资企业：先把资料、项目和许可顺序放进同一张清单",
+    excerpt: "让投资者资料、项目方案、场地、行业许可、资金与治理安排从一开始就相互对应。",
+    href: "/insights/vietnam-foreign-investment-establishment",
   },
   {
-    tag: "公司治理",
-    title: "为什么中国总部授权制度不能直接复制到越南",
-    excerpt: "董事会、法定代表人、印章、账户、合同和内部审批需要形成可执行闭环。",
-    href: "/contact",
+    tag: "合规经营 · 人员派驻",
+    title: "在越南派驻中国员工：工作许可、豁免程序、签证与居留如何同步安排",
+    excerpt: "先判断岗位和资格，再将许可路径、劳动关系、签证居留与持续维护放进同一条时间线。",
+    href: "/insights/vietnam-foreign-employee-permit-residency",
   },
   {
-    tag: "劳动与经营",
-    title: "越南组织调整：管理层应如何拆分事实、程序与沟通",
-    excerpt: "先定义组织目标，再处理合同、岗位、证据、时间表与员工沟通。",
-    href: "/contact",
+    tag: "合规经营 · 劳动管理",
+    title: "越南劳动内规：为什么中文版员工手册不能替代可执行的本地内规",
+    excerpt: "把制度内容、程序、版本控制、员工告知和纪律证据链一起设计。",
+    href: "/insights/vietnam-internal-labor-regulations",
   },
 ];
 
@@ -66,4 +66,3 @@ export default function InsightsPage() {
     </>
   );
 }
-

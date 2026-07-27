@@ -17,12 +17,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/insights",
     "/insights/vietnam-market-entry-decision-sequence",
     "/insights/vietnam-data-compliance",
+    "/insights/vietnam-foreign-investment-establishment",
+    "/insights/vietnam-foreign-employee-permit-residency",
+    "/insights/vietnam-internal-labor-regulations",
     "/contact",
   ];
 
   return routes.map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date("2026-07-24"),
+    lastModified: new Date("2026-07-27"),
     changeFrequency: route.startsWith("/insights") ? "monthly" : "quarterly",
     priority:
       route === ""
