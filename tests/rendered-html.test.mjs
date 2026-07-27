@@ -172,13 +172,13 @@ test("robots and sitemap routes are available", async () => {
   assert.match(robotsText, /OAI-SearchBot/);
   assert.match(
     robotsText,
-    /https:\/\/vn-law-firm\.hnqd\.workers\.dev\/sitemap\.xml/,
+    /https:\/\/vietnamlawyer\.ai\/sitemap\.xml/,
   );
 
   const sitemap = await render("/sitemap.xml");
   assert.equal(sitemap.status, 200);
   const xml = await sitemap.text();
-  assert.match(xml, /https:\/\/vn-law-firm\.hnqd\.workers\.dev/);
+  assert.match(xml, /https:\/\/vietnamlawyer\.ai/);
   assert.doesNotMatch(xml, /localhost/);
   assert.match(xml, /\/professionals\/chen-jinlin/);
   assert.match(xml, /\/professionals\/zhang-jianli/);

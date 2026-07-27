@@ -28,6 +28,19 @@ interface ExecutionContext {
 const worker = {
   async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
+    const canonicalHost = "vietnamlawyer.ai";
+    const redirectHosts = new Set([
+      "www.vietnamlawyer.ai",
+      "vietnamlawyers.ai",
+      "www.vietnamlawyers.ai",
+      "vn-law-firm.hnqd.workers.dev",
+    ]);
+
+    if (redirectHosts.has(url.hostname)) {
+      url.protocol = "https:";
+      url.hostname = canonicalHost;
+      return Response.redirect(url.toString(), 308);
+    }
 
     if (url.pathname === "/_vinext/image") {
       const allowedWidths = [...DEFAULT_DEVICE_SIZES, ...DEFAULT_IMAGE_SIZES];

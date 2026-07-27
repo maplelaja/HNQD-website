@@ -11,7 +11,7 @@
 - 构建、页面渲染、内部链接、元数据及基础可访问性测试已通过；
 - 当前没有在线表单，不会通过网站收集客户材料；
 - 第1版已公开部署至Cloudflare Workers：
-  <https://vn-law-firm.hnqd.workers.dev>；
+  <https://vietnamlawyer.ai>；
 - `SITE_URL`、`robots.txt`与`sitemap.xml`已使用上述公网地址；
 - 原Codex Sites版本保留为内部历史部署，不作为对外正式入口。
 
