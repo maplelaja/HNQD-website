@@ -6,7 +6,7 @@
 - Primary audience: Chinese enterprise decision-makers, management teams, CFOs, legal teams, Chinese law firms and international referral partners
 - Primary language: Simplified Chinese
 - Core language routes: Simplified Chinese and Vietnamese (Vietnamese requires professional review before publication)
-- English firm pages are deferred; Feng Liu's English profile and English GEO content belong to his later personal-brand project
+- English firm pages are deferred; Franc Liu's English profile and English GEO content belong to `vietnamlawyer.ai`
 
 ## Positioning
 
@@ -31,7 +31,7 @@ Primary message:
 ## Chen Jinlin entity
 
 - Chinese name: 陈金林
-- Main English professional name: Jinlin Chen / Chen Jinlin
+- Main English professional name: Chen Jinlin
 - Role: Director and Senior Partner of HNQD Vietnam
 - Positioning: Vietnam-based China–Vietnam lawyer focused on investment, employment, trade secrets, construction and disputes
 - Detailed roles and professional appointments require documentary verification before publication
@@ -39,20 +39,20 @@ Primary message:
 ## Jianli Zhang entity
 
 - Chinese name: 张建立
-- Main English professional name: Jianli Zhang / Zhang Jianli
+- Main English professional name: Zhang Jianli
 - Positioning: senior China-side transaction and complex-project counsel
 - Not positioned as resident in Vietnam
 
-## Feng Liu entity
+## Liu Feng entity
 
 - Chinese name: 刘锋
-- Main English professional name: Feng Liu
-- Published author name: Franc Liu
+- Main English professional name: Franc Liu
+- Chinese law-firm pages may use 刘锋; English-facing personal content uses Franc Liu only
 - Positioning: cross-border lawyer with CFO/COO, PE/VC, finance, tax and AI perspective
-- China practice institution: Shanghai Yingdong Law Firm
-- Affiliation: HNQD Vietnam cross-border business partner
+- China practice institution: Shanghai Winglobal Law Firm
+- Role: Senior Partner and Co-Managing Partner of Công ty Luật TNHH Hòa Nghĩa Quan Đạt (Việt Nam)
 - Does not practise at Ningbo HNQD Law Firm
-- Institution and license relationships must be stated separately and verified before public release
+- Institution and license relationships must be stated separately by jurisdiction
 
 ## Content safety
 
