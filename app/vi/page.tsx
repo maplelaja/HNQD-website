@@ -67,10 +67,10 @@ export default function VietnameseHomePage() {
         <div className="container split-heading">
           <div>
             <p className="eyebrow">ĐỘI NGŨ PHỐI HỢP</p>
-            <h2>Hai góc nhìn bổ trợ cho doanh nghiệp tại Việt Nam</h2>
+            <h2>Luật sư quốc tế và luật sư Việt Nam phối hợp phục vụ doanh nghiệp</h2>
           </div>
           <p>
-            Luật sư Trần Kim Lâm tập trung vào pháp luật Việt Nam, ngôn ngữ địa phương và triển khai tại chỗ. Luật sư Franc Liu bổ sung kinh nghiệm CFO/COO, đầu tư PE/VC, tài chính và quản trị doanh nghiệp. Phạm vi công việc cụ thể được xác định theo thẩm quyền hành nghề và văn bản ủy quyền.
+            Luật sư Trần Kim Lâm tập trung vào đầu tư, lao động, tuân thủ và triển khai tại chỗ. Luật sư Franc Liu bổ sung nhiều năm kinh nghiệm ở các vị trí lãnh đạo cốt lõi, bao gồm CFO/COO, kiểm toán Big Four, PE/VC, tài chính và quản trị AI. Phạm vi công việc cụ thể được xác định theo pháp luật áp dụng, điều kiện hành nghề và hợp đồng chính thức.
           </p>
         </div>
         <div className="container proof-grid">

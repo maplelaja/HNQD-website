@@ -1,7 +1,13 @@
+"use client";
+
 import Link from "next/link";
-import { primaryNav, site } from "@/lib/site";
+import { usePathname } from "next/navigation";
+import { primaryNav, site, vietnamesePrimaryNav } from "@/lib/site";
 
 export function SiteFooter() {
+  const pathname = usePathname();
+  const isVietnamese = pathname.startsWith("/vi");
+  const navItems = isVietnamese ? vietnamesePrimaryNav : primaryNav;
   return (
     <footer className="site-footer">
       <div className="container footer-grid">
@@ -14,13 +20,15 @@ export function SiteFooter() {
             </span>
           </Link>
           <p className="footer-intro">
-            扎根越南、理解中国企业，以国际化视野处理法律、交易、财税与经营问题。
+            {isVietnamese
+              ? "Hiện diện tại Việt Nam, hiểu doanh nghiệp xuyên biên giới và tổ chức công việc theo tiêu chuẩn quốc tế."
+              : "扎根越南、理解中国企业，以国际化视野处理法律、交易、财税与经营问题。"}
           </p>
         </div>
         <div>
-          <p className="footer-title">网站导航</p>
+          <p className="footer-title">{isVietnamese ? "Điều hướng" : "网站导航"}</p>
           <div className="footer-links">
-            {primaryNav.map((item) => (
+            {navItems.map((item) => (
               <Link href={item.href} key={item.href}>
                 {item.label}
               </Link>
@@ -28,7 +36,7 @@ export function SiteFooter() {
           </div>
         </div>
         <div>
-          <p className="footer-title">河内办公室</p>
+          <p className="footer-title">{isVietnamese ? "Văn phòng Hà Nội" : "河内办公室"}</p>
           <address>{site.address}</address>
           <a href={`mailto:${site.email}`}>{site.email}</a>
           <a href={`tel:${site.phoneVietnam.replace(/\s/g, "")}`}>{site.phoneVietnam}</a>
@@ -37,10 +45,11 @@ export function SiteFooter() {
       <div className="container footer-bottom">
         <p>© 2026 {site.name}</p>
         <p>
-          本网站内容仅供一般信息参考，不构成针对具体事项的法律、税务或投资意见。正式服务须经利益冲突审查、范围确认与书面委托。
+          {isVietnamese
+            ? "Nội dung website chỉ mang tính thông tin chung, không phải ý kiến pháp lý, thuế hoặc đầu tư cho trường hợp cụ thể. Dịch vụ chính thức cần kiểm tra xung đột lợi ích, xác định phạm vi và ký hợp đồng bằng văn bản."
+            : "本网站内容仅供一般信息参考，不构成针对具体事项的法律、税务或投资意见。正式服务须经利益冲突审查、范围确认与书面委托。"}
         </p>
       </div>
     </footer>
   );
 }
-

@@ -10,6 +10,12 @@ export const metadata: Metadata = {
 
 const items = [
   {
+    tag: "优先上线 · 越南数据法系列",
+    title: "越南数据法与个人信息保护：企业合规系列导读",
+    excerpt: "围绕数据角色、跨境传输、员工与客户数据、供应商审查、事件响应及AI使用建立持续更新的知识体系。",
+    href: "/insights/vietnam-data-compliance",
+  },
+  {
     tag: "越南经营者案头书",
     title: "进入越南前，管理层应先回答的七个问题",
     excerpt: "建立商业目标、准入、地点、控制、资金、团队和退出之间的决策顺序。",

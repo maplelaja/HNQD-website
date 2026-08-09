@@ -1,0 +1,19 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { PageHero } from "@/components/PageHero";
+
+export const metadata: Metadata = {
+  title: { absolute: "Đội ngũ luật sư | HNQD Việt Nam" },
+  description: "Luật sư quốc tế và luật sư Việt Nam phối hợp về đầu tư, lao động, giao dịch, tranh chấp, tài chính và quản trị AI.",
+  alternates: { canonical: "/vi/doi-ngu", languages: { "zh-CN": "/team", vi: "/vi/doi-ngu" } },
+};
+
+const people = [
+  { name: "Luật sư Trần Kim Lâm", role: "Giám đốc · Luật sư thành viên cao cấp", text: "Làm việc thường xuyên tại Việt Nam, sử dụng tiếng Trung và tiếng Việt; tập trung vào đầu tư, lao động, bí mật kinh doanh, xây dựng, tuân thủ vận hành và tranh chấp.", href: "/vi/chuyen-gia/chen-jinlin" },
+  { name: "Luật sư Zhang Jianli", role: "Luật sư thành viên cao cấp", text: "Tập trung vào cấu trúc giao dịch từ phía Trung Quốc, M&A, tài chính, tái cấu trúc, quản trị và dự án thương mại phức tạp; không định vị là luật sư thường trú tại Việt Nam.", href: "/professionals/zhang-jianli" },
+  { name: "Luật sư Franc Liu", role: "Luật sư thành viên cao cấp · Đồng Luật sư điều hành", text: "Có nền tảng công nghệ, lãnh đạo CFO/COO, kiểm toán Big Four, PE/VC và pháp lý xuyên biên giới; tập trung vào khách hàng sử dụng tiếng Anh, tài chính, giao dịch và quản trị AI.", href: "/vi/chuyen-gia/feng-liu" },
+];
+
+export default function VietnameseTeamPage() {
+  return <div lang="vi"><PageHero eyebrow="ĐỘI NGŨ" title="Nền tảng khác nhau, cùng chịu trách nhiệm về một phương án có thể thực hiện." lead="Luật sư quốc tế và luật sư Việt Nam phối hợp theo hệ thống pháp luật, điều kiện hành nghề và phạm vi ủy quyền của từng vấn đề." /><section className="content-section"><div className="container team-grid">{people.map((person) => <article className="person-card" key={person.name}><div className="person-card__mark" aria-hidden="true">{person.name.at(-1)}</div><h2>{person.name}</h2><p className="person-card__role">{person.role}</p><p className="person-card__bio">{person.text}</p><Link href={person.href}>Xem hồ sơ <span aria-hidden="true">↗</span></Link></article>)}</div></section></div>;
+}

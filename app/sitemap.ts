@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl =
-    process.env.SITE_URL || "https://vietnamlawyer.ai";
+    process.env.SITE_URL || "https://vietnamlawyers.ai";
   const routes = [
     "",
     "/about",
@@ -12,6 +12,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/professionals/zhang-jianli",
     "/professionals/feng-liu",
     "/vi",
+    "/vi/gioi-thieu",
+    "/vi/dich-vu",
+    "/vi/doi-ngu",
+    "/vi/goc-nhin",
+    "/vi/lien-he",
     "/vi/chuyen-gia/chen-jinlin",
     "/vi/chuyen-gia/feng-liu",
     "/insights",
@@ -25,7 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return routes.map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date("2026-07-27"),
+    lastModified: new Date("2026-08-10"),
     changeFrequency: route.startsWith("/insights") ? "monthly" : "quarterly",
     priority:
       route === ""

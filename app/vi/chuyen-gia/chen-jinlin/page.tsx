@@ -49,7 +49,7 @@ export default function ChenJinlinVietnamesePage() {
               Luật sư Trần Kim Lâm
             </h1>
             <p className="profile-hero__lead">
-              Luật sư xuyên biên giới Trung Quốc – Việt Nam, làm việc thường xuyên tại Việt Nam và có khả năng trao đổi trực tiếp bằng tiếng Trung và tiếng Việt.
+              Có tư cách hành nghề luật sư tại Trung Quốc và giấy phép hành nghề tại Việt Nam do Bộ Tư pháp Việt Nam cấp; làm việc thường xuyên tại Việt Nam và có thể trao đổi trực tiếp bằng tiếng Trung và tiếng Việt.
             </p>
           </div>
         </div>
@@ -70,9 +70,17 @@ export default function ChenJinlinVietnamesePage() {
               <li>Bí mật kinh doanh, hợp đồng và quản trị rủi ro;</li>
               <li>Dự án xây dựng, đàm phán thương mại và giải quyết tranh chấp.</li>
             </ul>
-            <p>
-              Thông tin về tư cách nghề nghiệp sẽ được đối chiếu với hồ sơ đăng ký và quyết định bổ nhiệm mới nhất trước khi website chính thức công bố.
-            </p>
+            <h2>Chức vụ xã hội và ghi nhận chuyên môn</h2>
+            <ul>
+              <li>Trọng tài viên của Trung tâm Trọng tài Thương mại Quốc tế Việt–Trung (VCITAC);</li>
+              <li>Ủy viên Hội đồng của Hội Nghiên cứu Luật Xã hội thuộc Hội Luật học tỉnh Chiết Giang, nhiệm kỳ hiện tại đến tháng 12/2026;</li>
+              <li>Được tuyển chọn vào nhóm chuyên gia về bí mật kinh doanh của thành phố Ninh Ba;</li>
+              <li>Từng được bổ nhiệm làm Trọng tài viên khóa VI của Ủy ban Trọng tài Ninh Ba;</li>
+              <li>Từng là chuyên gia của Mạng lưới tư vấn chuyên gia kiểm sát dân sự và hành chính thuộc Viện Kiểm sát Nhân dân Tối cao Trung Quốc (2021–2023);</li>
+              <li>Từng là Phó Chủ nhiệm Ủy ban chuyên môn về Lao động và An sinh xã hội thuộc Đoàn Luật sư tỉnh Chiết Giang (2020–2024);</li>
+              <li>Từng là chuyên viên pháp lý phục vụ nhân tài cấp cao của thành phố Ninh Ba (2020–2023).</li>
+            </ul>
+            <p>Chức danh hiện tại và trước đây được phân biệt theo thời hạn trên hồ sơ hiện có; nếu có quyết định tái bổ nhiệm, thông tin mới nhất sẽ được cập nhật.</p>
             <Link className="button button--dark" href="/contact">
               Liên hệ đội ngũ <span aria-hidden="true">↗</span>
             </Link>

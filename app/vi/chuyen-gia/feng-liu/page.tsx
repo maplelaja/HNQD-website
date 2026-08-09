@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     absolute: "Luật sư Franc Liu | Pháp lý, tài chính và quản trị xuyên biên giới",
   },
   description:
-    "Franc Liu là luật sư xuyên biên giới, cựu CFO/COO và chuyên gia PE/VC, tập trung vào đầu tư Việt Nam, giao dịch, tài chính, thuế, quản trị và AI.",
+    "Franc Liu là Luật sư thành viên cao cấp và Đồng Luật sư điều hành, có nền tảng công nghệ, lãnh đạo CFO/COO, kiểm toán Big Four, PE/VC và pháp lý xuyên biên giới.",
   alternates: {
     canonical: "/vi/chuyen-gia/feng-liu",
     languages: {
@@ -26,7 +26,7 @@ export default function FengLiuVietnamesePage() {
       "@type": "Person",
       "@id": "/professionals/feng-liu/#person",
       name: "Franc Liu",
-      alternateName: ["刘锋", "Franc Liu"],
+      alternateName: ["刘锋"],
       affiliation: {
         "@type": "LegalService",
         "@id": "/#organization",
@@ -44,7 +44,7 @@ export default function FengLiuVietnamesePage() {
           <div>
             <p className="eyebrow eyebrow--light">FRANC LIU · 刘锋</p>
             <h1>
-              <span>ĐỐI TÁC CẤP CAO · LUẬT SƯ XUYÊN BIÊN GIỚI · CỰU CFO/COO</span>
+              <span>LUẬT SƯ THÀNH VIÊN CAO CẤP · ĐỒNG LUẬT SƯ ĐIỀU HÀNH</span>
               Luật sư Franc Liu
             </h1>
             <p className="profile-hero__lead">
@@ -61,10 +61,10 @@ export default function FengLiuVietnamesePage() {
           </aside>
           <div className="content-grid__body">
             <p>
-              Kinh nghiệm của Franc Liu bao gồm năm năm trong lĩnh vực PE/VC, mười lăm năm ở vị trí CFO/COO, hành nghề pháp lý xuyên biên giới, tài chính, thuế và quản trị AI. Ông tập trung vào đầu tư, M&A, tài chính, quản trị doanh nghiệp, kiểm soát nội bộ và phối hợp thuế xuyên biên giới.
+              Từ tháng 5/2024, Franc Liu chủ yếu làm việc tại Hà Nội, đồng thời duy trì quan hệ hành nghề luật Trung Quốc với Shanghai Winglobal Law Firm. Ông có nền tảng công nghệ, nhiều năm kinh nghiệm ở các vị trí lãnh đạo cốt lõi của doanh nghiệp, bao gồm CFO/COO, kiểm toán Big Four, PE/VC, pháp lý xuyên biên giới và triển khai AI.
             </p>
             <p>
-              Franc Liu là Đối tác cấp cao của HNQD Việt Nam và tham gia hợp tác trong các công việc xuyên biên giới. Dịch vụ pháp lý tại mỗi quốc gia được cung cấp thông qua tổ chức có giấy phép phù hợp và hợp đồng dịch vụ chính thức.
+              Franc Liu là Luật sư thành viên cao cấp và Đồng Luật sư điều hành của HNQD Việt Nam. Ông có giấy phép hành nghề tại Việt Nam do Bộ Tư pháp Việt Nam cấp và là U.S. CPA (AICPA). Tại công ty luật, ông tập trung vào khách hàng sử dụng tiếng Anh, tài chính, M&A, quyết định của ban lãnh đạo, dữ liệu và quản trị AI. Dịch vụ pháp lý cụ thể được cung cấp thông qua đúng chủ thể và người có đủ điều kiện theo hợp đồng chính thức.
             </p>
             <Link className="button button--dark" href="/contact">
               Liên hệ đội ngũ <span aria-hidden="true">↗</span>

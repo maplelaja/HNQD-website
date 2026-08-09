@@ -1,7 +1,15 @@
+"use client";
+
 import Link from "next/link";
-import { languageNav, primaryNav, site } from "@/lib/site";
+import { usePathname } from "next/navigation";
+import { languageNav, primaryNav, site, vietnamesePrimaryNav } from "@/lib/site";
 
 export function SiteHeader() {
+  const pathname = usePathname();
+  const isVietnamese = pathname.startsWith("/vi");
+  const navItems = isVietnamese ? vietnamesePrimaryNav : primaryNav;
+  const ctaHref = isVietnamese ? "/vi/lien-he" : "/contact";
+  const ctaLabel = isVietnamese ? "Trao đổi vụ việc" : "预约事项研判";
   return (
     <>
       <div className="legal-strip">
@@ -21,7 +29,7 @@ export function SiteHeader() {
           </Link>
 
           <nav className="desktop-nav" aria-label="主导航">
-            {primaryNav.map((item) => (
+            {navItems.map((item) => (
               <Link href={item.href} key={item.href}>
                 {item.label}
               </Link>
@@ -36,8 +44,8 @@ export function SiteHeader() {
             ))}
           </nav>
 
-          <Link className="button button--small button--dark header-cta" href="/contact">
-            预约事项研判
+          <Link className="button button--small button--dark header-cta" href={ctaHref}>
+            {ctaLabel}
           </Link>
 
           <details className="mobile-menu">
@@ -47,7 +55,7 @@ export function SiteHeader() {
               <span />
             </summary>
             <nav aria-label="移动端导航">
-              {primaryNav.map((item) => (
+              {navItems.map((item) => (
                 <Link href={item.href} key={item.href}>
                   {item.label}
                 </Link>
@@ -59,8 +67,8 @@ export function SiteHeader() {
                   </Link>
                 ))}
               </div>
-              <Link className="button button--dark" href="/contact">
-                预约事项研判
+              <Link className="button button--dark" href={ctaHref}>
+                {ctaLabel}
               </Link>
             </nav>
           </details>

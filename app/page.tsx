@@ -168,11 +168,11 @@ export default function Home() {
             <p className="eyebrow eyebrow--light">VIETNAM-BASED · BILINGUAL · CROSS-BORDER</p>
             <h2>长期在越南工作的中越跨境律师</h2>
             <p className="feature-lead">
-              陈金林律师担任越南和义观达主任、高级合伙人，具备中国与越南律师资格，可使用中文和越南语工作。自2019年起持续深耕越南，重点处理投资落地、劳动人事、商业秘密、建设工程与争议解决。
+              陈金林律师担任越南和义观达主任、高级合伙人，具备中国律师资格，并持有越南司法部颁发的在越南执业许可，可使用中文和越南语工作。自2019年起持续深耕越南，重点处理投资落地、劳动人事、商业秘密、建设工程与争议解决。
             </p>
             <div className="credential-line">
               <span>事务所主任</span>
-              <span>中越律师资格</span>
+              <span>中国律师资格 · 越南执业许可</span>
               <span>中文与越南语工作</span>
               <span>自2019年深耕越南</span>
               <span>仲裁与争议解决</span>

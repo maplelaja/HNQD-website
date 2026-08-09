@@ -20,6 +20,14 @@ export const primaryNav = [
   { href: "/contact", label: "联系" },
 ];
 
+export const vietnamesePrimaryNav = [
+  { href: "/vi/gioi-thieu", label: "Giới thiệu" },
+  { href: "/vi/dich-vu", label: "Dịch vụ" },
+  { href: "/vi/doi-ngu", label: "Đội ngũ" },
+  { href: "/vi/goc-nhin", label: "Góc nhìn" },
+  { href: "/vi/lien-he", label: "Liên hệ" },
+];
+
 export const languageNav = [
   { href: "/", label: "中", longLabel: "中文" },
   { href: "/vi", label: "VI", longLabel: "Tiếng Việt" },

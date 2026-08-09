@@ -5,7 +5,7 @@ import { JsonLd } from "@/components/JsonLd";
 export const metadata: Metadata = {
   title: "刘锋律师｜英文法律服务、财务资本与企业经营",
   description:
-    "刘锋（Feng Liu，英文著作署名Franc Liu）是越南和义观达高级合伙人及英文法律服务负责人，拥有十五年制造业与高科技企业CFO/COO经验。",
+    "刘锋律师是越南和义观达高级合伙人、联席主任律师，具有技术、多年企业核心高管（CFO/COO）、Big Four审计、PE/VC和跨境法律背景。",
   alternates: {
     canonical: "/professionals/feng-liu",
     languages: {
@@ -22,11 +22,11 @@ export default function FengLiuPage() {
     mainEntity: {
       "@type": "Person",
       "@id": "/professionals/feng-liu/#person",
-      name: "Feng Liu",
-      alternateName: ["刘锋", "Franc Liu"],
-      jobTitle: "Senior Partner and Head of English Legal Services",
+      name: "刘锋",
+      alternateName: ["Franc Liu"],
+      jobTitle: "Senior Partner and Co-Managing Partner",
       description:
-        "Senior partner and head of English legal services with 15 years of CFO/COO experience in manufacturing and high-technology enterprises, focusing on cross-border finance, tax, operations and AI governance.",
+        "Senior partner with extensive experience in core corporate leadership roles, including CFO/COO positions, Big Four audit, private equity and cross-border law.",
       affiliation: {
         "@type": "LegalService",
         "@id": "/#organization",
@@ -57,9 +57,9 @@ export default function FengLiuPage() {
         <div className="container profile-hero__grid">
           <div className="profile-monogram" aria-hidden="true">刘</div>
           <div>
-            <p className="eyebrow eyebrow--light">FENG LIU · 刘锋 · FRANC LIU</p>
+            <p className="eyebrow eyebrow--light">FRANC LIU · 刘锋</p>
             <h1>
-              <span>SENIOR PARTNER · CROSS-BORDER LAWYER · FORMER CFO/COO</span>
+              <span>SENIOR PARTNER · CO-MANAGING PARTNER</span>
               懂经营、财务与资本的越南跨境律师
             </h1>
             <p className="profile-hero__lead">
@@ -67,8 +67,8 @@ export default function FengLiuPage() {
             </p>
             <div className="profile-stats">
               <div>
-                <strong>15年</strong>
-                <span>CFO/COO经历</span>
+                <strong>多年</strong>
+                <span>企业核心高管（CFO/COO）经验</span>
               </div>
               <div>
                 <strong>5年</strong>
@@ -91,7 +91,7 @@ export default function FengLiuPage() {
           </aside>
           <div className="content-grid__body">
             <p>
-              刘锋律师的职业路径横跨PE/VC、企业CFO/COO、法律、财务税务与AI。这使他能够从董事会和经营者的角度理解项目，而不是把企业问题压缩成单一法条。
+              刘锋律师担任越南和义观达高级合伙人、联席主任律师。自2024年5月起，他主要常驻河内开展越南业务，同时保留与上海瀛东律师事务所（英文名：Shanghai Winglobal Law Firm）的中国法执业关系。他具有技术、多年企业核心高管（CFO/COO）、Big Four审计、PE/VC、跨境法律及AI实施背景。
             </p>
             <blockquote className="quote-block">
               “专业意见的终点，不是展示规则，而是帮助管理层作出更好的决定。”
@@ -107,12 +107,12 @@ export default function FengLiuPage() {
 
             <h2>教育、资格与著作</h2>
             <p>
-              刘锋律师毕业于北京大学，并取得美国南加州大学MBA学位；具有美国注册会计师及中国税务师背景。其英文著作《法币改革与美国白银政策：从历史的角度看中美货币政策的互动》在美国Amazon网站有售，是研究20世纪30年代中美货币政策互动的权威著作。
+              刘锋律师毕业于北京大学，并取得美国南加州大学MBA学位；为U.S. CPA（AICPA），并具有中国税务师背景。他持有越南司法部颁发的在越南执业许可。其英文货币政策权威著作体现了英文研究、跨学科分析及政策冲击研究能力。<a href="https://www.amazon.com/dp/3659394726" target="_blank" rel="noreferrer">查看Amazon图书页面</a>。
             </p>
 
             <h2>英文法律服务与企业经营经验</h2>
             <p>
-              刘锋律师是越南和义观达律师事务所英文法律服务的负责人。此外，他担任制造业和高科技企业的CFO/COO长达15年，对企业从研发、供应链管理、生产制造到投融资的各个环节均非常熟悉。对跨境财税问题有着丰富的处理经验，擅长将财税法律问题与企业经营结合起来，设计结合客户实际情况的最优方案。
+              在律所中，他重点参与英文客户、财务资本、并购投资、董事会决策、数据与AI治理，以及需要法律、财务和运营共同判断的事项。具体法律服务由相应承接主体及适格专业人员依正式委托提供。
             </p>
           </div>
         </div>

@@ -10,6 +10,11 @@ const routes = [
   "/professionals/zhang-jianli",
   "/professionals/feng-liu",
   "/vi",
+  "/vi/gioi-thieu",
+  "/vi/dich-vu",
+  "/vi/doi-ngu",
+  "/vi/goc-nhin",
+  "/vi/lien-he",
   "/vi/chuyen-gia/chen-jinlin",
   "/vi/chuyen-gia/feng-liu",
   "/insights",
@@ -130,11 +135,12 @@ test("content pages expose GEO and accessibility basics", async () => {
   }
 
   const person = await (await render("/professionals/feng-liu")).text();
-  assert.match(person, /"alternateName":\["刘锋","Franc Liu"\]/);
-  assert.doesNotMatch(person, /上海瀛东律师事务所/);
+  assert.match(person, /"name":"刘锋","alternateName":\["Franc Liu"\]/);
   assert.match(person, /"affiliation":\{"@type":"LegalService","@id":"\/#organization"/);
-  assert.match(person, /英文法律服务的负责人/);
-  assert.match(person, /美国Amazon网站有售/);
+  assert.match(person, /高级合伙人、联席主任律师/);
+  assert.match(person, /查看Amazon图书页面/);
+  assert.doesNotMatch(person, /15年|十五年|15 years/);
+  assert.match(person, /Shanghai Winglobal Law Firm/);
   assert.doesNotMatch(person, /中文网站不把刘锋律师作为越南在地服务的主要负责人/);
 
   const chen = await (await render("/professionals/chen-jinlin")).text();
@@ -172,13 +178,13 @@ test("robots and sitemap routes are available", async () => {
   assert.match(robotsText, /OAI-SearchBot/);
   assert.match(
     robotsText,
-    /https:\/\/vietnamlawyer\.ai\/sitemap\.xml/,
+    /https:\/\/vietnamlawyers\.ai\/sitemap\.xml/,
   );
 
   const sitemap = await render("/sitemap.xml");
   assert.equal(sitemap.status, 200);
   const xml = await sitemap.text();
-  assert.match(xml, /https:\/\/vietnamlawyer\.ai/);
+  assert.match(xml, /https:\/\/vietnamlawyers\.ai/);
   assert.doesNotMatch(xml, /localhost/);
   assert.match(xml, /\/professionals\/chen-jinlin/);
   assert.match(xml, /\/professionals\/zhang-jianli/);
