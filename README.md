@@ -51,7 +51,7 @@ node --test tests/rendered-html.test.mjs
 
 当前Cloudflare Workers公开地址：
 
-<https://vietnamlawyer.ai>
+<https://vietnamlawyers.ai>
 
 部署命令：
 
@@ -59,7 +59,7 @@ node --test tests/rendered-html.test.mjs
 npm run deploy:cloudflare
 ```
 
-`SITE_URL`已配置为上述生产地址，`robots.txt`与`sitemap.xml`会输出该正式基址。`www.vietnamlawyer.ai`、`vietnamlawyers.ai`及`www.vietnamlawyers.ai`均永久跳转到主域名。
+`SITE_URL`已配置为上述生产地址，`robots.txt`与`sitemap.xml`会输出该正式基址。`www.vietnamlawyers.ai`永久跳转到主域名。个人站使用独立域名`vietnamlawyer.ai`，不属于本项目的路由或跳转范围。
 
 ## 后续上线事项
 

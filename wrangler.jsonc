@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "vn-law-firm",
+  "name": "hnqd-vietnam-law-firm",
   "account_id": "72763d04fbd722d67e8797beafcf7cc1",
   "compatibility_date": "2026-07-24",
   "compatibility_flags": [
@@ -17,14 +17,6 @@
   },
   "routes": [
     {
-      "pattern": "vietnamlawyer.ai",
-      "custom_domain": true
-    },
-    {
-      "pattern": "www.vietnamlawyer.ai",
-      "custom_domain": true
-    },
-    {
       "pattern": "vietnamlawyers.ai",
       "custom_domain": true
     },
@@ -34,6 +26,6 @@
     }
   ],
   "vars": {
-    "SITE_URL": "https://vietnamlawyer.ai"
+    "SITE_URL": "https://vietnamlawyers.ai"
   }
 }

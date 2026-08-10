@@ -28,12 +28,10 @@ interface ExecutionContext {
 const worker = {
   async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
-    const canonicalHost = "vietnamlawyer.ai";
+    const canonicalHost = "vietnamlawyers.ai";
     const redirectHosts = new Set([
-      "www.vietnamlawyer.ai",
-      "vietnamlawyers.ai",
       "www.vietnamlawyers.ai",
-      "vn-law-firm.hnqd.workers.dev",
+      "hnqd-vietnam-law-firm.hnqd.workers.dev",
     ]);
 
     if (redirectHosts.has(url.hostname)) {
