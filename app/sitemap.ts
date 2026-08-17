@@ -11,6 +11,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/professionals/chen-jinlin",
     "/professionals/zhang-jianli",
     "/professionals/feng-liu",
+    "/professionals/zhang-huange",
+    "/professionals/liao-xiaoying",
     "/vi",
     "/vi/gioi-thieu",
     "/vi/dich-vu",
@@ -19,6 +21,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/vi/lien-he",
     "/vi/chuyen-gia/chen-jinlin",
     "/vi/chuyen-gia/feng-liu",
+    "/vi/chuyen-gia/zhang-huange",
+    "/vi/chuyen-gia/liao-xiaoying",
     "/insights",
     "/insights/vietnam-market-entry-decision-sequence",
     "/insights/vietnam-data-compliance",
@@ -30,7 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return routes.map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date("2026-08-10"),
+    lastModified: new Date("2026-08-17"),
     changeFrequency: route.startsWith("/insights") ? "monthly" : "quarterly",
     priority:
       route === ""

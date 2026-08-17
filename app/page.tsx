@@ -4,9 +4,9 @@ import { JsonLd } from "@/components/JsonLd";
 import { serviceStages, site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "越南跨境法律与企业决策",
+  title: "企业家的越南拓展顾问",
   description:
-    "立足河内、连接中国资源，越南和义观达律师事务所帮助跨境企业把越南法律、交易、财税与经营问题转化为可执行决策。",
+    "越南和义观达律师事务所立足河内，作为企业家的越南拓展顾问，连接法律、交易、财税、治理与本地执行资源。",
 };
 
 const proofPoints = [
@@ -79,15 +79,14 @@ export default function Home() {
       <section className="home-hero">
         <div className="container home-hero__grid home-hero__grid--single">
           <div className="home-hero__copy">
-            <p className="eyebrow">VIETNAM · CHINA · CROSS-BORDER</p>
+            <p className="eyebrow">VIETNAM EXPANSION ADVISOR</p>
             <h1>
-              在越南，
+              企业家的
               <br />
-              把复杂问题变成
-              <span>可执行决策。</span>
+              <span>越南拓展顾问。</span>
             </h1>
             <p className="home-hero__lead">
-              越南和义观达律师事务所立足河内，为中国企业及国际客户提供市场进入、合规经营、财税与经营优化、企业信贷与融资IPO、企业境外经营保险、企业退出及跨境争议解决与维权等法律服务。
+              从一个真实机会开始，我们协助企业管理层识别越南市场机会、设计交易与落地路径，并协调法律、财税、治理和本地执行问题。
             </p>
             <div className="hero-actions">
               <Link className="button button--gold" href="/contact">

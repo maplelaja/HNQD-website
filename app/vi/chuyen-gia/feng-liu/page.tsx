@@ -40,7 +40,7 @@ export default function FengLiuVietnamesePage() {
       <JsonLd data={schema} />
       <section className="profile-hero">
         <div className="container profile-hero__grid">
-          <div className="profile-monogram" aria-hidden="true">刘</div>
+          <img src="/images/franc-liu-speaking.webp" alt="Luật sư Franc Liu phát biểu tại một sự kiện về mở rộng kinh doanh quốc tế" />
           <div>
             <p className="eyebrow eyebrow--light">FRANC LIU · 刘锋</p>
             <h1>

@@ -55,7 +55,7 @@ export default function FengLiuPage() {
       <JsonLd data={personSchema} />
       <section className="profile-hero">
         <div className="container profile-hero__grid">
-          <div className="profile-monogram" aria-hidden="true">刘</div>
+          <img src="/images/franc-liu-speaking.webp" alt="刘锋律师在中国企业出海主题活动上发言" />
           <div>
             <p className="eyebrow eyebrow--light">FRANC LIU · 刘锋</p>
             <h1>

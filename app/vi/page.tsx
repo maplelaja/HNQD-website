@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     absolute: "HNQD Việt Nam | Dịch vụ pháp lý xuyên biên giới tại Việt Nam",
   },
   description:
-    "Công ty Luật TNHH Hòa Nghĩa Quan Đạt Việt Nam hỗ trợ doanh nghiệp đầu tư, giao dịch, quản trị, lao động, dữ liệu và giải quyết tranh chấp tại Việt Nam. Nội dung tiếng Việt giới thiệu luật sư Trần Kim Lâm và Franc Liu.",
+    "Công ty Luật TNHH Hòa Nghĩa Quan Đạt Việt Nam là cố vấn mở rộng tại Việt Nam cho doanh nhân, hỗ trợ đầu tư, giao dịch, quản trị, vận hành và giải quyết tranh chấp.",
   alternates: {
     canonical: "/vi",
     languages: {
@@ -37,10 +37,10 @@ export default function VietnameseHomePage() {
       <section className="language-hero language-hero--vi">
         <div className="container language-hero__grid">
           <div>
-            <p className="eyebrow eyebrow--light">VIỆT NAM · TRUNG QUỐC · XUYÊN BIÊN GIỚI</p>
-            <h1>Tư vấn pháp lý gắn với giao dịch, tài chính và vận hành thực tế.</h1>
+            <p className="eyebrow eyebrow--light">CỐ VẤN MỞ RỘNG TẠI VIỆT NAM</p>
+            <h1>Cố vấn mở rộng tại Việt Nam cho doanh nhân.</h1>
             <p className="language-hero__lead">
-              Đặt văn phòng tại Hà Nội, chúng tôi hỗ trợ doanh nghiệp Trung Quốc và doanh nghiệp quốc tế đầu tư, vận hành, giao dịch và xử lý tranh chấp tại Việt Nam.
+              Từ một cơ hội kinh doanh thực tế, chúng tôi hỗ trợ ban lãnh đạo nhận diện cơ hội, thiết kế lộ trình giao dịch và triển khai, đồng thời phối hợp pháp lý, tài chính, quản trị và thực thi tại Việt Nam.
             </p>
             <Link className="button button--gold" href="/contact">
               Trao đổi vụ việc <span aria-hidden="true">↗</span>
@@ -54,7 +54,7 @@ export default function VietnameseHomePage() {
               <Link href="/vi/chuyen-gia/chen-jinlin">Xem hồ sơ →</Link>
             </article>
             <article>
-              <div className="language-person-mark" aria-hidden="true">刘</div>
+              <img src="/images/franc-liu-speaking.webp" alt="Luật sư Franc Liu" />
               <p>PHÁP LÝ · TÀI CHÍNH · QUẢN TRỊ</p>
               <h2>Franc Liu</h2>
               <Link href="/vi/chuyen-gia/feng-liu">Xem hồ sơ →</Link>

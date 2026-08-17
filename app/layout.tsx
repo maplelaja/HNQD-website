@@ -15,12 +15,12 @@ export async function generateMetadata(): Promise<Metadata> {
     (host.includes("localhost") ? "http" : "https");
   const origin = `${protocol}://${host}`;
   const description =
-    "越南和义观达律师事务所立足河内，为中国企业及国际客户提供越南投资、公司治理、并购交易、劳动、数据合规与争议解决服务。";
+    "越南和义观达律师事务所是企业家的越南拓展顾问，立足河内，为中国企业及国际客户连接投资、交易、治理、经营与本地执行资源。";
 
   return {
     metadataBase: new URL(origin),
     title: {
-      default: "越南和义观达律师事务所｜越南跨境法律与企业服务",
+      default: "越南和义观达律师事务所｜企业家的越南拓展顾问",
       template: "%s｜越南和义观达律师事务所",
     },
     description,
@@ -44,7 +44,7 @@ export async function generateMetadata(): Promise<Metadata> {
       type: "website",
       locale: "zh_CN",
       siteName: "越南和义观达律师事务所",
-      title: "越南和义观达律师事务所｜在越南，把复杂问题变成可执行决策",
+      title: "越南和义观达律师事务所｜企业家的越南拓展顾问",
       description,
       url: origin,
       images: [

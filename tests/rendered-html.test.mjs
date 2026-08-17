@@ -9,6 +9,8 @@ const routes = [
   "/professionals/chen-jinlin",
   "/professionals/zhang-jianli",
   "/professionals/feng-liu",
+  "/professionals/zhang-huange",
+  "/professionals/liao-xiaoying",
   "/vi",
   "/vi/gioi-thieu",
   "/vi/dich-vu",
@@ -17,6 +19,8 @@ const routes = [
   "/vi/lien-he",
   "/vi/chuyen-gia/chen-jinlin",
   "/vi/chuyen-gia/feng-liu",
+  "/vi/chuyen-gia/zhang-huange",
+  "/vi/chuyen-gia/liao-xiaoying",
   "/insights",
   "/insights/vietnam-market-entry-decision-sequence",
   "/insights/vietnam-data-compliance",
@@ -83,7 +87,7 @@ test("homepage contains the finished brand, navigation, and social metadata", as
   const html = await response.text();
 
   assert.match(html, /越南和义观达律师事务所/);
-  assert.match(html, /在越南，[\s\S]*把复杂问题变成/);
+  assert.match(html, /企业家的[\s\S]*越南拓展顾问/);
   assert.match(html, /专业服务/);
   assert.match(html, /陈金林律师/);
   assert.match(html, /预约事项研判/);
@@ -116,6 +120,8 @@ test("content pages expose GEO and accessibility basics", async () => {
     "/professionals/chen-jinlin",
     "/professionals/zhang-jianli",
     "/professionals/feng-liu",
+    "/professionals/zhang-huange",
+    "/professionals/liao-xiaoying",
     "/vi",
     "/insights/vietnam-market-entry-decision-sequence",
     "/insights/vietnam-data-compliance",
@@ -147,9 +153,23 @@ test("content pages expose GEO and accessibility basics", async () => {
   assert.match(chen, /"alternateName":\["陈金林","Chen Jinlin"\]/);
   assert.match(chen, /中文和越南语/);
 
+  const team = await (await render("/team")).text();
+  assert.match(team, /张黄娥律师、法学博士/);
+  assert.match(team, /廖晓颖博士/);
+  assert.match(team, /学术支持/);
+  assert.doesNotMatch(team, /新增专业力量|张道德律师/);
+  assert.match(team, /zhang-jianli-portrait\.webp/);
+  assert.match(team, /franc-liu-speaking\.webp/);
+
   const vietnamese = await (await render("/vi")).text();
   assert.match(vietnamese, /Trần Kim Lâm/);
   assert.match(vietnamese, /Franc Liu/);
+  assert.match(vietnamese, /Cố vấn mở rộng tại Việt Nam cho doanh nhân/);
+
+  for (const route of routes) {
+    const html = await (await render(route)).text();
+    assert.doesNotMatch(html, /今创集团|Jinchuang|企业家的全球顾问/i, route);
+  }
 
   const article = await (
     await render("/insights/vietnam-data-compliance")
@@ -189,6 +209,9 @@ test("robots and sitemap routes are available", async () => {
   assert.match(xml, /\/professionals\/chen-jinlin/);
   assert.match(xml, /\/professionals\/zhang-jianli/);
   assert.match(xml, /\/professionals\/feng-liu/);
+  assert.match(xml, /\/professionals\/zhang-huange/);
+  assert.match(xml, /\/professionals\/liao-xiaoying/);
+  assert.doesNotMatch(xml, /zhang-daode/);
   assert.match(xml, /\/vi\/chuyen-gia\/chen-jinlin/);
   assert.match(xml, /\/insights\/vietnam-data-compliance/);
   assert.match(xml, /\/insights\/vietnam-foreign-investment-establishment/);

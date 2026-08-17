@@ -10,11 +10,11 @@
 
 ## Positioning
 
-“扎根越南、连接中国资源、以国际标准服务跨境企业的越南法律团队。”
+“企业家的越南拓展顾问。”
 
 Primary message:
 
-“在越南，把复杂问题变成可执行决策。”
+“从真实机会出发，连接越南市场判断、交易设计、法律合规、治理与本地执行。”
 
 ## Brand pillars
 
@@ -27,6 +27,11 @@ Primary message:
 
 - Chinese: Chen Jinlin is the primary professional voice; Jianli Zhang receives selective visibility for transactions and China-side coordination; Feng Liu receives lower visibility.
 - Vietnamese: Chen Jinlin and Feng Liu receive balanced visibility.
+
+## Academic support
+
+- Zhang Huang'e and Liao Xiaoying are presented separately under academic support.
+- Academic support strengthens Vietnam-law research, comparative-law analysis and professional resource connections; it is not presented as a recent personnel announcement or as a substitute for formally retained legal service.
 
 ## Chen Jinlin entity
 

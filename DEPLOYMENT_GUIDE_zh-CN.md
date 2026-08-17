@@ -10,8 +10,8 @@
 - 已生成`robots.txt`、`sitemap.xml`、社交分享卡和站点图标；
 - 构建、页面渲染、内部链接、元数据及基础可访问性测试已通过；
 - 当前没有在线表单，不会通过网站收集客户材料；
-- 第1版已公开部署至Cloudflare Workers：
-  <https://vietnamlawyer.ai>；
+- 律所站已公开部署至Cloudflare Workers：
+  <https://vietnamlawyers.ai>；
 - `SITE_URL`、`robots.txt`与`sitemap.xml`已使用上述公网地址；
 - 原Codex Sites版本保留为内部历史部署，不作为对外正式入口。
 

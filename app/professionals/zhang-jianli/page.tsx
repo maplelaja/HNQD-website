@@ -38,11 +38,9 @@ export default function ZhangJianliPage() {
   return (
     <>
       <JsonLd data={personSchema} />
-      <section className="profile-hero profile-hero--monogram">
+      <section className="profile-hero">
         <div className="container profile-hero__grid">
-          <div className="profile-monogram" aria-hidden="true">
-            张
-          </div>
+          <img src="/images/zhang-jianli-portrait.webp" alt="张建立律师" />
           <div>
             <p className="eyebrow eyebrow--light">JIANLI ZHANG · 张建立</p>
             <h1>

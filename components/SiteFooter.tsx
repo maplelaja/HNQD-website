@@ -21,8 +21,8 @@ export function SiteFooter() {
           </Link>
           <p className="footer-intro">
             {isVietnamese
-              ? "Hiện diện tại Việt Nam, hiểu doanh nghiệp xuyên biên giới và tổ chức công việc theo tiêu chuẩn quốc tế."
-              : "扎根越南、理解中国企业，以国际化视野处理法律、交易、财税与经营问题。"}
+              ? "Cố vấn mở rộng tại Việt Nam cho doanh nhân, kết nối pháp lý, giao dịch, tài chính, quản trị và triển khai tại chỗ."
+              : "企业家的越南拓展顾问：扎根越南、理解中国企业，以国际化视野处理法律、交易、财税、治理与经营问题。"}
           </p>
         </div>
         <div>
