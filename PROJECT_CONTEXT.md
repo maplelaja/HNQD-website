@@ -28,10 +28,10 @@ Primary message:
 - Chinese: Chen Jinlin is the primary professional voice; Jianli Zhang receives selective visibility for transactions and China-side coordination; Feng Liu receives lower visibility.
 - Vietnamese: Chen Jinlin and Feng Liu receive balanced visibility.
 
-## Academic support
+## Temporarily hidden professional pages — 2026-09-28
 
-- Zhang Huang'e and Liao Xiaoying are presented separately under academic support.
-- Academic support strengthens Vietnam-law research, comparative-law analysis and professional resource connections; it is not presented as a recent personnel announcement or as a substitute for formally retained legal service.
+- The public pages and all Chinese- and Vietnamese-language site entries for Dr. Liao Xiaoying and the Vietnamese Dr. Truong (currently represented in the repository as Zhang Huang'e) are temporarily unavailable.
+- Their routes must return 404 and must not appear in navigation, team listings, structured data, or the sitemap until the user expressly authorizes restoration.
 
 ## Chen Jinlin entity
 

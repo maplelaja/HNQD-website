@@ -35,23 +35,6 @@ const corePeople = [
   },
 ];
 
-const academicSupport = [
-  {
-    initials: "张",
-    name: "张黄娥律师、法学博士",
-    role: "越南法律与学术顾问",
-    bio: "中正大学法学博士，现任河内国家大学所属法律大学讲师、硕士生导师。长期研究越南法律体系、民商法与投资法，为本地法律研究、司法实务理解、专业资源连接和人才培养提供支持。",
-    href: "/professionals/zhang-huange",
-  },
-  {
-    initials: "廖",
-    name: "廖晓颖博士",
-    role: "跨境法律研究顾问",
-    bio: "华东政法大学法学博士，现任河内国家大学所属法律大学访问学者，兼具中国法与越南法研究背景，关注中越比较法、跨境法律服务及国际贸易与投资合规。",
-    href: "/professionals/liao-xiaoying",
-  },
-];
-
 export default function TeamPage() {
   return (
     <>
@@ -83,32 +66,6 @@ export default function TeamPage() {
                   查看完整介绍 <span aria-hidden="true">↗</span>
                 </Link>
               ) : null}
-            </article>
-          ))}
-        </div>
-      </section>
-      <section className="content-section content-section--sand">
-        <div className="container section-heading">
-          <div>
-            <p className="eyebrow">ACADEMIC SUPPORT</p>
-            <h2>学术支持：以越南法与比较法研究增强项目判断</h2>
-          </div>
-          <p>
-            学术支持用于深化规则研究、比较法分析和本地专业资源连接；具体法律服务仍根据项目范围、执业资格与正式委托安排提供。
-          </p>
-        </div>
-        <div className="container team-grid team-grid--academic">
-          {academicSupport.map((person) => (
-            <article className="person-card person-card--academic" key={person.name}>
-              <div className="person-card__mark" aria-hidden="true">
-                {person.initials}
-              </div>
-              <h2>{person.name}</h2>
-              <p className="person-card__role">{person.role}</p>
-              <p className="person-card__bio">{person.bio}</p>
-              <Link href={person.href}>
-                查看学术介绍 <span aria-hidden="true">↗</span>
-              </Link>
             </article>
           ))}
         </div>
