@@ -32,6 +32,8 @@ Primary message:
 
 - The public pages and all Chinese- and Vietnamese-language site entries for Dr. Liao Xiaoying and the Vietnamese Dr. Truong (currently represented in the repository as Zhang Huang'e) are temporarily unavailable.
 - Their routes must return 404 and must not appear in navigation, team listings, structured data, or the sitemap until the user expressly authorizes restoration.
+- Source status: implemented in commit `4f19a15` and verified locally on 2026-09-28.
+- Production status: Cloudflare deployment is still pending. Treat the current public site as potentially serving the prior version until a successful production deployment and live 404 check are recorded.
 
 ## Chen Jinlin entity
 
