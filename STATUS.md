@@ -2,9 +2,15 @@
 
 ## Legal series — 2026-11-10
 
-- Ready for publication: 43 securities/capital-markets articles and 34 tax articles in two new Chinese-language Insights columns.
+- Published on the formal domain: 43 securities/capital-markets articles and 34 tax articles in two new Chinese-language Insights columns, `/insights/vietnam-securities` and `/insights/vietnam-tax`.
 - Securities chapters 02 and 09 held for the pre-finalization checks explicitly requested in those source files. Four internal outline/editing/index files excluded.
-- Local build and 8 regression tests pass. Production publication pending at this checkpoint; older September connectivity records below are historical.
+- Local build and 8 regression tests pass. Live production verification passed all 176 checks (77 articles, 2 columns, 92 images, sitemap and 4 hidden-profile 404s). Older September connectivity records below are historical.
+
+### Publication checkpoint — 2026-11-10
+
+- Source commit `6476cc7e6c35a2978ef907dedb17f88e469b703a` synchronized to the Sites source repository after splitting the 215 MB image upload into batches below its 64 MB push limit.
+- Sites version 4 deployment `appgdep_6af2c981c740819189b3e5f60aff65a3` succeeded at `https://hnqd-vietnam-law-firm.kh-ng-gian-l-0084.chatgpt.site`.
+- Formal-domain deployment completed after successful Wrangler OAuth renewal: Worker `hnqd-vietnam-law-firm`, version `d741bfc4-9aca-4a0f-b087-414d73ac07bc`, serving `vietnamlawyers.ai` and `www.vietnamlawyers.ai`. The earlier column 404 and stale OAuth callback error are resolved. Live checks were run against `https://vietnamlawyers.ai` with `scripts/verify-live-series.mjs`.
 
 ## Current public-profile availability
 
@@ -15,7 +21,7 @@
 
 The profiles are also excluded from team listings and the sitemap. Do not restore public access without explicit user authorization.
 
-## Deployment and repository state — 2026-09-28
+## Deployment and repository state — 2026-09-28 (historical, superseded by the production result above)
 
 | Item | Status |
 | --- | --- |

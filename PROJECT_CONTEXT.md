@@ -32,10 +32,10 @@ Primary message:
 
 ## Temporarily hidden professional pages — 2026-09-28
 
-- The source removes the pages and all Chinese- and Vietnamese-language site entries for Dr. Liao Xiaoying and the Vietnamese Dr. Truong (currently represented in the repository as Zhang Huang'e). Production unavailability has not yet been verified.
+- The source removes the pages and all Chinese- and Vietnamese-language site entries for Dr. Liao Xiaoying and the Vietnamese Dr. Truong (currently represented in the repository as Zhang Huang'e). All four former production URLs were verified as HTTP 404 on 2026-11-10.
 - Their routes must return 404 and must not appear in navigation, team listings, structured data, or the sitemap until the user expressly authorizes restoration.
 - Source status: implemented in commit `4f19a15` and verified locally on 2026-09-28.
-- Production status: Cloudflare deployment is still pending. Treat the current public site as potentially serving the prior version until a successful production deployment and live 404 check are recorded.
+- Production status: deployed to Cloudflare Worker `hnqd-vietnam-law-firm`, version `d741bfc4-9aca-4a0f-b087-414d73ac07bc` on 2026-11-10. Formal-domain publication requires deploying this Worker; a successful Sites preview deployment alone did not update the domain. Repeat `node scripts/verify-live-series.mjs` after future deployments.
 
 ## Chen Jinlin entity
 

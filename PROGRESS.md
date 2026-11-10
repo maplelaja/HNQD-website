@@ -2,12 +2,15 @@
 
 ## 2026-11-10 — Securities and tax legal series
 
+- Production completed: Wrangler OAuth renewal succeeded and the existing Cloudflare Worker `hnqd-vietnam-law-firm` was deployed to `vietnamlawyers.ai` and `www.vietnamlawyers.ai`, version `d741bfc4-9aca-4a0f-b087-414d73ac07bc`. Live verification on `https://vietnamlawyers.ai` passed all 176 checks: 77 articles, 2 columns, 92 images, sitemap and the 4 hidden-profile URLs (404).
+- Earlier publishing checkpoint (resolved): Sites version 4 succeeded, but the formal domain still served the old Worker. Direct deployment above resolved that discrepancy; the stale localhost OAuth error page can be closed.
+
 - Added `/insights/vietnam-securities` (43 articles) and `/insights/vietnam-tax` (34 articles), linked from Insights, with full Markdown-derived text, tables, original references, local images, article metadata, previous/next navigation and sitemap coverage.
 - Excluded four internal editing/outline/publication-index files. Held securities chapters 02 and 09 because their sources explicitly require pre-finalization legal verification.
 - Original imported Markdown is retained in `content/legal-series/`; source hashes and selection decisions are in `docs/legal-series-import-report.json`. Sources were reproduced, not independently re-certified as current legal advice.
-- Build and all 8 regression tests passed, including every new article route, local image existence, sitemap inclusion, unknown-route 404 and continued removal of the two academic profiles. Publication pending at this checkpoint.
+- Build and all 8 regression tests passed, including every new article route, local image existence, sitemap inclusion, unknown-route 404 and continued removal of the two academic profiles. Live checks are reproducible with `node scripts/verify-live-series.mjs`. These are availability/content checks, not a new legal review or visual-layout sign-off.
 
-## 2026-09-28 — Temporarily hide two academic profiles
+## 2026-09-28 — Temporarily hide two academic profiles (historical; production completed above)
 
 - Removed public team-listing entries and sitemap entries for Dr. Liao Xiaoying and the Vietnamese Dr. Truong profile (repository route: `zhang-huange`).
 - Removed their Chinese and Vietnamese route source files so the four former profile URLs return HTTP 404.
