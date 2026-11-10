@@ -1,5 +1,12 @@
 # Progress
 
+## 2026-11-10 — Securities and tax legal series
+
+- Added `/insights/vietnam-securities` (43 articles) and `/insights/vietnam-tax` (34 articles), linked from Insights, with full Markdown-derived text, tables, original references, local images, article metadata, previous/next navigation and sitemap coverage.
+- Excluded four internal editing/outline/publication-index files. Held securities chapters 02 and 09 because their sources explicitly require pre-finalization legal verification.
+- Original imported Markdown is retained in `content/legal-series/`; source hashes and selection decisions are in `docs/legal-series-import-report.json`. Sources were reproduced, not independently re-certified as current legal advice.
+- Build and all 8 regression tests passed, including every new article route, local image existence, sitemap inclusion, unknown-route 404 and continued removal of the two academic profiles. Publication pending at this checkpoint.
+
 ## 2026-09-28 — Temporarily hide two academic profiles
 
 - Removed public team-listing entries and sitemap entries for Dr. Liao Xiaoying and the Vietnamese Dr. Truong profile (repository route: `zhang-huange`).

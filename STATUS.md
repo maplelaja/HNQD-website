@@ -1,5 +1,11 @@
 # Status
 
+## Legal series — 2026-11-10
+
+- Ready for publication: 43 securities/capital-markets articles and 34 tax articles in two new Chinese-language Insights columns.
+- Securities chapters 02 and 09 held for the pre-finalization checks explicitly requested in those source files. Four internal outline/editing/index files excluded.
+- Local build and 8 regression tests pass. Production publication pending at this checkpoint; older September connectivity records below are historical.
+
 ## Current public-profile availability
 
 | Profile | Chinese route | Vietnamese route | Public status |

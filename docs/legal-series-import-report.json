@@ -1,0 +1,554 @@
+{
+  "imported": [
+    {
+      "series": "vietnam-securities",
+      "filename": "00_导论_越南融资版图.md",
+      "slug": "chapter-00",
+      "sha256": "a5e139b039108b0b8705179e81a5b8e4b590d13fd6ffc1a9421117d13aa8d57a",
+      "characters": 11140
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "01_希望的起点_越南金融可控科技实验与外籍金融法官.md",
+      "slug": "chapter-01",
+      "sha256": "b7c409b1fa267a91376ebb23bed54c3220121b855bc0c669219d9a6b347938ba",
+      "characters": 10434
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "03_越南资本市场的金融工具及可使用的国际资本市场金融工具.md",
+      "slug": "chapter-03",
+      "sha256": "ca42e891128ac4b276a4a6591e6326d4e5de9200654109caa14abd440ce2f017",
+      "characters": 11818
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "04_越南监管体制与改革方向.md",
+      "slug": "chapter-04",
+      "sha256": "541786c64cadb9f64b94065df59a3da0773a1f852f339099c690e6e066e425bd",
+      "characters": 10394
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "05_外商投资_公司法与融资主体设计.md",
+      "slug": "chapter-05",
+      "sha256": "448fb7d81d29ca757d9bd26051f3163bf94a7a068852682aa91a3676bce64cd5",
+      "characters": 13266
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "06_中小企业与初创企业的_PEVC融资.md",
+      "slug": "chapter-06",
+      "sha256": "1043683090cc081ef130b9361fc5099483bf0b90c7920ff3f27b01ce6e2283c2",
+      "characters": 10994
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "07_外汇_账户与跨境资金流.md",
+      "slug": "chapter-07",
+      "sha256": "8493590258097265589e2698cf72792745a8f5de5353ba8b257e903116f800d9",
+      "characters": 10692
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "08_越南融资交易的文件体系.md",
+      "slug": "chapter-08",
+      "sha256": "090d1b0df60a6ea24df7c153cb66049b689d532ac983390d6fd0ba08bbb7246f",
+      "characters": 10194
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "10_越南境内银行贷款合同实务.md",
+      "slug": "chapter-10",
+      "sha256": "8e88d8f6668ae1ba0d5a42e26fd41a13218432099de1c33322e4f0129007d1d1",
+      "characters": 10545
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "11_中国母公司中国银行与越南子公司的跨境贷款.md",
+      "slug": "chapter-11",
+      "sha256": "2820da0d7ef1e6eea0c5395b2f0eb962c81942fe9b36fce87c807bfd72bd4e8e",
+      "characters": 13229
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "12_银团贷款项目融资与基础设施融资.md",
+      "slug": "chapter-12",
+      "sha256": "d41810af7b586c6f0c633d8761302a9c571e88bdb1834ee2fd2386e36703c2eb",
+      "characters": 9023
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "13_供应链金融贸易融资与保理.md",
+      "slug": "chapter-13",
+      "sha256": "3dab14acd305be5e207fe516cc6590c562c7d2850bc049c1fae135cc1bbc5f53",
+      "characters": 11659
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "14_企业债务重组与银行风险处置.md",
+      "slug": "chapter-14",
+      "sha256": "78d6eade48a62e8dc26c127369e6fccce4d2a2a8e2a12e02a44d12ffb0878347",
+      "characters": 9552
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "15_越南证券市场与交易基础设施.md",
+      "slug": "chapter-15",
+      "sha256": "4b5eaa9a13ebcd72dacbb4c16ad3ce9d16f2820d29d2eeab10bc170ad8ea66e6",
+      "characters": 11375
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "16_公众公司外资持股比例与信息披露.md",
+      "slug": "chapter-16",
+      "sha256": "ce205320fd5eb3bd74d489d608fe38beee678b6a5f72e119eb4a1f05e5936706",
+      "characters": 10078
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "17_IPO与上市路径设计.md",
+      "slug": "chapter-17",
+      "sha256": "63ff05ca3cf1a1d86762bf35a2993692ab08ddbb1f9cf27db335d98627928ed5",
+      "characters": 9601
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "18_上市后再融资与股权工具.md",
+      "slug": "chapter-18",
+      "sha256": "789867b617fb998e9f3f0696ae6c02bdc4fc7f967d34bceffce3b36dca81e8d0",
+      "characters": 9160
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "19_上市公司并购要约收购与控制权交易.md",
+      "slug": "chapter-19",
+      "sha256": "86063c93c4d27db08b57d7d1d6a97dd170cc60f679e543c7ed1c0adb257e3ebf",
+      "characters": 10043
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "20_借壳上市反向收购与壳公司风险.md",
+      "slug": "chapter-20",
+      "sha256": "18b5a9a8b76fb0b1406295766c1968b116ed7a8baf4eb0972f9af041299279ce",
+      "characters": 10886
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "21_越南公司债券制度.md",
+      "slug": "chapter-21",
+      "sha256": "091a5df8d98a1203ab02c1f2d560acac1ec0633fd399eec391f78cf900519ff2",
+      "characters": 9792
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "22_担保债券可转换债券与结构化债务.md",
+      "slug": "chapter-22",
+      "sha256": "90c13f99a59740a81a485f21193a7de536bc99c027fb35e3154944cebc154ff5",
+      "characters": 9439
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "23_投资基金资产管理与REITETF.md",
+      "slug": "chapter-23",
+      "sha256": "1ebda06ded8d36341ed99274a990271eb9c2e7f393540b505f90b0e04973477a",
+      "characters": 9173
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "24_衍生品涵盖认股权证与大宗商品交易.md",
+      "slug": "chapter-24",
+      "sha256": "95b24fcc6f75a83882a98fe2f29c3aaa319aa08b2ca577c73e999be7aeca014f",
+      "characters": 10381
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "25_保险保证保险与企业风险转移.md",
+      "slug": "chapter-25",
+      "sha256": "05c85b79cf21ac0ce870bf4a5d3a1015a331d8317d88522ee1d12689e383ab39",
+      "characters": 10216
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "26_非现金支付电子钱包与支付中介.md",
+      "slug": "chapter-26",
+      "sha256": "5e92fd460041a70fecc21196e87ba1523e15b409edc56586f0402a877be6889d",
+      "characters": 10956
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "27_金融科技监管沙盒与P2P借贷.md",
+      "slug": "chapter-27",
+      "sha256": "6db1a5a1ae1924139da18c965eaac4603d261b1521ae14fa8674d463d9c14947",
+      "characters": 10387
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "28_数据网络安全电子合同与数字金融证据.md",
+      "slug": "chapter-28",
+      "sha256": "a58cae09448a80503938cbab77bcf496407ffd9d852d6cf76856ba15af4aff8f",
+      "characters": 11579
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "29_数字资产虚拟资产与待形成的监管边界.md",
+      "slug": "chapter-29",
+      "sha256": "2cc954ff3fba4d2e8c1be57e54c04cfbd85ff59f9d5f6af601b8431b920e4209",
+      "characters": 10427
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "30_越南国际金融中心制度.md",
+      "slug": "chapter-30",
+      "sha256": "c9211f54f1df5cbed9587dbdab48e0e724f31d9e36d2797bc07019dff5f242cc",
+      "characters": 11291
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "31_中国企业越南融资的集团架构设计.md",
+      "slug": "chapter-31",
+      "sha256": "f7904f4f15a8ae9f97592a9f4b4c11ed8928fabd65f6c6c2a5c4360ef1420ee3",
+      "characters": 15661
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "32_并购融资与中国企业收购越南资产.md",
+      "slug": "chapter-32",
+      "sha256": "0011a07cec97db2825578683cace658d71e0cd9f4bb33f0ea379111aa97b3eb1",
+      "characters": 14468
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "33_IPO_境外上市与多市场资本路径.md",
+      "slug": "chapter-33",
+      "sha256": "ad039c4bfb0f0396ed28ce3696f3b42c4f85f41197aafc4480a38e821e38c74f",
+      "characters": 14001
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "34_融资项目的内部组织顾问管理与财务控制.md",
+      "slug": "chapter-34",
+      "sha256": "dfda8fa6064f76fa1d030417bd599b3de904cdb6bf711e7fba48f4a77a5e751a",
+      "characters": 10545
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "35_反洗钱制裁反腐败与金融机构KYC.md",
+      "slug": "chapter-35",
+      "sha256": "0dd3d5c47a5641c1950b5350a77542c633fd13d35838009664d7971c41829a3b",
+      "characters": 12613
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "36_证券违法银行违法与金融行政处罚.md",
+      "slug": "chapter-36",
+      "sha256": "b5eb2ed8eb87bc748274aa988eaa676b3db33def07d8e3695e2565f298635c3c",
+      "characters": 14364
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "37_金融争议解决.md",
+      "slug": "chapter-37",
+      "sha256": "5dee13277aefd93334a87bc483662b7d1d08292381a1565ee863c799eebfcbc3",
+      "characters": 11760
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "38_结语_从融资工具到资本战略.md",
+      "slug": "chapter-38",
+      "sha256": "5db3ffa5426376c84a250db35743f9b2725407e73d4c0dfdf5f55d95a30b0b4b",
+      "characters": 8949
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "专题_越南家族办公室的发展现状与操作边界.md",
+      "slug": "topic-20615f35",
+      "sha256": "28e3cf68211717eccaecdd5cc57f6583a40dbb73050b17a9804308594dcfbba0",
+      "characters": 6284
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "专题_越南员工持股与外国投资者证券交易代码.md",
+      "slug": "topic-729bd7db",
+      "sha256": "0a277c3863b52018da27265f320912fa79933bfda01464b1aae148990abeb551",
+      "characters": 6552
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "附录一_越南融资工具选择矩阵.md",
+      "slug": "appendix-01",
+      "sha256": "570732aaa7ea23058c70ce25b45a43f041447b6129f0c6445d4f6c0412708755",
+      "characters": 11052
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "附录二_常用越南语英语中文术语表.md",
+      "slug": "appendix-02",
+      "sha256": "7250b14d6b1769af3539e68a0b585111411e1806094f2228314038daf17961f1",
+      "characters": 13328
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "附录三_交易模板清单.md",
+      "slug": "appendix-03",
+      "sha256": "3a04d534f8134e4f8109876a4911a14b31f65696fd2752fea3e6e51a3a9d9305",
+      "characters": 5250
+    },
+    {
+      "series": "vietnam-securities",
+      "filename": "后记_把越南业务做扎实把长远发展想清楚.md",
+      "slug": "epilogue",
+      "sha256": "1f8e374bf2c9cceb1d06f6d93a469cc79baeaa6538029e9235726a3bcb5c2467",
+      "characters": 2021
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "00-序章-微信公众号版.md",
+      "slug": "chapter-00",
+      "sha256": "b6068fa435d83606150b9f37cb02ac387dedcda9d6119669dd930ac21589a786",
+      "characters": 3381
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "01-第一章-公众号版.md",
+      "slug": "chapter-01",
+      "sha256": "af691d84005ba333214059a20341e1261db7ecd5d75944a814ddb26caeb6f114",
+      "characters": 4011
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "02-第二章-公众号版.md",
+      "slug": "chapter-02",
+      "sha256": "12f602ba18f97e0d75036875193ddbcc875bdead6318660bf438ab7cf9a6cc10",
+      "characters": 3482
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "03-第三章-公众号版.md",
+      "slug": "chapter-03",
+      "sha256": "c543be5589cabf28a4b9819a0c3acaa327b55874534eee49391541268232027b",
+      "characters": 3110
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "04-第四章-公众号版.md",
+      "slug": "chapter-04",
+      "sha256": "8a721a0748546d6692505a5c309aa254851826d1fda3825d4c92282c52c4c438",
+      "characters": 3725
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "05-第五章-公众号版.md",
+      "slug": "chapter-05",
+      "sha256": "307e5977f99635068693af20ef82ec025a082ceeda9a936d5670abbeae58b1ad",
+      "characters": 3769
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "06-第六章-公众号版.md",
+      "slug": "chapter-06",
+      "sha256": "2d7c81a0c680f42c61f96e58be13f9062f52eb63a15124e3d5bb39e081ab6626",
+      "characters": 3185
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "07-第七章-公众号版.md",
+      "slug": "chapter-07",
+      "sha256": "9b79c843de89984239288b500343e001452e737a3cab2e22c0abf4c5ee939db4",
+      "characters": 3341
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "08-第八章-公众号版.md",
+      "slug": "chapter-08",
+      "sha256": "515f95b3e3bc7c7e7f0f6085ec6efa2130ee08cee08d1101d3a9edcc5f1a9c6b",
+      "characters": 3478
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "09-第九章-公众号版.md",
+      "slug": "chapter-09",
+      "sha256": "fec19cb5708633760fe3c3b881d2baa26c5d7e4ffea193103cfd3d2201d34835",
+      "characters": 3371
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "10-第十章-公众号版.md",
+      "slug": "chapter-10",
+      "sha256": "38b5e9b6a5da4dd38924d2947f85194318e5839517668772e0e915827055c998",
+      "characters": 5214
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "11-第十一章-公众号版.md",
+      "slug": "chapter-11",
+      "sha256": "56b6fd250a8e8ed97dda7ad3026937028ddd4aaac103c4a877dfc4e3c1b3948d",
+      "characters": 5025
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "12-第十二章-公众号版.md",
+      "slug": "chapter-12",
+      "sha256": "f7c66d892827a695eecede1c3ca5e37374cf2d2573c7fbc66ec430c21e53bf92",
+      "characters": 5111
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "13-第十三章-公众号版.md",
+      "slug": "chapter-13",
+      "sha256": "fb927287065a7be8b961ee8da31ff47c1e12e29cd5db0810a0ee454e2ea7c980",
+      "characters": 4215
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "14-第十四章-公众号版.md",
+      "slug": "chapter-14",
+      "sha256": "6acb537aa11c2d47ab3ed37bd2880b667f5d17002b82f38cf644f2cfcd5bbf20",
+      "characters": 4745
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "15-第十五章-公众号版.md",
+      "slug": "chapter-15",
+      "sha256": "5bf5921861db4f97536799740690f66704c98e78c5945366115a3c5b5c05f341",
+      "characters": 3605
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "16-第十六章-公众号版.md",
+      "slug": "chapter-16",
+      "sha256": "d98422a53280dd2b85dccc9c0192e4ec458de0db2000485393b23f6dc84a3cb1",
+      "characters": 3555
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "17-第十七章-公众号版.md",
+      "slug": "chapter-17",
+      "sha256": "fcf7cb47528b7264c1921ad9ef9bc469e79c01f68bde683c1182c0482812c59f",
+      "characters": 3516
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "18-第十八章-公众号版.md",
+      "slug": "chapter-18",
+      "sha256": "89a2d9489730926bf2b672ea174949a5114fb23583c8260a272e07bbd1cafc3f",
+      "characters": 3512
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "19-第十九章-公众号版.md",
+      "slug": "chapter-19",
+      "sha256": "059dd928372e07d51e25edc96eda64533454fd879c7969036396ece424fb7fba",
+      "characters": 3045
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "20-第二十章-公众号版.md",
+      "slug": "chapter-20",
+      "sha256": "7745445d4232b50310afd46f08b7abacecfaca620cfe4aee3c2b42a30440663a",
+      "characters": 3684
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "21-第二十一章-公众号版.md",
+      "slug": "chapter-21",
+      "sha256": "1002205b4c54774267ca4d7485304c499c27d7562a09ab2f70f237f7b9f6a6fa",
+      "characters": 4967
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "22-第二十二章-公众号版.md",
+      "slug": "chapter-22",
+      "sha256": "df446295a91b354fed94d24fef13c9075b3563a55aacc6863caa7bd1c18b64ad",
+      "characters": 4861
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "23-第二十三章-公众号版.md",
+      "slug": "chapter-23",
+      "sha256": "6e07cc7bd26b80880707ece12ff4f777d6e09d07a6bde737597a57efc667609c",
+      "characters": 4028
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "24-第二十四章-公众号版.md",
+      "slug": "chapter-24",
+      "sha256": "a48cf60194476802262194222b130c3a227e3136dc02e0f3053dec9d78ea1829",
+      "characters": 3596
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "25-第二十五章-公众号版.md",
+      "slug": "chapter-25",
+      "sha256": "c76b5a84f31894f3bdfb358b478dd4a4fbd998817b21c14c88c427ba9fc9cd79",
+      "characters": 3444
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "26-第二十六章-公众号版.md",
+      "slug": "chapter-26",
+      "sha256": "32423a128c0329c3195b2ecf68f7fa0bdff396edcf404e7135da00c309c8ea23",
+      "characters": 3957
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "27-第二十七章-公众号版.md",
+      "slug": "chapter-27",
+      "sha256": "a1bec14242fc9bf64d340e200c876bc3acf6f9ae6990cc803ab16d1d08d4ccc9",
+      "characters": 3533
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "28-第二十八章-公众号版.md",
+      "slug": "chapter-28",
+      "sha256": "5c2dd767b70abf9ffda1ec09358de0da61a61260fbca58ef84bc03c44637c961",
+      "characters": 3901
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "附录特辑01-税种速查与申报日历.md",
+      "slug": "appendix-01",
+      "sha256": "d296d9eb341801b9014a7520fc25efad398860aeb6729b74e3c22967520f9b8d",
+      "characters": 1509
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "附录特辑02-交易索引术语与证据.md",
+      "slug": "appendix-02",
+      "sha256": "efafdd4a14db827bb73416063b4bef93487f6cb47907eadf262ad9e01cc3081b",
+      "characters": 1382
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "NOV2发表-附录特辑03-计算示例与中越税收协定.md",
+      "slug": "appendix-03",
+      "sha256": "8a77dfcd67dfccda7075a031b3c925d87851006bc6067b1bb183014e79d2d91e",
+      "characters": 1721
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "NOV3发表-附录特辑04-税务检查法源版本与过渡.md",
+      "slug": "appendix-04",
+      "sha256": "ff7005edaafa2cd7206001f48707c70d303636f9cd527e841c5cabdbf3d7b817",
+      "characters": 1612
+    },
+    {
+      "series": "vietnam-tax",
+      "filename": "后记-公众号版.md",
+      "slug": "epilogue",
+      "sha256": "c432199ecc03c72f1736d3c2f4d1000c81d2b0d59ceb09ad15a0a1a8e0d93c87",
+      "characters": 1400
+    }
+  ],
+  "excluded": [
+    "20260618修改说明.md",
+    "20260618越南金融与资本市场法律实务指南_新大纲.md",
+    "附录四_每章写作格式建议.md",
+    "附录与后记-发布目录.md"
+  ],
+  "held": [
+    "02_越南金融机构主体.md",
+    "09_越南银行体系与信用机构监管.md"
+  ],
+  "unresolvedLinks": []
+}

@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import seriesData from "@/content/legal-series.json";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl =
@@ -26,11 +27,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/insights/vietnam-foreign-employee-permit-residency",
     "/insights/vietnam-internal-labor-regulations",
     "/contact",
+    ...seriesData.flatMap(s => [`/insights/${s.id}`, ...s.articles.map(a=>`/insights/${s.id}/${a.slug}`)]),
   ];
 
   return routes.map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date("2026-08-17"),
+    lastModified: new Date(route.startsWith('/insights/vietnam-securities') || route.startsWith('/insights/vietnam-tax') ? "2026-11-10" : "2026-08-17"),
     changeFrequency: route.startsWith("/insights") ? "monthly" : "quarterly",
     priority:
       route === ""

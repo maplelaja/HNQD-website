@@ -9,6 +9,8 @@ export const metadata: Metadata = {
 };
 
 const items = [
+  {tag: "法律连载 · 证券与融资",title: "越南证券与资本市场",excerpt: "银行信贷、跨境融资、公司债券、IPO、并购与资本战略的系统实务连载。",href: "/insights/vietnam-securities"},
+  {tag: "法律连载 · 税法实务",title: "越南税法",excerpt: "从企业设立、税种判断与跨境交易，到税务管理、申报证据与争议解决。",href: "/insights/vietnam-tax"},
   {
     tag: "优先上线 · 越南数据法系列",
     title: "越南数据法与个人信息保护：企业合规系列导读",

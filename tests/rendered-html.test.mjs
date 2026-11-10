@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import fs from 'node:fs';
 
 const routes = [
   "/",
@@ -27,6 +28,26 @@ const routes = [
 ];
 
 let workerPromise;
+
+test('legal series render complete articles, navigation and sitemap entries',async()=>{
+ const series=JSON.parse(fs.readFileSync(new URL('../content/legal-series.json',import.meta.url),'utf8'));
+ const sitemap=await (await render('/sitemap.xml')).text();
+ assert.equal(series.reduce((n,s)=>n+s.articles.length,0),77);
+ for(const s of series){
+  const listing=await render(`/insights/${s.id}`);assert.equal(listing.status,200);
+  const listHtml=await listing.text();
+  for(const a of s.articles){
+   const route=`/insights/${s.id}/${a.slug}`;
+   assert.ok(listHtml.includes(route));assert.ok(sitemap.includes(route));
+   const response=await render(route);assert.equal(response.status,200,route);
+   const html=await response.text();assert.ok(html.includes(a.title.replaceAll('&','&amp;')),route);
+   assert.ok(html.includes('返回专栏目录'));assert.ok(html.includes('application/ld+json'));
+   assert.doesNotMatch(a.html,/定稿前|C:\\Users|javascript:|<script/i);
+   for(const m of a.html.matchAll(/src="(\/series-assets\/[^\"]+)"/g))assert.ok(fs.existsSync(new URL('../public'+m[1],import.meta.url)),m[1]);
+  }
+ }
+ assert.equal((await render('/insights/vietnam-tax/not-a-chapter')).status,404);
+});
 
 async function getWorker() {
   if (!workerPromise) {

@@ -2,6 +2,8 @@
 
 ## Website
 
+- Chinese legal series: `/insights/vietnam-securities` and `/insights/vietnam-tax`. Import only reader-facing articles; omit internal editorial files. Explicitly unfinished sources remain on hold. Preserve source legal dates and references rather than presenting upload date as a legal verification date.
+
 - Project: HNQD Vietnam law firm website
 - Primary audience: Chinese enterprise decision-makers, management teams, CFOs, legal teams, Chinese law firms and international referral partners
 - Primary language: Simplified Chinese
