@@ -14,6 +14,8 @@
 
 ## Current public-profile availability
 
+Repository synchronization on 2026-11-10: GitHub `origin/main` and Gitee `gitee/main` both received release-and-verification commit `64a3b9a032a788ce479f7b6e3a57469e31d41118`. Gitee remote HEAD was independently checked. The documentation-only follow-up records this successful synchronization.
+
 | Profile | Chinese route | Vietnamese route | Public status |
 | --- | --- | --- | --- |
 | Dr. Liao Xiaoying | `/professionals/liao-xiaoying` | `/vi/chuyen-gia/liao-xiaoying` | Temporarily hidden; must return 404 |

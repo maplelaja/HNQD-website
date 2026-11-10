@@ -2,6 +2,8 @@
 
 ## 2026-11-10 — Securities and tax legal series
 
+- Repository delivery completed: release-and-verification commit `64a3b9a` pushed successfully to both GitHub and Gitee `main`; Gitee remote HEAD independently matched. Ningbo IT can pull the Gitee mirror.
+
 - Production completed: Wrangler OAuth renewal succeeded and the existing Cloudflare Worker `hnqd-vietnam-law-firm` was deployed to `vietnamlawyers.ai` and `www.vietnamlawyers.ai`, version `d741bfc4-9aca-4a0f-b087-414d73ac07bc`. Live verification on `https://vietnamlawyers.ai` passed all 176 checks: 77 articles, 2 columns, 92 images, sitemap and the 4 hidden-profile URLs (404).
 - Earlier publishing checkpoint (resolved): Sites version 4 succeeded, but the formal domain still served the old Worker. Direct deployment above resolved that discrepancy; the stale localhost OAuth error page can be closed.
 
