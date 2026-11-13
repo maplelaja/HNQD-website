@@ -29,12 +29,19 @@ const routes = [
 
 let workerPromise;
 
+test('Vietnamese restoration and alliance wording remain language-specific',async()=>{
+ for(const path of ['/vi','/vi/doi-ngu','/vi/chuyen-gia/feng-liu']){const html=await(await render(path)).text();assert.ok(html.includes('/images/franc-liu-speaking.webp'));assert.ok(!html.includes('/images/liu-mark.svg'));}
+ const profile=await(await render('/vi/chuyen-gia/feng-liu')).text();for(const text of ['15 năm','Đại học Bắc Kinh','University of Southern California','Amazon','Luật sư thành viên cao cấp'])assert.ok(profile.includes(text),text);
+ for(const path of ['/vi','/vi/gioi-thieu']){const html=await(await render(path)).text();assert.ok(html.includes('WinGlobal Law Firm Alliance'));assert.ok(html.includes('memberOf'));}
+ const chinese=await(await render('/professionals/feng-liu')).text();assert.ok(chinese.includes('/images/liu-mark.svg'));assert.ok(!chinese.includes('/images/franc-liu-speaking.webp'));
+});
+
 test('bank service, restored profile and canonical identity are consistent', async()=>{
  const response=await render('/services/international-guarantees'); assert.equal(response.status,200);
  const html=await response.text();
  for(const word of ['谭海东','投标保函','履约保函','预付款保函','质量保修保函','FAQPage','BreadcrumbList','tan-haidong.jpg']) assert.ok(html.includes(word),word);
  assert.doesNotMatch(html,/1359|67亿元|500家|南京|性价比|保.*能如您愿/);
- for(const route of routes){const text=await(await render(route)).text();assert.doesNotMatch(text,/瀛东|Winglobal|franc-liu-speaking/);assert.match(text,/<link[^>]+rel="canonical"/);}
+ for(const route of routes){const text=await(await render(route)).text();assert.doesNotMatch(text,/上海瀛东|Shanghai Winglobal Law Firm/);if(!route.startsWith('/vi'))assert.doesNotMatch(text,/franc-liu-speaking/);assert.match(text,/<link[^>]+rel="canonical"/);}
  const map=await(await render('/sitemap.xml')).text();assert.ok(map.includes('/services/international-guarantees'));
  for(const p of ['tan-haidong.jpg','tan-haidong-meeting.jpg','liu-mark.svg'])assert.ok(fs.existsSync(new URL('../public/images/'+p,import.meta.url)));
 });

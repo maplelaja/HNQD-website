@@ -27,6 +27,9 @@ export default function FengLiuVietnamesePage() {
       "@id": "/professionals/feng-liu/#person",
       name: "Franc Liu",
       alternateName: ["刘锋"],
+      jobTitle: "Luật sư thành viên cao cấp",
+      image: "https://vietnamlawyers.ai/images/franc-liu-speaking.webp",
+      alumniOf: [{ "@type": "CollegeOrUniversity", name: "Peking University" }, { "@type": "CollegeOrUniversity", name: "University of Southern California" }],
       affiliation: {
         "@type": "LegalService",
         "@id": "/#organization",
@@ -40,7 +43,7 @@ export default function FengLiuVietnamesePage() {
       <JsonLd data={schema} />
       <section className="profile-hero">
         <div className="container profile-hero__grid">
-          <img src="/images/liu-mark.svg" alt="Biểu tượng họ của Luật sư Franc Liu" />
+          <img src="/images/franc-liu-speaking.webp" alt="Luật sư Franc Liu phát biểu tại sự kiện về kinh doanh xuyên biên giới" />
           <div>
             <p className="eyebrow eyebrow--light">FRANC LIU · 刘锋</p>
             <h1>
@@ -61,12 +64,20 @@ export default function FengLiuVietnamesePage() {
           </aside>
           <div className="content-grid__body">
             <p>
-              Ông có nền tảng công nghệ, nhiều năm kinh nghiệm ở các vị trí lãnh đạo cốt lõi của doanh nghiệp, bao gồm CFO/COO, kiểm toán Big Four, PE/VC, pháp lý xuyên biên giới và triển khai AI.
+              Franc Liu có 15 năm kinh nghiệm đảm nhiệm các vị trí CFO/COO tại doanh nghiệp sản xuất và công nghệ cao, cùng kinh nghiệm kiểm toán Big Four và 5 năm trong lĩnh vực PE/VC. Ông am hiểu hoạt động doanh nghiệp từ nghiên cứu và phát triển, quản lý chuỗi cung ứng, sản xuất đến đầu tư và huy động vốn.
             </p>
             <p>
-              Franc Liu là Luật sư thành viên cao cấp của HNQD Việt Nam. Ông có giấy phép hành nghề tại Việt Nam do Bộ Tư pháp Việt Nam cấp và là U.S. CPA (AICPA). Tại công ty luật, ông tập trung vào khách hàng sử dụng tiếng Anh, tài chính, M&A, quyết định của ban lãnh đạo, dữ liệu và quản trị AI. Dịch vụ pháp lý cụ thể được cung cấp thông qua đúng chủ thể và người có đủ điều kiện theo hợp đồng chính thức.
+              Franc Liu là Luật sư thành viên cao cấp, phụ trách dịch vụ pháp lý bằng tiếng Anh tại HNQD Việt Nam. Ông có giấy phép hành nghề tại Việt Nam do Bộ Tư pháp Việt Nam cấp. Ông kết hợp kinh nghiệm pháp lý, tài chính, thuế và vận hành để xây dựng phương án phù hợp với thực tế kinh doanh của khách hàng.
             </p>
-            <Link className="button button--dark" href="/contact">
+            <h2>Học vấn và chuyên môn</h2>
+            <p>Ông tốt nghiệp Đại học Bắc Kinh và có bằng MBA của Đại học Nam California (University of Southern California). Ông có nền tảng chuyên môn CPA Hoa Kỳ và chuyên môn tư vấn thuế tại Trung Quốc.</p>
+            <h2>Lĩnh vực hoạt động</h2>
+            <ul><li>Pháp lý và thuế trong hoạt động kinh doanh xuyên biên giới;</li><li>Đầu tư, M&amp;A, huy động vốn và thẩm định giao dịch;</li><li>Quản trị doanh nghiệp, kiểm soát nội bộ và hỗ trợ quyết định của ban lãnh đạo;</li><li>Dữ liệu, quản trị AI và ứng dụng AI trong dịch vụ chuyên môn;</li><li>Dịch vụ pháp lý bằng tiếng Anh và phối hợp dự án quốc tế.</li></ul>
+            <h2>Ấn phẩm</h2>
+            <p>Cuốn sách tiếng Anh của ông về cải cách tiền tệ Trung Quốc và chính sách bạc của Hoa Kỳ nghiên cứu sự tương tác giữa chính sách tiền tệ hai nước trong thập niên 1930. Sách được bán trên Amazon Hoa Kỳ.</p>
+            <p><a href="https://www.amazon.com/dp/3659394726" target="_blank" rel="noreferrer">Xem sách trên Amazon</a></p>
+            <p>Dịch vụ pháp lý cụ thể được cung cấp theo phạm vi ủy quyền, điều kiện hành nghề và hợp đồng dịch vụ chính thức.</p>
+            <Link className="button button--dark" href="/vi/lien-he">
               Liên hệ đội ngũ <span aria-hidden="true">↗</span>
             </Link>
           </div>

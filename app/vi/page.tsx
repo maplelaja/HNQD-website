@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     absolute: "HNQD Việt Nam | Dịch vụ pháp lý xuyên biên giới tại Việt Nam",
   },
   description:
-    "Công ty Luật TNHH Hòa Nghĩa Quan Đạt Việt Nam là cố vấn mở rộng tại Việt Nam cho doanh nhân, hỗ trợ đầu tư, giao dịch, quản trị, vận hành và giải quyết tranh chấp.",
+    "Công ty Luật TNHH Hòa Nghĩa Quan Đạt Việt Nam là thành viên của WinGlobal Law Firm Alliance, hỗ trợ doanh nghiệp về đầu tư, giao dịch, quản trị và giải quyết tranh chấp tại Việt Nam.",
   alternates: {
     canonical: "/vi",
     languages: {
@@ -28,6 +28,7 @@ export default function VietnameseHomePage() {
       "@id": "/#organization",
       name: site.vietnameseName,
       alternateName: [site.name, site.englishName],
+      memberOf: { "@type": "Organization", name: "WinGlobal Law Firm Alliance" },
     },
   };
 
@@ -39,6 +40,7 @@ export default function VietnameseHomePage() {
           <div>
             <p className="eyebrow eyebrow--light">CỐ VẤN MỞ RỘNG TẠI VIỆT NAM</p>
             <h1>Cố vấn mở rộng tại Việt Nam cho doanh nhân.</h1>
+            <p className="eyebrow eyebrow--light">THÀNH VIÊN CỦA WINGLOBAL LAW FIRM ALLIANCE</p>
             <p className="language-hero__lead">
               Từ một cơ hội kinh doanh thực tế, chúng tôi hỗ trợ ban lãnh đạo nhận diện cơ hội, thiết kế lộ trình giao dịch và triển khai, đồng thời phối hợp pháp lý, tài chính, quản trị và thực thi tại Việt Nam.
             </p>
@@ -54,7 +56,7 @@ export default function VietnameseHomePage() {
               <Link href="/vi/chuyen-gia/chen-jinlin">Xem hồ sơ →</Link>
             </article>
             <article>
-              <img src="/images/liu-mark.svg" alt="Luật sư Franc Liu" />
+              <img src="/images/franc-liu-speaking.webp" alt="Luật sư Franc Liu" />
               <p>PHÁP LÝ · TÀI CHÍNH · QUẢN TRỊ</p>
               <h2>Franc Liu</h2>
               <Link href="/vi/chuyen-gia/feng-liu">Xem hồ sơ →</Link>

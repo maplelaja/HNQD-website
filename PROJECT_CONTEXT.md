@@ -2,10 +2,13 @@
 
 ## Website
 
+- Latest language-specific instruction: restore Franc Liu's photo on the Vietnamese homepage, team and profile, with fuller professional biography; Chinese pages retain the surname mark. Vietnamese firm copy uses “thành viên của WinGlobal Law Firm Alliance” (user-authorized membership description). This alliance name is not the Shanghai practice-firm name; do not conflate them.
+- The service-page asset `tan-haidong-meeting.jpg` now contains user-selected `bank/谭总2.jpg`, replacing the former group photo. Original bank source files are retained.
+
 - Team-page headline approved wording: “理解中国企业，也理解在越南如何真正运行。” Tan Haidong must appear as a full professional card with photo, expert/adviser title and international-guarantee business introduction, not only as a text link. Do not label him a lawyer.
 
 - International project guarantees: `/services/international-guarantees`, nested under the existing credit/financing/IPO module, not an eighth core module. Tan Haidong is presented as a guarantee expert/financing adviser, not a lawyer or bank issuer. Source: user-provided `bank` material. No named client cases, transaction totals, bank endorsements, pricing or success guarantees are published.
-- Public Liu Feng profile: Senior Partner; English name Franc Liu; surname-mark image only. Do not publish Shanghai practice relationships or personal photographs. The user-approved Chinese copy describes English legal-services leadership and 15 years of CFO/COO experience. Internal research and GEO rationale are not customer-facing content.
+- Public Liu Feng profile: Senior Partner; English name Franc Liu. Chinese pages use the surname mark; Vietnamese pages use his restored photograph. Do not publish Shanghai practice relationships. The approved biography describes English legal-services leadership and 15 years of CFO/COO experience. Internal research and GEO rationale are not customer-facing content.
 
 - Chinese legal series: `/insights/vietnam-securities` and `/insights/vietnam-tax`. Import only reader-facing articles; omit internal editorial files. Explicitly unfinished sources remain on hold. Preserve source legal dates and references rather than presenting upload date as a legal verification date.
 

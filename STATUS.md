@@ -1,5 +1,11 @@
 # Status
 
+## Vietnamese restoration and image replacement — 2026-11-13
+
+- Published Cloudflare version `6ca1361d-73d4-4ce1-a3a0-a477920ab09f`: Franc Liu photo restored across Vietnamese home/team/profile, fuller Vietnamese biography, and WinGlobal Law Firm Alliance membership on Vietnamese home/about. Chinese profile unchanged.
+- Replaced the former Tan group photo with `bank/谭总2.jpg`. Local binary comparison and live SHA-256 comparison passed; original source files preserved.
+- All 10 regression tests and targeted verification of five live pages passed. No fresh browser-layout sign-off in this update; prior browser connection timed out.
+
 ## Team-page follow-up — 2026-11-13
 
 - Published the exact revised headline and Tan Haidong's full photo/biography/international-guarantee business card on `/team`.

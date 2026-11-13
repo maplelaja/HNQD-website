@@ -1,5 +1,13 @@
 # Progress
 
+## 2026-11-13 — Vietnamese restoration and replacement photo
+
+- Cloudflare production version `6ca1361d-73d4-4ce1-a3a0-a477920ab09f` deployed successfully. Five live pages and replacement-photo SHA-256 verified with `scripts/verify-live-vietnamese.mjs`.
+
+- Restored Franc Liu photograph on all three Vietnamese entry points and expanded the Vietnamese biography using approved experience, education, qualifications and publication information. Chinese profile unchanged.
+- Added user-authorized WinGlobal Law Firm Alliance membership copy to Vietnamese home/about and corresponding structured data. No extra alliance size, accreditation or ranking claims.
+- Replaced public group-photo bytes with `bank/谭总2.jpg`, retaining source originals. All 10 regression tests pass; targeted live verification includes image-hash comparison.
+
 ## 2026-11-13 — Team-page follow-up
 
 - Published Cloudflare version `4ddf12ea-6c4d-476c-99d0-1e5b1edda58f`; live team-page response and all 8 targeted checks passed. Browser visual recheck timed out.
