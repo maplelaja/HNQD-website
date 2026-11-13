@@ -6,7 +6,7 @@ export const metadata: Metadata = {
  alternates: { canonical: "/team", languages: { 'zh-CN': '/team', vi: '/vi/doi-ngu' }, },
   title: "专业团队",
   description:
-    "越南和义观达律师事务所由具有中越跨境、公司治理、劳动、并购、财税与企业经营经验的律师共同服务。",
+    "认识越南和义观达律师事务所的律师团队，以及资深保函专家、融资高级顾问谭海东；了解跨境法律服务与国际保函业务。",
 };
 
 const corePeople = [
@@ -34,6 +34,14 @@ const corePeople = [
     portrait: "/images/liu-mark.svg",
     href: "/professionals/feng-liu",
   },
+  {
+    initials: "谭",
+    name: "谭海东",
+    role: "资深保函专家 · 融资高级顾问",
+    bio: "深耕金融行业三十余年，具有银行及融资担保机构从业经历，近七年主要从事工程保函业务。国际保函业务面向赴越及出海工程企业，涵盖投标、履约、预付款及质量保修保函的需求梳理、申请材料准备与机构沟通，并与法律团队协同审查保函文本和跨境安排。",
+    portrait: "/images/tan-haidong.jpg",
+    href: "/services/international-guarantees",
+  },
 ];
 
 export default function TeamPage() {
@@ -41,7 +49,7 @@ export default function TeamPage() {
     <>
       <PageHero
         eyebrow="PROFESSIONAL TEAM"
-        title="理解中国企业，也理解越南如何真正运行。"
+        title="理解中国企业，也理解在越南如何真正运行。"
         lead="国际律师与越南本地法律专业人士共同协作。中文服务与专业传播由陈金林律师重点负责；张建立律师主要参与中国端交易与复杂项目协同；刘锋律师侧重英文客户、财务资本、企业经营和AI治理。具体项目团队根据事项范围、所在法域与依法执业要求确定。"
       />
       <section className="content-section">
@@ -53,6 +61,7 @@ export default function TeamPage() {
                   className="person-card__portrait"
                   src={person.portrait}
                   alt={person.name}
+                  style={person.initials === "谭" ? { objectPosition: "right center" } : undefined}
                 />
               ) : (
                 <div className="person-card__mark" aria-hidden="true">
@@ -64,7 +73,7 @@ export default function TeamPage() {
               <p className="person-card__bio">{person.bio}</p>
               {person.href ? (
                 <Link href={person.href}>
-                  查看完整介绍 <span aria-hidden="true">↗</span>
+                  {person.initials === "谭" ? "查看专家及国际保函业务介绍" : "查看完整介绍"} <span aria-hidden="true">↗</span>
                 </Link>
               ) : null}
             </article>
@@ -72,7 +81,7 @@ export default function TeamPage() {
         </div>
       </section>
       <section className="content-section">
-        <div className="container"><p><Link href="/services/international-guarantees">保函实务与融资咨询：谭海东专家介绍 →</Link></p></div>
+        <div className="container"><p>国际保函业务由实务顾问与法律团队按项目协同；保函由具体承接银行或其他适格机构独立审核和开立。</p></div>
         <div className="container content-grid">
           <aside className="content-grid__aside">
             <p className="eyebrow">HOW WE WORK</p>

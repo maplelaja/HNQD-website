@@ -1,5 +1,12 @@
 # Progress
 
+## 2026-11-13 — Team-page follow-up
+
+- Published Cloudflare version `4ddf12ea-6c4d-476c-99d0-1e5b1edda58f`; live team-page response and all 8 targeted checks passed. Browser visual recheck timed out.
+
+- Applied the exact requested headline wording and added a full Tan Haidong professional card with photograph, expert/adviser role, experience, international-guarantee scope and detail link. Retained the independent-issuer qualification; no client cases or commercial amounts added.
+- All 9 regression tests pass, with new assertions for the exact headline, Tan's card, image, business introduction and detail link.
+
 ## 2026-11-13 — Bank business, Liu Feng and global GEO
 
 - Read all bank DOCX text and inspected both supplied photos. Created a client-facing international-guarantees service under the existing financing module; excluded client cases, totals, institutional endorsement and outcome promises.

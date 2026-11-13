@@ -2,6 +2,8 @@
 
 ## Website
 
+- Team-page headline approved wording: “理解中国企业，也理解在越南如何真正运行。” Tan Haidong must appear as a full professional card with photo, expert/adviser title and international-guarantee business introduction, not only as a text link. Do not label him a lawyer.
+
 - International project guarantees: `/services/international-guarantees`, nested under the existing credit/financing/IPO module, not an eighth core module. Tan Haidong is presented as a guarantee expert/financing adviser, not a lawyer or bank issuer. Source: user-provided `bank` material. No named client cases, transaction totals, bank endorsements, pricing or success guarantees are published.
 - Public Liu Feng profile: Senior Partner; English name Franc Liu; surname-mark image only. Do not publish Shanghai practice relationships or personal photographs. The user-approved Chinese copy describes English legal-services leadership and 15 years of CFO/COO experience. Internal research and GEO rationale are not customer-facing content.
 

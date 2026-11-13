@@ -1,5 +1,10 @@
 # Status
 
+## Team-page follow-up — 2026-11-13
+
+- Published the exact revised headline and Tan Haidong's full photo/biography/international-guarantee business card on `/team`.
+- Cloudflare version `4ddf12ea-6c4d-476c-99d0-1e5b1edda58f`; all 9 regression tests passed and formal-domain HTTP 200 plus all 8 targeted content checks passed (`scripts/verify-live-team.mjs`). Browser visual recheck timed out; no visual sign-off is claimed for this follow-up.
+
 ## Bank services and GEO — 2026-11-13
 
 - Implemented international guarantees service, Tan Haidong biography and two authorized photographs; linked from home, services and team. Omitted sensitive client/transaction details and unsubstantiated approval claims.

@@ -179,6 +179,13 @@ test("content pages expose GEO and accessibility basics", async () => {
   assert.match(chen, /中文和越南语/);
 
   const team = await (await render("/team")).text();
+  assert.match(team, /理解中国企业，也理解在越南如何真正运行/);
+  assert.doesNotMatch(team, /理解中国企业，也理解越南如何真正运行/);
+  assert.match(team, /<h2>谭海东<\/h2>/);
+  assert.match(team, /资深保函专家 · 融资高级顾问/);
+  assert.match(team, /国际保函业务面向赴越及出海工程企业/);
+  assert.match(team, /tan-haidong\.jpg/);
+  assert.match(team, /查看专家及国际保函业务介绍/);
   assert.doesNotMatch(team, /张黄娥律师、法学博士|廖晓颖博士|学术支持/);
   assert.doesNotMatch(team, /新增专业力量|张道德律师/);
   assert.match(team, /zhang-jianli-portrait\.webp/);
