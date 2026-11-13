@@ -3,6 +3,7 @@ import { PageHero } from "@/components/PageHero";
 import { JsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+ alternates: { canonical: "/insights/vietnam-foreign-employee-permit-residency",  },
   title: "在越南派驻中国员工：工作许可、豁免程序、签证与居留如何同步安排",
   description:
     "面向在越经营企业的外籍员工合规框架：先判断岗位和资格，再协调工作许可或豁免、劳动关系、签证居留与持续维护。",

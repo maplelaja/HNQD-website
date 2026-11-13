@@ -1,5 +1,14 @@
 # Status
 
+## Bank services and GEO — 2026-11-13
+
+- Implemented international guarantees service, Tan Haidong biography and two authorized photographs; linked from home, services and team. Omitted sensitive client/transaction details and unsubstantiated approval claims.
+- Restored Liu Feng's Senior Partner presentation, approved Chinese biography and surname mark; removed Shanghai references and personal-photo references from both languages.
+- GEO: production-domain metadata base, canonical URLs for all static pages, reciprocal core-language alternates, matching language-switch links, absolute entity IDs, safely escaped JSON-LD, service/person/FAQ/breadcrumb schema, sitemap and `llms.txt`.
+- Build and all 9 regression tests pass. Representative new service and profile visually checked at the in-app viewport using the built-output preview. Mobile-specific viewport testing has not been performed.
+- Production completed on 2026-11-13: Cloudflare version `4f2314e1-fe98-4b7b-94ee-5478cbe9e12d` on the existing Worker. All 184 live checks passed, including the new service, both Liu Feng profiles, team, new images, llms.txt, 77 articles and four hidden-profile 404s.
+- Sites Git credential creation is blocked by client rollout; existing Cloudflare Worker is the formal production publishing path.
+
 ## Legal series — 2026-11-10
 
 - Published on the formal domain: 43 securities/capital-markets articles and 34 tax articles in two new Chinese-language Insights columns, `/insights/vietnam-securities` and `/insights/vietnam-tax`.

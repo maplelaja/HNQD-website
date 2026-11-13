@@ -4,6 +4,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { serviceStages, site } from "@/lib/site";
 
 export const metadata: Metadata = {
+ alternates: { canonical: "/", languages: { 'zh-CN': '/', vi: '/vi' }, },
   title: "企业家的越南拓展顾问",
   description:
     "越南和义观达律师事务所立足河内，作为企业家的越南拓展顾问，连接法律、交易、财税、治理与本地执行资源。",
@@ -95,6 +96,7 @@ export default function Home() {
               <Link className="text-link" href="/services">
                 查看专业服务 <span aria-hidden="true">→</span>
               </Link>
+              <Link className="text-link" href="/services/international-guarantees">国际工程保函 →</Link>
             </div>
           </div>
 

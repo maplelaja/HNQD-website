@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 const corePeople = [
   { initials: "Trần", name: "Luật sư Trần Kim Lâm", role: "Giám đốc · Luật sư thành viên cao cấp", text: "Làm việc thường xuyên tại Việt Nam, sử dụng tiếng Trung và tiếng Việt; tập trung vào đầu tư, lao động, bí mật kinh doanh, xây dựng, tuân thủ vận hành và tranh chấp.", portrait: "/images/chen-jinlin-portrait.webp", href: "/vi/chuyen-gia/chen-jinlin" },
   { initials: "Zhang", name: "Luật sư Zhang Jianli", role: "Luật sư thành viên cao cấp", text: "Tập trung vào cấu trúc giao dịch từ phía Trung Quốc, M&A, tài chính, tái cấu trúc, quản trị và dự án thương mại phức tạp; không định vị là luật sư thường trú tại Việt Nam.", portrait: "/images/zhang-jianli-portrait.webp", href: "/professionals/zhang-jianli" },
-  { initials: "Franc", name: "Luật sư Franc Liu", role: "Luật sư thành viên cao cấp · Đồng Luật sư điều hành", text: "Có nền tảng công nghệ, lãnh đạo CFO/COO, kiểm toán Big Four, PE/VC và pháp lý xuyên biên giới; tập trung vào khách hàng sử dụng tiếng Anh, tài chính, giao dịch và quản trị AI.", portrait: "/images/franc-liu-speaking.webp", href: "/vi/chuyen-gia/feng-liu" },
+  { initials: "Franc", name: "Luật sư Franc Liu", role: "Luật sư thành viên cao cấp", text: "Có nền tảng công nghệ, lãnh đạo CFO/COO, kiểm toán Big Four, PE/VC và pháp lý xuyên biên giới; tập trung vào khách hàng sử dụng tiếng Anh, tài chính, giao dịch và quản trị AI.", portrait: "/images/liu-mark.svg", href: "/vi/chuyen-gia/feng-liu" },
 ];
 
 export default function VietnameseTeamPage() {

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+ alternates: { canonical: "/professionals/zhang-jianli",  },
   title: "张建立律师｜跨境并购、投融资与复杂商事项目",
   description:
     "张建立律师是越南和义观达高级合伙人，拥有二十余年中国律师执业经验，重点处理跨境投资并购、投融资、重组、治理与复杂商事争议。",

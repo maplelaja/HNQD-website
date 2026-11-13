@@ -29,6 +29,16 @@ const routes = [
 
 let workerPromise;
 
+test('bank service, restored profile and canonical identity are consistent', async()=>{
+ const response=await render('/services/international-guarantees'); assert.equal(response.status,200);
+ const html=await response.text();
+ for(const word of ['谭海东','投标保函','履约保函','预付款保函','质量保修保函','FAQPage','BreadcrumbList','tan-haidong.jpg']) assert.ok(html.includes(word),word);
+ assert.doesNotMatch(html,/1359|67亿元|500家|南京|性价比|保.*能如您愿/);
+ for(const route of routes){const text=await(await render(route)).text();assert.doesNotMatch(text,/瀛东|Winglobal|franc-liu-speaking/);assert.match(text,/<link[^>]+rel="canonical"/);}
+ const map=await(await render('/sitemap.xml')).text();assert.ok(map.includes('/services/international-guarantees'));
+ for(const p of ['tan-haidong.jpg','tan-haidong-meeting.jpg','liu-mark.svg'])assert.ok(fs.existsSync(new URL('../public/images/'+p,import.meta.url)));
+});
+
 test('legal series render complete articles, navigation and sitemap entries',async()=>{
  const series=JSON.parse(fs.readFileSync(new URL('../content/legal-series.json',import.meta.url),'utf8'));
  const sitemap=await (await render('/sitemap.xml')).text();
@@ -111,7 +121,7 @@ test("homepage contains the finished brand, navigation, and social metadata", as
   assert.doesNotMatch(html, /HNQD \/ DECISION MAP/);
   assert.doesNotMatch(html, /获批设立并正式运营/);
   assert.match(html, /property="og:image"/);
-  assert.match(html, /https:\/\/hnqd-vietnam\.test\/og\.png/);
+  assert.match(html, /https:\/\/vietnamlawyers\.ai\/og\.png/);
   assert.match(html, /application\/ld\+json/);
 });
 
@@ -157,11 +167,11 @@ test("content pages expose GEO and accessibility basics", async () => {
 
   const person = await (await render("/professionals/feng-liu")).text();
   assert.match(person, /"name":"刘锋","alternateName":\["Franc Liu"\]/);
-  assert.match(person, /"affiliation":\{"@type":"LegalService","@id":"\/#organization"/);
-  assert.match(person, /高级合伙人、联席主任律师/);
+  assert.ok(person.includes('"@id":"https://vietnamlawyers.ai/#organization"'));
+  assert.match(person, /高级合伙人/);
   assert.match(person, /查看Amazon图书页面/);
-  assert.doesNotMatch(person, /15年|十五年|15 years/);
-  assert.match(person, /Shanghai Winglobal Law Firm/);
+  assert.match(person, /15年/);
+  assert.doesNotMatch(person, /瀛东|Winglobal|franc-liu-speaking/);
   assert.doesNotMatch(person, /中文网站不把刘锋律师作为越南在地服务的主要负责人/);
 
   const chen = await (await render("/professionals/chen-jinlin")).text();
@@ -172,7 +182,7 @@ test("content pages expose GEO and accessibility basics", async () => {
   assert.doesNotMatch(team, /张黄娥律师、法学博士|廖晓颖博士|学术支持/);
   assert.doesNotMatch(team, /新增专业力量|张道德律师/);
   assert.match(team, /zhang-jianli-portrait\.webp/);
-  assert.match(team, /franc-liu-speaking\.webp/);
+  assert.match(team, /liu-mark\.svg/);
 
   const vietnamese = await (await render("/vi")).text();
   assert.match(vietnamese, /Trần Kim Lâm/);

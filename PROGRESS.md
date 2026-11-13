@@ -1,5 +1,13 @@
 # Progress
 
+## 2026-11-13 — Bank business, Liu Feng and global GEO
+
+- Read all bank DOCX text and inspected both supplied photos. Created a client-facing international-guarantees service under the existing financing module; excluded client cases, totals, institutional endorsement and outcome promises.
+- Corrected old tests that required superseded Shanghai/photograph content; replacement assertions now require the current approved profile and forbid those old details. All original route, article and hidden-profile checks remain.
+- Added canonical coverage, normalized production entity identifiers, language-aware navigation and a public `llms.txt` directory. This improves machine readability; no ranking, indexing or AI-citation guarantee is made.
+- Local development preview failed on a bundled runtime date mismatch; built-output preview succeeded with assets and was visually checked. All 9 tests passed again after the final layout adjustment.
+- Production deployment succeeded: `4f2314e1-fe98-4b7b-94ee-5478cbe9e12d`. All 184 live checks passed. Retained `scripts/preview-built.mjs` as a reproducible local preview alternative.
+
 ## 2026-11-10 — Securities and tax legal series
 
 - Repository delivery completed: release-and-verification commit `64a3b9a` pushed successfully to both GitHub and Gitee `main`; Gitee remote HEAD independently matched. Ningbo IT can pull the Gitee mirror.

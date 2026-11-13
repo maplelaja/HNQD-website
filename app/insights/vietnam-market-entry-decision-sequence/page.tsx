@@ -3,6 +3,7 @@ import { PageHero } from "@/components/PageHero";
 import { JsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+ alternates: { canonical: "/insights/vietnam-market-entry-decision-sequence",  },
   title: "进入越南前，管理层应先回答的七个问题",
   description:
     "中国企业进入越南的管理层决策顺序：商业目标、准入、地点、控制、资金、团队与退出。",

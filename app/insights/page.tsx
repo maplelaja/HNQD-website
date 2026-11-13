@@ -3,6 +3,7 @@ import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 
 export const metadata: Metadata = {
+ alternates: { canonical: "/insights", languages: { 'zh-CN': '/insights', vi: '/vi/goc-nhin' }, },
   title: "越南法律与企业决策洞察",
   description:
     "面向中国企业董事长、总经理、CFO与法务的越南投资、公司治理、交易、数据合规与经营决策内容。",

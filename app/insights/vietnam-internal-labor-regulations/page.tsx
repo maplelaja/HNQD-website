@@ -3,6 +3,7 @@ import { PageHero } from "@/components/PageHero";
 import { JsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+ alternates: { canonical: "/insights/vietnam-internal-labor-regulations",  },
   title: "越南劳动内规：为什么中文版员工手册不能替代可执行的本地内规",
   description:
     "中国企业在越南建立劳动内规时，应如何处理法定内容、员工代表意见、登记或备案、发布送达、双语版本与纪律执行证据。",

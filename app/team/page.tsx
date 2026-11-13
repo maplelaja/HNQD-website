@@ -3,6 +3,7 @@ import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 
 export const metadata: Metadata = {
+ alternates: { canonical: "/team", languages: { 'zh-CN': '/team', vi: '/vi/doi-ngu' }, },
   title: "专业团队",
   description:
     "越南和义观达律师事务所由具有中越跨境、公司治理、劳动、并购、财税与企业经营经验的律师共同服务。",
@@ -28,9 +29,9 @@ const corePeople = [
   {
     initials: "刘",
     name: "刘锋律师",
-    role: "高级合伙人 · 联席主任律师",
+    role: "高级合伙人",
     bio: "具有技术、多年企业核心高管（CFO/COO）、Big Four审计、PE/VC及跨境法律背景，侧重英文客户、财务资本、交易、管理层决策和AI治理。",
-    portrait: "/images/franc-liu-speaking.webp",
+    portrait: "/images/liu-mark.svg",
     href: "/professionals/feng-liu",
   },
 ];
@@ -71,6 +72,7 @@ export default function TeamPage() {
         </div>
       </section>
       <section className="content-section">
+        <div className="container"><p><Link href="/services/international-guarantees">保函实务与融资咨询：谭海东专家介绍 →</Link></p></div>
         <div className="container content-grid">
           <aside className="content-grid__aside">
             <p className="eyebrow">HOW WE WORK</p>

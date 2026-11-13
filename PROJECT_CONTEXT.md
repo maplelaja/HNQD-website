@@ -2,6 +2,9 @@
 
 ## Website
 
+- International project guarantees: `/services/international-guarantees`, nested under the existing credit/financing/IPO module, not an eighth core module. Tan Haidong is presented as a guarantee expert/financing adviser, not a lawyer or bank issuer. Source: user-provided `bank` material. No named client cases, transaction totals, bank endorsements, pricing or success guarantees are published.
+- Public Liu Feng profile: Senior Partner; English name Franc Liu; surname-mark image only. Do not publish Shanghai practice relationships or personal photographs. The user-approved Chinese copy describes English legal-services leadership and 15 years of CFO/COO experience. Internal research and GEO rationale are not customer-facing content.
+
 - Chinese legal series: `/insights/vietnam-securities` and `/insights/vietnam-tax`. Import only reader-facing articles; omit internal editorial files. Explicitly unfinished sources remain on hold. Preserve source legal dates and references rather than presenting upload date as a legal verification date.
 
 - Project: HNQD Vietnam law firm website
@@ -58,10 +61,9 @@ Primary message:
 - Main English professional name: Franc Liu
 - Chinese law-firm pages may use 刘锋; English-facing personal content uses Franc Liu only
 - Positioning: cross-border lawyer with CFO/COO, PE/VC, finance, tax and AI perspective
-- China practice institution: Shanghai Winglobal Law Firm
-- Role: Senior Partner and Co-Managing Partner of Công ty Luật TNHH Hòa Nghĩa Quan Đạt (Việt Nam)
+- Public role: Senior Partner of Công ty Luật TNHH Hòa Nghĩa Quan Đạt (Việt Nam)
 - Does not practise at Ningbo HNQD Law Firm
-- Institution and license relationships must be stated separately by jurisdiction
+- Do not reintroduce other practice-institution relationships into public biographies or structured data.
 
 ## Content safety
 

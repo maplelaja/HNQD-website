@@ -3,6 +3,7 @@ import { PageHero } from "@/components/PageHero";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
+ alternates: { canonical: "/contact", languages: { 'zh-CN': '/contact', vi: '/vi/lien-he' }, },
   title: "联系越南和义观达",
   description:
     "联系越南和义观达律师事务所河内办公室。首次联系请提供企业、事项类型和关键时间节点，请勿发送机密信息或附件。",

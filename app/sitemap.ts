@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/about",
     "/services",
+    "/services/international-guarantees",
     "/team",
     "/professionals/chen-jinlin",
     "/professionals/zhang-jianli",
@@ -32,7 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return routes.map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date(route.startsWith('/insights/vietnam-securities') || route.startsWith('/insights/vietnam-tax') ? "2026-11-10" : "2026-08-17"),
+    lastModified: new Date(route.startsWith('/insights/vietnam-securities') || route.startsWith('/insights/vietnam-tax') ? "2026-11-10" : "2026-11-13"),
     changeFrequency: route.startsWith("/insights") ? "monthly" : "quarterly",
     priority:
       route === ""

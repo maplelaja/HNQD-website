@@ -7,6 +7,9 @@ import { languageNav, primaryNav, site, vietnamesePrimaryNav } from "@/lib/site"
 export function SiteHeader() {
   const pathname = usePathname();
   const isVietnamese = pathname.startsWith("/vi");
+  const pairs: Record<string,string> = {'/':'/vi','/about':'/vi/gioi-thieu','/services':'/vi/dich-vu','/team':'/vi/doi-ngu','/insights':'/vi/goc-nhin','/contact':'/vi/lien-he','/professionals/chen-jinlin':'/vi/chuyen-gia/chen-jinlin','/professionals/feng-liu':'/vi/chuyen-gia/feng-liu'};
+  const chinesePath = isVietnamese ? Object.keys(pairs).find(key=>pairs[key]===pathname) || '/' : pathname;
+  const languageHref = (href:string) => href === '/vi' ? pairs[chinesePath] || '/vi' : chinesePath;
   const navItems = isVietnamese ? vietnamesePrimaryNav : primaryNav;
   const ctaHref = isVietnamese ? "/vi/lien-he" : "/contact";
   const ctaLabel = isVietnamese ? "Trao đổi vụ việc" : "预约事项研判";
@@ -38,7 +41,7 @@ export function SiteHeader() {
 
           <nav className="language-nav" aria-label="语言选择">
             {languageNav.map((item) => (
-              <Link href={item.href} key={item.href} title={item.longLabel}>
+              <Link href={languageHref(item.href)} key={item.href} title={item.longLabel}>
                 {item.label}
               </Link>
             ))}
@@ -62,7 +65,7 @@ export function SiteHeader() {
               ))}
               <div className="mobile-language-nav" aria-label="语言选择">
                 {languageNav.map((item) => (
-                  <Link href={item.href} key={item.href}>
+                  <Link href={languageHref(item.href)} key={item.href}>
                     {item.longLabel}
                   </Link>
                 ))}

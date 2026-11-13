@@ -3,6 +3,7 @@ import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 
 export const metadata: Metadata = {
+ alternates: { canonical: "/services", languages: { 'zh-CN': '/services', vi: '/vi/dich-vu' }, },
   title: "专业服务",
   description:
     "越南投资准入、公司设立、工业地产、并购交易、公司治理、劳动用工、数据合规、融资与争议解决服务。",
@@ -117,6 +118,7 @@ export default function ServicesPage() {
                 0{index + 1} / {item.code}
               </span>
               <h2>{item.title}</h2>
+              {item.code === 'CREDIT, FINANCING & IPO' && <p><Link href="/services/international-guarantees">国际工程保函：业务介绍与实务顾问 →</Link></p>}
               <p>{item.description}</p>
               <ul>
                 {item.items.map((service) => (
