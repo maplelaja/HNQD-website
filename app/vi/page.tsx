@@ -44,7 +44,8 @@ export default function VietnameseHomePage() {
             <p className="language-hero__lead">
               Từ một cơ hội kinh doanh thực tế, chúng tôi hỗ trợ ban lãnh đạo nhận diện cơ hội, thiết kế lộ trình giao dịch và triển khai, đồng thời phối hợp pháp lý, tài chính, quản trị và thực thi tại Việt Nam.
             </p>
-            <Link className="button button--gold" href="/contact">
+            <p className="language-hero__lead">Thông qua mạng lưới gần 500 hãng luật hợp tác tại Trung Quốc, trải rộng ở các thành phố lớn và vừa, chúng tôi có thể phối hợp dịch vụ pháp lý tại nhiều địa phương trên toàn Trung Quốc cho khách hàng Việt Nam.</p>
+            <Link className="button button--gold" href="/vi/lien-he">
               Trao đổi vụ việc <span aria-hidden="true">↗</span>
             </Link>
           </div>

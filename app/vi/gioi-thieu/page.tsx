@@ -18,6 +18,10 @@ export default function VietnameseAboutPage() {
           <aside className="content-grid__aside"><p className="eyebrow">PHƯƠNG PHÁP LÀM VIỆC</p><h2>Từ mục tiêu kinh doanh đến phương án có thể thực hiện.</h2></aside>
           <div className="content-grid__body">
             <h2>Thành viên của WinGlobal Law Firm Alliance</h2>
+            <p>WinGlobal Law Firm Alliance kết nối mạng lưới gần 500 hãng luật hợp tác tại Trung Quốc, hiện diện tại các thành phố lớn và vừa trên cả nước. Nhờ mạng lưới này, HNQD Việt Nam có thể phối hợp nguồn lực pháp lý địa phương để hỗ trợ khách hàng Việt Nam tại nhiều khu vực trên toàn Trung Quốc.</p>
+            <h3>Hỗ trợ khách hàng Việt Nam tại Trung Quốc</h3>
+            <p>Doanh nghiệp có thể trao đổi với Luật sư Phong tại Việt Nam để xác định nhu cầu về đầu tư, giao dịch thương mại, hợp đồng hoặc tranh chấp tại Trung Quốc. Tùy địa điểm và chuyên môn cần thiết, chúng tôi phối hợp với hãng luật phù hợp trong mạng lưới. Phạm vi công việc và đơn vị cung cấp dịch vụ được xác định riêng cho từng vụ việc.</p>
+            <p><a href="https://www.yinghelawyer.com/institution/277.html" target="_blank" rel="noreferrer">Thông tin công bố về mạng lưới hợp tác</a></p>
             <p>Công ty Luật TNHH Hòa Nghĩa Quan Đạt Việt Nam là thành viên của WinGlobal Law Firm Alliance, kết hợp sự hiện diện tại Việt Nam với mạng lưới hợp tác pháp lý quốc tế để hỗ trợ doanh nghiệp trong các vấn đề xuyên biên giới.</p>
             <ol>
               <li>Bắt đầu từ mục tiêu kinh doanh của khách hàng;</li>

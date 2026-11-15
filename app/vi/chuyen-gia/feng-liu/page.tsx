@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
+import { VietnameseContact } from '@/components/VietnameseContact';
+import { vietnameseContact } from '@/lib/vietnamese-contact';
 
 export const metadata: Metadata = {
   title: {
@@ -26,7 +28,9 @@ export default function FengLiuVietnamesePage() {
       "@type": "Person",
       "@id": "/professionals/feng-liu/#person",
       name: "Franc Liu",
-      alternateName: ["刘锋"],
+      alternateName: ["刘锋", "Luật sư Phong"],
+      email: vietnameseContact.email,
+      telephone: vietnameseContact.telephone,
       jobTitle: "Luật sư thành viên cao cấp",
       image: "https://vietnamlawyers.ai/images/franc-liu-speaking.webp",
       alumniOf: [{ "@type": "CollegeOrUniversity", name: "Peking University" }, { "@type": "CollegeOrUniversity", name: "University of Southern California" }],
@@ -77,6 +81,7 @@ export default function FengLiuVietnamesePage() {
             <p>Cuốn sách tiếng Anh của ông về cải cách tiền tệ Trung Quốc và chính sách bạc của Hoa Kỳ nghiên cứu sự tương tác giữa chính sách tiền tệ hai nước trong thập niên 1930. Sách được bán trên Amazon Hoa Kỳ.</p>
             <p><a href="https://www.amazon.com/dp/3659394726" target="_blank" rel="noreferrer">Xem sách trên Amazon</a></p>
             <p>Dịch vụ pháp lý cụ thể được cung cấp theo phạm vi ủy quyền, điều kiện hành nghề và hợp đồng dịch vụ chính thức.</p>
+            <VietnameseContact />
             <Link className="button button--dark" href="/vi/lien-he">
               Liên hệ đội ngũ <span aria-hidden="true">↗</span>
             </Link>

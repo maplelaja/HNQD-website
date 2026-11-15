@@ -1,5 +1,11 @@
 # Status
 
+## Vietnamese contact and China network — 2026-11-15
+
+- Live verification passed for six pages and Zalo image SHA-256 (`scripts/verify-live-contact.mjs`). Vietnamese contacts now use Luật sư Phong, Franc.f.LIU@gmail.com and +84396317185; Chinese contacts unchanged. QR matches the user original; no Zalo account/scan test performed.
+- Vietnamese home/about describe nearly 500 cooperating firms in China and cross-China service coordination, supported by https://www.yinghelawyer.com/institution/277.html. No implication of 500 owned branches.
+- All 11 regression tests passed. Formal-domain content has been verified live; deployment CLI completion/version capture was still pending at this checkpoint.
+
 ## Vietnamese restoration and image replacement — 2026-11-13
 
 - Release source `647881b` synchronized to Gitee. GitHub push failed twice with connection reset; GitHub synchronization remains pending and must not be reported as complete.

@@ -1,5 +1,12 @@
 # Progress
 
+## 2026-11-15 — Vietnamese contact and China network
+
+- Added centralized Vietnamese contact settings, contact/profile QR panels and localized footer email/telephone. Normalized international dialling by dropping the domestic leading zero; retained local number for clarity. Chinese contact unchanged.
+- Copied the authorized QR image without image generation, editing or recompression; provided full-resolution link. No claim that the Zalo account or QR scan was tested.
+- Official Yinghe page corroborates nearly 500 domestic cooperating firms; copy avoids implying owned branches and explains local coordination for Vietnamese clients. Source: https://www.yinghelawyer.com/institution/277.html.
+- All 11 regression tests passed. Live verification and publishing outcome follow in STATUS.md.
+
 ## 2026-11-13 — Vietnamese restoration and replacement photo
 
 - Cloudflare production version `6ca1361d-73d4-4ce1-a3a0-a477920ab09f` deployed successfully. Five live pages and replacement-photo SHA-256 verified with `scripts/verify-live-vietnamese.mjs`.

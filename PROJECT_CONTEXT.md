@@ -2,6 +2,9 @@
 
 ## Website
 
+- Vietnamese contact (2026-11-15): display “Luật sư Phong”, email `Franc.f.LIU@gmail.com`, international telephone `+84396317185` (local `0396 317 185`); preserve Franc Liu as the professional identity. Use the user-supplied unmodified Zalo QR image on contact/profile pages. Chinese contact details remain unchanged.
+- China network copy: describe nearly 500 cooperating law firms, not 500 owned branches; large/medium-city coverage and service coordination for Vietnamese clients. Public corroboration: https://www.yinghelawyer.com/institution/277.html (checked 2026-11-15). The figure is approximate and may change.
+
 - Latest language-specific instruction: restore Franc Liu's photo on the Vietnamese homepage, team and profile, with fuller professional biography; Chinese pages retain the surname mark. Vietnamese firm copy uses “thành viên của WinGlobal Law Firm Alliance” (user-authorized membership description). This alliance name is not the Shanghai practice-firm name; do not conflate them.
 - The service-page asset `tan-haidong-meeting.jpg` now contains user-selected `bank/谭总2.jpg`, replacing the former group photo. Original bank source files are retained.
 

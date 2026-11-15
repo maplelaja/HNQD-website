@@ -1,13 +1,16 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { site } from "@/lib/site";
+import { VietnameseContact } from '@/components/VietnameseContact';
+import { JsonLd } from '@/components/JsonLd';
+import { vietnameseContact as contact } from '@/lib/vietnamese-contact';
 
 export const metadata: Metadata = {
   title: { absolute: "Liên hệ HNQD Việt Nam" },
-  description: "Liên hệ đội ngũ Hà Nội về đầu tư, tư vấn thường xuyên, tuân thủ, lao động, giao dịch, dữ liệu, AI hoặc tranh chấp.",
+  description: "Liên hệ Luật sư Phong qua email, điện thoại hoặc Zalo để trao đổi về dịch vụ pháp lý tại Việt Nam và phối hợp tại Trung Quốc.",
   alternates: { canonical: "/vi/lien-he", languages: { "zh-CN": "/contact", vi: "/vi/lien-he" } },
 };
 
 export default function VietnameseContactPage() {
-  return <div lang="vi"><PageHero eyebrow="LIÊN HỆ" title="Hãy bắt đầu bằng thông tin về doanh nghiệp và quyết định cần đưa ra." lead="Không gửi tài liệu mật, dữ liệu cá nhân hoặc hồ sơ khách hàng trước khi có hợp đồng và quy trình xử lý dữ liệu được phê duyệt." /><section className="content-section"><div className="container content-grid"><aside className="content-grid__aside"><p className="eyebrow">VĂN PHÒNG HÀ NỘI</p><h2>{site.address}</h2></aside><div className="content-grid__body"><p>Vui lòng cung cấp tên doanh nghiệp, website, ngành nghề, chức danh, email công việc, loại vấn đề, hệ thống pháp luật liên quan, mục tiêu và thời hạn chính.</p><p><a href={`mailto:${site.email}`}>{site.email}</a><br/><a href={`tel:${site.phoneVietnam.replace(/\s/g, "")}`}>{site.phoneVietnam}</a></p><p>Việc gửi yêu cầu không tự động hình thành quan hệ luật sư–khách hàng. Dịch vụ chính thức chỉ được cung cấp sau khi kiểm tra xung đột lợi ích, xác định phạm vi và ký hợp đồng bằng văn bản.</p></div></div></section></div>;
+  return <div lang="vi"><JsonLd data={{'@context':'https://schema.org','@type':'ContactPage',url:'https://vietnamlawyers.ai/vi/lien-he',inLanguage:'vi',mainEntity:{'@type':'Person','@id':'https://vietnamlawyers.ai/professionals/feng-liu/#person',name:'Franc Liu',alternateName:'Luật sư Phong',email:contact.email,telephone:contact.telephone}}} /><PageHero eyebrow="LIÊN HỆ" title="Liên hệ Luật sư Phong" lead="Trao đổi về nhu cầu pháp lý của doanh nghiệp tại Việt Nam và Trung Quốc qua email, điện thoại hoặc Zalo." /><section className="content-section"><div className="container content-grid"><aside className="content-grid__aside"><p className="eyebrow">VĂN PHÒNG HÀ NỘI</p><h2>{site.address}</h2></aside><div className="content-grid__body"><VietnameseContact /><p>Vui lòng giới thiệu doanh nghiệp, loại vấn đề, địa điểm và thời hạn cần hỗ trợ. Không gửi tài liệu mật hoặc dữ liệu cá nhân nhạy cảm trước khi thống nhất quy trình tiếp nhận.</p><p>Việc gửi yêu cầu không tự động hình thành quan hệ luật sư–khách hàng. Dịch vụ chính thức chỉ được cung cấp sau khi kiểm tra xung đột lợi ích, xác định phạm vi và ký hợp đồng bằng văn bản.</p></div></div></section></div>;
 }

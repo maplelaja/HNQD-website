@@ -3,11 +3,14 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { primaryNav, site, vietnamesePrimaryNav } from "@/lib/site";
+import { vietnameseContact } from '@/lib/vietnamese-contact';
 
 export function SiteFooter() {
   const pathname = usePathname();
   const isVietnamese = pathname.startsWith("/vi");
   const navItems = isVietnamese ? vietnamesePrimaryNav : primaryNav;
+  const email = isVietnamese ? vietnameseContact.email : site.email;
+  const phone = isVietnamese ? vietnameseContact.phone : site.phoneVietnam;
   return (
     <footer className="site-footer">
       <div className="container footer-grid">
@@ -38,8 +41,10 @@ export function SiteFooter() {
         <div>
           <p className="footer-title">{isVietnamese ? "Văn phòng Hà Nội" : "河内办公室"}</p>
           <address>{site.address}</address>
-          <a href={`mailto:${site.email}`}>{site.email}</a>
-          <a href={`tel:${site.phoneVietnam.replace(/\s/g, "")}`}>{site.phoneVietnam}</a>
+          {isVietnamese && <p>{vietnameseContact.name}</p>}
+          <a href={`mailto:${email}`}>{email}</a>
+          <a href={`tel:${phone.replace(/\s/g, "")}`}>{phone}</a>
+          {isVietnamese && <Link href="/vi/lien-he">Kết nối qua Zalo →</Link>}
         </div>
       </div>
       <div className="container footer-bottom">
