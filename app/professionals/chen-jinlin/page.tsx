@@ -1,3 +1,4 @@
+import { SiteImage } from "@/components/SiteImage";
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -58,7 +59,7 @@ export default function ChenJinlinPage() {
       <JsonLd data={personSchema} />
       <section className="profile-hero">
         <div className="container profile-hero__grid">
-          <img src="/images/chen-jinlin-portrait.webp" alt="陈金林律师正式职业照" />
+          <SiteImage loading="eager" fetchPriority="high" src="/images/chen-jinlin-portrait.webp" alt="陈金林律师正式职业照" />
           <div>
             <p className="eyebrow eyebrow--light">JINLIN CHEN · 陈金林</p>
             <h1>
@@ -88,10 +89,10 @@ export default function ChenJinlinPage() {
 
       <section className="content-section">
         <div className="container content-grid">
-          <aside className="content-grid__aside">
+          <div className="content-grid__aside">
             <p className="eyebrow">PROFESSIONAL PROFILE</p>
             <h2>从劳动者权益，到企业经营，再到跨境项目</h2>
-          </aside>
+          </div>
           <div className="content-grid__body">
             <p>
               陈金林律师担任越南和义观达律师事务所主任、高级合伙人。其职业实践起步于劳动者工资、工伤等权益保护，随后逐步延伸至企业劳动人事、经营管理、商业秘密及内部不当行为治理，并自2019年起持续投入越南法律与商业环境研究。
@@ -142,7 +143,7 @@ export default function ChenJinlinPage() {
       <section className="content-section">
         <div className="container profile-activity">
           <figure>
-            <img
+            <SiteImage
               src="/images/chen-jinlin-training.webp"
               alt="陈金林律师为企业团队讲授越南劳动与经营法律专题"
             />

@@ -1,3 +1,4 @@
+import shareImage from "@/lib/share-image.json";
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { LanguageContext } from "@/components/LanguageContext";
@@ -34,7 +35,7 @@ export async function generateMetadata(): Promise<Metadata> {
       url: origin,
       images: [
         {
-          url: `${origin}/og.png`,
+          url: `${origin}${shareImage.url}`,
           width: 1734,
           height: 907,
           alt: "越南和义观达律师事务所社交分享卡",
@@ -45,7 +46,7 @@ export async function generateMetadata(): Promise<Metadata> {
       card: "summary_large_image",
       title: "越南和义观达律师事务所",
       description,
-      images: [`${origin}/og.png`],
+      images: [`${origin}${shareImage.url}`],
     },
   };
 }

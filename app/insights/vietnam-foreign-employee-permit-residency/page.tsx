@@ -39,7 +39,7 @@ export default function ForeignEmployeePermitResidencyArticle() {
         meta="作者：陈金林律师 · 发布及核验：2026年7月27日"
       />
       <article className="article-shell">
-        <aside className="article-meta">
+        <div className="article-meta">
           <div>
             <span>司法辖区</span>
             <strong>越南</strong>
@@ -56,7 +56,7 @@ export default function ForeignEmployeePermitResidencyArticle() {
             <span>最后核验</span>
             <strong>2026-07-27</strong>
           </div>
-        </aside>
+        </div>
         <div className="article-body">
           <p>
             很多企业在员工抵达越南后才开始准备文件，导致项目启动、职位安排和居留计划彼此冲突。更稳妥的做法，是在任命、入境和实际到岗前，先把外籍员工的工作性质、雇主或接收主体、资格证明、许可路径与居留安排串起来。越南现行外籍员工规则已由2025年发布的第219/2025/NĐ-CP号法令规范，具体材料与程序应按届时有效要求办理。

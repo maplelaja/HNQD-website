@@ -1,3 +1,4 @@
+import { SiteImage } from "@/components/SiteImage";
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -157,7 +158,7 @@ export default function Home() {
       <section className="section section--ink personal-feature">
         <div className="container personal-feature__grid">
           <div className="portrait-frame">
-            <img
+            <SiteImage
               src="/images/chen-jinlin-portrait.webp"
               alt="越南和义观达律师事务所主任陈金林律师"
             />
@@ -230,7 +231,7 @@ export default function Home() {
         </div>
         <div className="container field-grid">
           <figure className="field-card field-card--wide">
-            <img
+            <SiteImage
               src="/images/enterprise-exchange-hanoi.webp"
               alt="越南和义观达律师在河内与企业代表开展业务交流"
             />
@@ -240,7 +241,7 @@ export default function Home() {
             </figcaption>
           </figure>
           <figure className="field-card">
-            <img
+            <SiteImage
               src="/images/regional-network-abnr.webp"
               alt="越南和义观达团队拜访印度尼西亚ABNR律师事务所"
             />

@@ -17,26 +17,26 @@ export function SiteHeader() {
   const ctaHref = isVietnamese ? "/vi/lien-he" : "/contact";
   const ctaLabel = isVietnamese ? "Trao đổi vụ việc" : "预约事项研判";
   return (
-    <>
+    <header className="site-header">
       <div className="legal-strip">
         <div className="container legal-strip__inner">
-          <span>{site.vietnameseName}</span>
+          <span lang="vi">{site.vietnameseName}</span>
           <span className="legal-strip__meta">HANOI · VIETNAM</span>
         </div>
       </div>
-      <header className="site-header">
+
         <div className="container site-header__inner">
-          <Link className="brand" href={isVietnamese ? "/vi" : "/"} aria-label={isVietnamese ? "Trang chủ HNQD dành cho khách hàng Việt Nam" : "返回越南和义观达律师事务所首页"}>
+          <Link prefetch={false} className="brand" href={isVietnamese ? "/vi" : "/"} aria-label={isVietnamese ? "Trang chủ HNQD dành cho khách hàng Việt Nam" : "返回越南和义观达律师事务所首页"}>
             <span className="brand__mark">和</span>
             <span className="brand__type">
-              <strong>越南和义观达</strong>
-              <small>HNQD VIETNAM LAW FIRM</small>
+              <strong lang="zh-CN">越南和义观达</strong>
+              <small lang="en">HNQD VIETNAM LAW FIRM</small>
             </span>
           </Link>
 
           <nav className="desktop-nav" aria-label={isVietnamese ? "Điều hướng chính" : "主导航"}>
             {navItems.map((item) => (
-              <Link href={item.href} key={item.href}>
+              <Link prefetch={false} href={item.href} key={item.href}>
                 {item.label}
               </Link>
             ))}
@@ -44,13 +44,13 @@ export function SiteHeader() {
 
           <nav className="language-nav" aria-label={isVietnamese ? "Chọn ngôn ngữ và nhu cầu" : "选择语言与服务需求"}>
             {languageNav.map((item) => (
-              <Link href={languageHref(item.href)} key={item.href} title={item.longLabel} lang={item.href === "/vi" ? "vi" : "zh-CN"} aria-label={item.href === "/vi" ? "Tiếng Việt — Khách hàng Việt Nam cần luật sư Trung Quốc" : "中文 — 在越南经营的中国企业"}>
+              <Link prefetch={false} href={languageHref(item.href)} key={item.href} title={item.longLabel} lang={item.href === "/vi" ? "vi" : "zh-CN"} aria-label={item.href === "/vi" ? "Tiếng Việt — Khách hàng Việt Nam cần luật sư Trung Quốc" : "中文 — 在越南经营的中国企业"}>
                 {item.label}
               </Link>
             ))}
           </nav>
 
-          <Link className="button button--small button--dark header-cta" href={ctaHref}>
+          <Link prefetch={false} className="button button--small button--dark header-cta" href={ctaHref}>
             {ctaLabel}
           </Link>
 
@@ -62,24 +62,24 @@ export function SiteHeader() {
             </summary>
             <nav aria-label={isVietnamese ? "Điều hướng trên điện thoại" : "移动端导航"}>
               {navItems.map((item) => (
-                <Link href={item.href} key={item.href}>
+                <Link prefetch={false} href={item.href} key={item.href}>
                   {item.label}
                 </Link>
               ))}
               <div className="mobile-language-nav">
                 {languageNav.map((item) => (
-                  <Link href={languageHref(item.href)} key={item.href}>
+                  <Link prefetch={false} href={languageHref(item.href)} key={item.href}>
                     {item.longLabel}
                   </Link>
                 ))}
               </div>
-              <Link className="button button--dark" href={ctaHref}>
+              <Link prefetch={false} className="button button--dark" href={ctaHref}>
                 {ctaLabel}
               </Link>
             </nav>
           </details>
         </div>
       </header>
-    </>
+
   );
 }

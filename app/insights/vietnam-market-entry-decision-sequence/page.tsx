@@ -38,7 +38,7 @@ export default function MarketEntryArticle() {
         meta="作者：越南和义观达律师事务所 · 发布及核验：2026年7月24日"
       />
       <article className="article-shell">
-        <aside className="article-meta">
+        <div className="article-meta">
           <div>
             <span>司法辖区</span>
             <strong>越南</strong>
@@ -55,7 +55,7 @@ export default function MarketEntryArticle() {
             <span>最后核验</span>
             <strong>2026-07-24</strong>
           </div>
-        </aside>
+        </div>
         <div className="article-body">
           <p>
             很多企业从“注册什么公司、需要多久”开始讨论越南项目。这个顺序容易把设立手续误当成商业决策。更稳健的做法，是先回答七个相互关联的问题，再让法律、财税与执行团队据此设计方案。

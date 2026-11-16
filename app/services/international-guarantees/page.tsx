@@ -1,3 +1,4 @@
+import { SiteImage } from "@/components/SiteImage";
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -34,9 +35,9 @@ export default function GuaranteesPage() {
       <div className="proof-grid">{[['投标保函','梳理招标要求、投标主体与保函格式，衔接投标时间节点。'],['履约保函','结合基础合同审查履约义务、索赔条件、有效期及解除安排。'],['预付款保函','关注预付款支付、扣回机制与保函金额递减安排的衔接。'],['质量保修保函','关注验收、缺陷责任与保修期限，梳理保函释放条件。']].map(([t,d])=><article key={t}><h3>{t}</h3><p>{d}</p></article>)}</div>
     </div></section>
     <section className="content-section content-section--sand"><div className="container content-grid">
-      <aside><img src="/images/tan-haidong.jpg" alt="谭海东工作照" style={{width:'100%',height:'auto'}} loading="lazy" /><h2>谭海东</h2><p>资深保函专家｜融资高级顾问</p></aside>
-      <div className="content-grid__body"><h2>银行与融资担保的双重实务视角</h2><p>谭海东深耕金融行业三十余年，具有银行和融资担保机构从业经历，近七年主要从事工程保函业务，涉及投标、履约、预付款及质量保修等场景。</p><p>在国际项目中，重点协助企业梳理开函需求、准备材料、协调机构沟通，并关注国别风险、转开结构、适用规则与语言文本的衔接。</p><p>保函实务咨询与律所法律服务按项目协同；具体承接主体及职责以正式约定为准。</p><img src="/images/tan-haidong-meeting.jpg" alt="谭海东参与业务交流" loading="lazy" style={{width:'100%',height:'auto'}} /></div>
+      <div><SiteImage src="/images/tan-haidong.jpg" alt="谭海东工作照" style={{width:'100%',height:'auto'}} loading="lazy" /><h2>谭海东</h2><p>资深保函专家｜融资高级顾问</p></div>
+      <div className="content-grid__body"><h2>银行与融资担保的双重实务视角</h2><p>谭海东深耕金融行业三十余年，具有银行和融资担保机构从业经历，近七年主要从事工程保函业务，涉及投标、履约、预付款及质量保修等场景。</p><p>在国际项目中，重点协助企业梳理开函需求、准备材料、协调机构沟通，并关注国别风险、转开结构、适用规则与语言文本的衔接。</p><p>保函实务咨询与律所法律服务按项目协同；具体承接主体及职责以正式约定为准。</p><SiteImage src="/images/tan-haidong-meeting.jpg" alt="谭海东参与业务交流" loading="lazy" style={{width:'100%',height:'auto'}} /></div>
     </div></section>
-    <section className="content-section"><div className="container content-grid"><aside><h2>从需求到项目执行</h2></aside><div className="content-grid__body"><ol><li>确认项目、申请主体、受益人要求和关键节点。</li><li>审阅基础合同与保函格式，列明待澄清条款。</li><li>梳理申请材料，协调承接机构评估与沟通。</li><li>跟进文本确认、交付、变更及到期管理。</li></ol><h2>常见问题</h2>{questions.map(([q,a])=><section key={q}><h3>{q}</h3><p>{a}</p></section>)}<h2>相关专业内容</h2><p><Link href="/insights/vietnam-securities">越南证券与资本市场法律连载</Link> · <Link href="/insights/vietnam-tax">越南税法连载</Link> · <Link href="/professionals/feng-liu">刘锋律师｜高级合伙人</Link></p><Link className="button button--dark" href="/contact">咨询国际工程保函事项 →</Link></div></div></section>
+    <section className="content-section"><div className="container content-grid"><div><h2>从需求到项目执行</h2></div><div className="content-grid__body"><ol><li>确认项目、申请主体、受益人要求和关键节点。</li><li>审阅基础合同与保函格式，列明待澄清条款。</li><li>梳理申请材料，协调承接机构评估与沟通。</li><li>跟进文本确认、交付、变更及到期管理。</li></ol><h2>常见问题</h2>{questions.map(([q,a])=><section key={q}><h3>{q}</h3><p>{a}</p></section>)}<h2>相关专业内容</h2><p><Link href="/insights/vietnam-securities">越南证券与资本市场法律连载</Link> · <Link href="/insights/vietnam-tax">越南税法连载</Link> · <Link href="/professionals/feng-liu">刘锋律师｜高级合伙人</Link></p><Link className="button button--dark" href="/contact">咨询国际工程保函事项 →</Link></div></div></section>
   </>;
 }

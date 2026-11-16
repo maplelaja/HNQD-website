@@ -39,7 +39,7 @@ export default function ForeignInvestmentEstablishmentArticle() {
         meta="作者：陈金林律师 · 发布及核验：2026年7月27日"
       />
       <article className="article-shell">
-        <aside className="article-meta">
+        <div className="article-meta">
           <div>
             <span>司法辖区</span>
             <strong>越南</strong>
@@ -56,7 +56,7 @@ export default function ForeignInvestmentEstablishmentArticle() {
             <span>最后核验</span>
             <strong>2026-07-27</strong>
           </div>
-        </aside>
+        </div>
         <div className="article-body">
           <p>
             企业常把“设立越南公司”理解为单一的登记流程。对外国投资者而言，更准确的理解是：先确认项目能否按拟定方式落地，再让投资、公司、税务、劳动和行业许可文件彼此衔接。越南《投资法》对外国投资者项目的投资登记安排作出规定；具体路径仍会因行业、地点、项目规模和投资者结构而不同。

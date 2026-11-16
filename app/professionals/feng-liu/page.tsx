@@ -1,3 +1,4 @@
+import { SiteImage } from "@/components/SiteImage";
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -56,7 +57,7 @@ export default function FengLiuPage() {
       <JsonLd data={personSchema} />
       <section className="profile-hero">
         <div className="container profile-hero__grid">
-          <img src="/images/liu-mark.svg" alt="刘锋律师姓氏标识：刘" />
+          <SiteImage loading="eager" fetchPriority="high" src="/images/liu-mark.svg" alt="刘锋律师姓氏标识：刘" />
           <div>
             <p className="eyebrow eyebrow--light">FRANC LIU · 刘锋</p>
             <h1>
@@ -86,10 +87,10 @@ export default function FengLiuPage() {
 
       <section className="content-section">
         <div className="container content-grid">
-          <aside className="content-grid__aside">
+          <div className="content-grid__aside">
             <p className="eyebrow">PROFESSIONAL PROFILE</p>
             <h2>从企业经营走向法律服务</h2>
-          </aside>
+          </div>
           <div className="content-grid__body">
             <p>
               刘锋律师担任越南和义观达高级合伙人。他具有技术、多年企业核心高管（CFO/COO）、Big Four审计、PE/VC、跨境法律及AI实施背景。

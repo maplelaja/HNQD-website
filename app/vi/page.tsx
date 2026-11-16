@@ -1,3 +1,4 @@
+import { SiteImage } from "@/components/SiteImage";
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -54,13 +55,13 @@ export default function VietnameseHomePage() {
           </div>
           <div className="language-person-pair">
             <article>
-              <img src="/images/chen-jinlin-portrait.webp" alt="Luật sư Trần Kim Lâm" />
+              <SiteImage loading="eager" sizes="(max-width: 768px) 42vw, 180px" src="/images/chen-jinlin-portrait.webp" alt="Luật sư Trần Kim Lâm" />
               <p>LUẬT SƯ LÀM VIỆC THƯỜNG XUYÊN TẠI VIỆT NAM</p>
               <h2>Trần Kim Lâm</h2>
               <Link href="/vi/chuyen-gia/chen-jinlin">Xem hồ sơ →</Link>
             </article>
             <article>
-              <img src="/images/franc-liu-speaking.webp" alt="Luật sư Franc Liu" />
+              <SiteImage loading="eager" sizes="(max-width: 768px) 42vw, 180px" src="/images/franc-liu-speaking.webp" alt="Luật sư Franc Liu" />
               <p>PHÁP LÝ · TÀI CHÍNH · QUẢN TRỊ</p>
               <h2>Franc Liu</h2>
               <Link href="/vi/chuyen-gia/feng-liu">Xem hồ sơ →</Link>

@@ -34,7 +34,7 @@ export default function DataComplianceArticle() {
         meta="作者：越南和义观达律师事务所 · 发布及核验：2026年7月24日"
       />
       <article className="article-shell">
-        <aside className="article-meta">
+        <div className="article-meta">
           <div>
             <span>司法辖区</span>
             <strong>越南</strong>
@@ -51,7 +51,7 @@ export default function DataComplianceArticle() {
             <span>最后核验</span>
             <strong>2026-07-24</strong>
           </div>
-        </aside>
+        </div>
         <div className="article-body">
           <p>
             数据合规经常从寻找一套隐私政策或同意书开始。问题在于，同一家公司可能同时处理员工考勤、消费者注册、供应商联系人、监控录像、跨境集团系统和并购数据室。业务场景不同，责任主体、处理目的、数据位置和风险也不同。

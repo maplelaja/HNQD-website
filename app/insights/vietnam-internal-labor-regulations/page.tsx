@@ -39,7 +39,7 @@ export default function InternalLaborRegulationsArticle() {
         meta="作者：陈金林律师 · 发布及核验：2026年7月27日"
       />
       <article className="article-shell">
-        <aside className="article-meta">
+        <div className="article-meta">
           <div>
             <span>司法辖区</span>
             <strong>越南</strong>
@@ -56,7 +56,7 @@ export default function InternalLaborRegulationsArticle() {
             <span>最后核验</span>
             <strong>2026-07-27</strong>
           </div>
-        </aside>
+        </div>
         <div className="article-body">
           <p>
             中国总部常有成熟的员工手册、审批制度和处罚规则，但直接翻译后在越南使用，未必能成为可依赖的劳动管理依据。越南《劳动法典（2019）》要求用人单位发布劳动内规；达到法定用工规模时，内规须采用书面形式，并对内容、员工代表意见、登记及公布作出要求。企业应把它视为本地劳动治理的一部分，而非行政附件。

@@ -15,7 +15,7 @@ export function SiteFooter() {
     <footer className="site-footer">
       <div className="container footer-grid">
         <div>
-          <Link className="brand brand--light" href={isVietnamese ? "/vi" : "/"}>
+          <Link prefetch={false} className="brand brand--light" href={isVietnamese ? "/vi" : "/"}>
             <span className="brand__mark">和</span>
             <span className="brand__type">
               <strong>{site.name}</strong>
@@ -32,7 +32,7 @@ export function SiteFooter() {
           <p className="footer-title">{isVietnamese ? "Điều hướng" : "网站导航"}</p>
           <div className="footer-links">
             {navItems.map((item) => (
-              <Link href={item.href} key={item.href}>
+              <Link prefetch={false} href={item.href} key={item.href}>
                 {item.label}
               </Link>
             ))}
@@ -44,7 +44,7 @@ export function SiteFooter() {
           {isVietnamese && <p>{vietnameseContact.name}</p>}
           <a href={`mailto:${email}`}>{email}</a>
           <a href={`tel:${phone.replace(/\s/g, "")}`}>{phone}</a>
-          {isVietnamese && <><Link href="/vi/lien-he">Kết nối qua Zalo →</Link><Link href="/vi/cam-nang-trung-quoc">Cẩm nang Trung Quốc cho người Việt →</Link></>}
+          {isVietnamese && <><Link prefetch={false} href="/vi/lien-he">Kết nối qua Zalo →</Link><Link prefetch={false} href="/vi/cam-nang-trung-quoc">Cẩm nang Trung Quốc cho người Việt →</Link></>}
         </div>
       </div>
       <div className="container footer-bottom">

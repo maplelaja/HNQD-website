@@ -1,3 +1,4 @@
+import { SiteImage } from "@/components/SiteImage";
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -58,7 +59,7 @@ export default function TeamPage() {
           {corePeople.map((person) => (
             <article className="person-card" key={person.name}>
               {person.portrait ? (
-                <img
+                <SiteImage
                   className="person-card__portrait"
                   src={person.portrait}
                   alt={person.name}
@@ -84,10 +85,10 @@ export default function TeamPage() {
       <section className="content-section">
         <div className="container"><p>国际保函业务由实务顾问与法律团队按项目协同；保函由具体承接银行或其他适格机构独立审核和开立。</p></div>
         <div className="container content-grid">
-          <aside className="content-grid__aside">
+          <div className="content-grid__aside">
             <p className="eyebrow">HOW WE WORK</p>
             <h2>一个项目团队，一套事实与风险口径。</h2>
-          </aside>
+          </div>
           <div className="content-grid__body">
             <p>
               跨境项目最常见的问题不是“缺少一个答案”，而是中国总部、本地公司、律师、会计师、税务师和业务团队使用不同的事实版本。我们的第一步，是确定问题、主体、法域、时间点与交付边界。

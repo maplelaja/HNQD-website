@@ -1,3 +1,4 @@
+import { SiteImage } from "@/components/SiteImage";
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -42,7 +43,7 @@ export default function ChenJinlinVietnamesePage() {
       <JsonLd data={schema} />
       <section className="profile-hero">
         <div className="container profile-hero__grid">
-          <img src="/images/chen-jinlin-portrait.webp" alt="Luật sư Trần Kim Lâm" />
+          <SiteImage loading="eager" fetchPriority="high" src="/images/chen-jinlin-portrait.webp" alt="Luật sư Trần Kim Lâm" />
           <div>
             <p className="eyebrow eyebrow--light">TRẦN KIM LÂM · 陈金林</p>
             <h1>
@@ -57,10 +58,10 @@ export default function ChenJinlinVietnamesePage() {
       </section>
       <section className="content-section">
         <div className="container content-grid">
-          <aside className="content-grid__aside">
+          <div className="content-grid__aside">
             <p className="eyebrow">LĨNH VỰC TRỌNG TÂM</p>
             <h2>Pháp luật Việt Nam gắn với khả năng triển khai</h2>
-          </aside>
+          </div>
           <div className="content-grid__body">
             <p>
               Luật sư Trần Kim Lâm bắt đầu hành nghề độc lập từ năm 2008 và tập trung nghiên cứu, làm việc với thị trường Việt Nam từ năm 2019. Kinh nghiệm của ông bao gồm đầu tư Trung Quốc – Việt Nam, lao động và nhân sự, bí mật kinh doanh, quản trị hành vi nội bộ, dự án xây dựng và giải quyết tranh chấp.

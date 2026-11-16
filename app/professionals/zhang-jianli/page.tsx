@@ -1,3 +1,4 @@
+import { SiteImage } from "@/components/SiteImage";
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -42,7 +43,7 @@ export default function ZhangJianliPage() {
       <JsonLd data={personSchema} />
       <section className="profile-hero">
         <div className="container profile-hero__grid">
-          <img src="/images/zhang-jianli-portrait.webp" alt="张建立律师" />
+          <SiteImage loading="eager" fetchPriority="high" src="/images/zhang-jianli-portrait.webp" alt="张建立律师" />
           <div>
             <p className="eyebrow eyebrow--light">JIANLI ZHANG · 张建立</p>
             <h1>
@@ -72,10 +73,10 @@ export default function ZhangJianliPage() {
 
       <section className="content-section">
         <div className="container content-grid">
-          <aside className="content-grid__aside">
+          <div className="content-grid__aside">
             <p className="eyebrow">PROFESSIONAL PROFILE</p>
             <h2>重大跨境项目的中国端结构与协同</h2>
-          </aside>
+          </div>
           <div className="content-grid__body">
             <p>
               张建立律师是越南和义观达高级合伙人，拥有二十余年中国律师执业经验及美国学习经历。其工作重点包括跨境投资并购、境内外融资、收购重组、破产重整、公司治理及复杂商事争议。

@@ -1,10 +1,10 @@
 /** Cloudflare Worker entry point for the vinext-starter template. */
 import { handleImageOptimization, DEFAULT_DEVICE_SIZES, DEFAULT_IMAGE_SIZES } from "vinext/server/image-optimization";
 import handler from "vinext/server/app-router-entry";
+import { canonicalRedirect, secureResponse } from "./security";
 
 interface Env {
   ASSETS: Fetcher;
-  DB: D1Database;
   IMAGES: {
     input(stream: ReadableStream): {
       transform(options: Record<string, unknown>): {
@@ -28,33 +28,37 @@ interface ExecutionContext {
 const worker = {
   async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
-    const canonicalHost = "vietnamlawyers.ai";
-    const redirectHosts = new Set([
-      "www.vietnamlawyers.ai",
-      "hnqd-vietnam-law-firm.hnqd.workers.dev",
-    ]);
+    const redirect = canonicalRedirect(request);
+    if (redirect) return secureResponse(redirect, request);
 
-    if (redirectHosts.has(url.hostname)) {
-      url.protocol = "https:";
-      url.hostname = canonicalHost;
-      return Response.redirect(url.toString(), 308);
+    // Apply canonical redirects and security headers to assets as well as pages.
+    // ASSETS still serves the files; never cache HTML and RSC under the same key.
+    if ((request.method === "GET" || request.method === "HEAD") && /\.(?:css|js|json|map|svg|webp|png|jpe?g|ico|txt|woff2?)$/i.test(url.pathname)) {
+      const asset = await env.ASSETS.fetch(request);
+      if (asset.status !== 404) {
+        const response = secureResponse(asset, request);
+        if (url.pathname.startsWith("/images/optimized/")) response.headers.set("Cache-Control", "public, max-age=31536000, immutable");
+        return response;
+      }
     }
 
     if (url.pathname === "/_vinext/image") {
       const allowedWidths = [...DEFAULT_DEVICE_SIZES, ...DEFAULT_IMAGE_SIZES];
-      return handleImageOptimization(request, {
+      const response = await handleImageOptimization(request, {
         fetchAsset: (path) => env.ASSETS.fetch(new Request(new URL(path, request.url))),
         transformImage: async (body, { width, format, quality }) => {
           const result = await env.IMAGES.input(body).transform(width > 0 ? { width } : {}).output({ format, quality });
           return result.response();
         },
       }, allowedWidths);
+      return secureResponse(response, request);
     }
 
     // Always derive locale from the URL, never from a caller-supplied header.
     const localeHeaders = new Headers(request.headers);
     localeHeaders.set("x-site-language", /^\/vi(?:\/|\.rsc$|$)/.test(url.pathname) ? "vi" : "zh-CN");
-    return handler.fetch(new Request(request, { headers: localeHeaders }), env, ctx);
+    const response = await handler.fetch(new Request(request, { headers: localeHeaders }), env, ctx);
+    return secureResponse(response, request);
   },
 };
 

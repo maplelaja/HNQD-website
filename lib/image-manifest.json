@@ -1,0 +1,62 @@
+{
+  "/images/chen-jinlin-portrait.webp": {
+    "width": 720,
+    "height": 720,
+    "src": "/images/optimized/chen-jinlin-portrait-720-7d7158bcd15d.webp",
+    "srcSet": "/images/optimized/chen-jinlin-portrait-320-b2553fe55940.webp 320w, /images/optimized/chen-jinlin-portrait-640-549d5293e79f.webp 640w, /images/optimized/chen-jinlin-portrait-720-7d7158bcd15d.webp 720w"
+  },
+  "/images/chen-jinlin-training.webp": {
+    "width": 1080,
+    "height": 678,
+    "src": "/images/optimized/chen-jinlin-training-1080-1a4fc87355f9.webp",
+    "srcSet": "/images/optimized/chen-jinlin-training-320-d86ccdd84ec5.webp 320w, /images/optimized/chen-jinlin-training-640-77c7b6b89c4d.webp 640w, /images/optimized/chen-jinlin-training-960-c98cfe38e5e7.webp 960w, /images/optimized/chen-jinlin-training-1080-1a4fc87355f9.webp 1080w"
+  },
+  "/images/enterprise-exchange-hanoi.webp": {
+    "width": 1800,
+    "height": 1350,
+    "src": "/images/optimized/enterprise-exchange-hanoi-1600-b5106e110532.webp",
+    "srcSet": "/images/optimized/enterprise-exchange-hanoi-320-b9804583f233.webp 320w, /images/optimized/enterprise-exchange-hanoi-640-40b3d6be7e12.webp 640w, /images/optimized/enterprise-exchange-hanoi-960-0a2f2b5cd960.webp 960w, /images/optimized/enterprise-exchange-hanoi-1600-b5106e110532.webp 1600w"
+  },
+  "/images/franc-liu-speaking.webp": {
+    "width": 720,
+    "height": 720,
+    "src": "/images/optimized/franc-liu-speaking-720-26acd7d7a41a.webp",
+    "srcSet": "/images/optimized/franc-liu-speaking-320-d1fee99c0ea8.webp 320w, /images/optimized/franc-liu-speaking-640-eddb3a2fda09.webp 640w, /images/optimized/franc-liu-speaking-720-26acd7d7a41a.webp 720w"
+  },
+  "/images/liufeng-portrait.webp": {
+    "width": 591,
+    "height": 591,
+    "src": "/images/optimized/liufeng-portrait-591-dca2bad7f213.webp",
+    "srcSet": "/images/optimized/liufeng-portrait-320-0fc794e6621d.webp 320w, /images/optimized/liufeng-portrait-591-dca2bad7f213.webp 591w"
+  },
+  "/images/regional-network-abnr.webp": {
+    "width": 1280,
+    "height": 960,
+    "src": "/images/optimized/regional-network-abnr-1280-1596a50865fd.webp",
+    "srcSet": "/images/optimized/regional-network-abnr-320-4a6ce0c6e9d4.webp 320w, /images/optimized/regional-network-abnr-640-7b9b0c988ddf.webp 640w, /images/optimized/regional-network-abnr-960-bd8d51850123.webp 960w, /images/optimized/regional-network-abnr-1280-1596a50865fd.webp 1280w"
+  },
+  "/images/southeast-asia-usc.webp": {
+    "width": 1600,
+    "height": 1200,
+    "src": "/images/optimized/southeast-asia-usc-1600-9e5b90918239.webp",
+    "srcSet": "/images/optimized/southeast-asia-usc-320-96c2da3ccaf6.webp 320w, /images/optimized/southeast-asia-usc-640-5ae13b7da7b3.webp 640w, /images/optimized/southeast-asia-usc-960-8a2db08a19f0.webp 960w, /images/optimized/southeast-asia-usc-1600-9e5b90918239.webp 1600w"
+  },
+  "/images/tan-haidong-meeting.jpg": {
+    "width": 1706,
+    "height": 1279,
+    "src": "/images/optimized/tan-haidong-meeting-1600-878369b7f2b5.webp",
+    "srcSet": "/images/optimized/tan-haidong-meeting-320-2849636f561b.webp 320w, /images/optimized/tan-haidong-meeting-640-ceec936021b9.webp 640w, /images/optimized/tan-haidong-meeting-960-733f3d4a491b.webp 960w, /images/optimized/tan-haidong-meeting-1600-878369b7f2b5.webp 1600w"
+  },
+  "/images/tan-haidong.jpg": {
+    "width": 1872,
+    "height": 1248,
+    "src": "/images/optimized/tan-haidong-1600-382e4ea4d4c1.webp",
+    "srcSet": "/images/optimized/tan-haidong-320-8fbbf65d0f93.webp 320w, /images/optimized/tan-haidong-640-369f5405c04a.webp 640w, /images/optimized/tan-haidong-960-1ca75e37e3cb.webp 960w, /images/optimized/tan-haidong-1600-382e4ea4d4c1.webp 1600w"
+  },
+  "/images/zhang-jianli-portrait.webp": {
+    "width": 720,
+    "height": 720,
+    "src": "/images/optimized/zhang-jianli-portrait-720-80e4ca3f2205.webp",
+    "srcSet": "/images/optimized/zhang-jianli-portrait-320-15fb7da29b9b.webp 320w, /images/optimized/zhang-jianli-portrait-640-a2a7fe64b716.webp 640w, /images/optimized/zhang-jianli-portrait-720-80e4ca3f2205.webp 720w"
+  }
+}

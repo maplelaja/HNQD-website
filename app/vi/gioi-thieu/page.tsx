@@ -16,7 +16,7 @@ export default function VietnameseAboutPage() {
       <PageHero eyebrow="GIỚI THIỆU" title="Hiện diện tại Việt Nam, phối hợp luật sư tại Trung Quốc." lead="HNQD Việt Nam hỗ trợ doanh nghiệp và doanh nhân Việt Nam cần dịch vụ pháp lý tại Trung Quốc: xác định vấn đề trong giao dịch, hợp đồng hoặc tranh chấp, trao đổi bằng tiếng Việt và phối hợp luật sư phù hợp với từng địa phương, chuyên môn." />
       <section className="content-section">
         <div className="container content-grid">
-          <aside className="content-grid__aside"><p className="eyebrow">PHƯƠNG PHÁP LÀM VIỆC</p><h2>Từ mục tiêu kinh doanh đến phương án có thể thực hiện.</h2></aside>
+          <div className="content-grid__aside"><p className="eyebrow">PHƯƠNG PHÁP LÀM VIỆC</p><h2>Từ mục tiêu kinh doanh đến phương án có thể thực hiện.</h2></div>
           <div className="content-grid__body">
             <h2>Thành viên của WinGlobal Law Firm Alliance</h2>
             <p>WinGlobal Law Firm Alliance kết nối mạng lưới gần 500 hãng luật hợp tác tại Trung Quốc, hiện diện tại các thành phố lớn và vừa trên cả nước. Nhờ mạng lưới này, HNQD Việt Nam có thể phối hợp nguồn lực pháp lý địa phương để hỗ trợ khách hàng Việt Nam tại nhiều khu vực trên toàn Trung Quốc.</p>

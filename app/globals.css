@@ -7,7 +7,8 @@
   --jade: #0f6f68;
   --jade-light: #dbeae6;
   --gold: #c99245;
-  --gold-light: #ecd8b8;
+  --gold-light: #fff0d7;
+  --gold-text: #80551c;
   --sand: #f3efe7;
   --paper: #fbfaf7;
   --line: #d8d6cf;
@@ -226,7 +227,7 @@ select {
 
 .language-nav a:hover,
 .language-nav a:focus-visible {
-  color: var(--gold);
+  color: var(--gold-text);
 }
 
 .mobile-language-nav {
@@ -622,7 +623,7 @@ select {
 }
 
 .proof-grid article > span {
-  color: var(--gold);
+  color: var(--gold-text);
   font-size: 12px;
   font-weight: 700;
 }
@@ -660,7 +661,7 @@ select {
 }
 
 .stage-row__number {
-  color: var(--gold);
+  color: var(--gold-text);
   font-family: var(--serif);
   font-size: 28px;
 }
@@ -850,7 +851,7 @@ select {
 }
 
 .insight-card--featured > p:not(.card-tag) {
-  color: rgba(255, 255, 255, 0.72);
+  color: #ffffff;
 }
 
 .insight-card a {
@@ -940,7 +941,7 @@ select {
 }
 
 .cta-band__inner > div:last-child > p {
-  color: rgba(255, 255, 255, 0.78);
+  color: #ffffff;
   margin: 0 0 25px;
 }
 
@@ -1076,7 +1077,7 @@ select {
 }
 
 .fact-card span {
-  color: var(--gold);
+  color: var(--gold-text);
   font-family: var(--serif);
   font-size: 28px;
 }
@@ -1147,7 +1148,7 @@ select {
 }
 
 .service-detail-card > span {
-  color: var(--gold);
+  color: var(--gold-text);
   font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.13em;
@@ -1765,8 +1766,8 @@ select {
 }
 
 .footer-bottom p {
-  color: rgba(255, 255, 255, 0.42);
-  font-size: 9px;
+  color: #a7b1bd;
+  font-size: .75rem;
   line-height: 1.7;
   margin: 0;
 }
@@ -2034,3 +2035,10 @@ select {
 .contact-card { min-width: 0; }
 .contact-list a,.contact-list strong { overflow-wrap: anywhere; }
 @media (max-width: 480px) { .contact-card { padding: 24px; } .contact-list>div { grid-template-columns: minmax(0,72px) minmax(0,1fr); } }
+
+/* Reflow and visible controls in forced-color modes. */
+@media (forced-colors: active) {
+  .button { border: 1px solid ButtonText; }
+  .mobile-menu summary span { background: ButtonText; }
+  a:focus-visible, summary:focus-visible { outline: 2px solid Highlight; outline-offset: 3px; }
+}

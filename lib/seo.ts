@@ -1,3 +1,4 @@
+import shareImage from "@/lib/share-image.json";
 import type { Metadata } from "next";
 
 export const SITE_ORIGIN = "https://vietnamlawyers.ai";
@@ -30,9 +31,9 @@ export function pageMetadata(path: string, input: Metadata): Metadata {
       title, description, url: `${SITE_ORIGIN}${path}`,
       locale: vi ? "vi_VN" : "zh_CN",
       siteName: vi ? "HNQD Việt Nam" : "越南和义观达律师事务所",
-      images: [{ url: `${SITE_ORIGIN}/og.png`, width: 1734, height: 907, alt: vi ? "HNQD Việt Nam – Dịch vụ pháp lý Việt Nam – Trung Quốc" : "越南和义观达律师事务所" }],
+      images: [{ url: `${SITE_ORIGIN}${shareImage.url}`, width: 1734, height: 907, alt: vi ? "HNQD Việt Nam – Dịch vụ pháp lý Việt Nam – Trung Quốc" : "越南和义观达律师事务所" }],
     },
-    twitter: { card: "summary_large_image", title, description, images: [`${SITE_ORIGIN}/og.png`] },
+    twitter: { card: "summary_large_image", title, description, images: [`${SITE_ORIGIN}${shareImage.url}`] },
   };
 }
 

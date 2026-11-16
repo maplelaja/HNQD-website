@@ -1,3 +1,4 @@
+import { SiteImage } from "@/components/SiteImage";
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -48,7 +49,7 @@ export default function FengLiuVietnamesePage() {
       <JsonLd data={schema} />
       <section className="profile-hero">
         <div className="container profile-hero__grid">
-          <img src="/images/franc-liu-speaking.webp" alt="Luật sư Franc Liu phát biểu tại sự kiện về kinh doanh xuyên biên giới" />
+          <SiteImage loading="eager" fetchPriority="high" src="/images/franc-liu-speaking.webp" alt="Luật sư Franc Liu phát biểu tại sự kiện về kinh doanh xuyên biên giới" />
           <div>
             <p className="eyebrow eyebrow--light">FRANC LIU · 刘锋</p>
             <h1>
@@ -63,10 +64,10 @@ export default function FengLiuVietnamesePage() {
       </section>
       <section className="content-section">
         <div className="container content-grid">
-          <aside className="content-grid__aside">
+          <div className="content-grid__aside">
             <p className="eyebrow">HỒ SƠ CHUYÊN MÔN</p>
             <h2>Góc nhìn của nhà quản lý đối với tư vấn pháp lý</h2>
-          </aside>
+          </div>
           <div className="content-grid__body">
             <p>
               Franc Liu có 15 năm kinh nghiệm đảm nhiệm các vị trí CFO/COO tại doanh nghiệp sản xuất và công nghệ cao, cùng kinh nghiệm kiểm toán Big Four và 5 năm trong lĩnh vực PE/VC. Ông am hiểu hoạt động doanh nghiệp từ nghiên cứu và phát triển, quản lý chuỗi cung ứng, sản xuất đến đầu tư và huy động vốn.

@@ -1,3 +1,4 @@
+import { SiteImage } from "@/components/SiteImage";
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
@@ -44,10 +45,10 @@ export default function AboutPage() {
 
       <section className="content-section content-section--sand">
         <div className="container content-grid">
-          <aside className="content-grid__aside">
+          <div className="content-grid__aside">
             <p className="eyebrow">WHY VIETNAM</p>
             <h2>越南不仅是经营所在地，也是区域连接点</h2>
-          </aside>
+          </div>
           <div className="content-grid__body">
             <p>
               越南的价值，不应仅被概括为土地、劳动力或人口红利。它位于东盟关键位置，与中国经贸联系紧密，并通过区域和双边经贸安排连接主要市场。对跨境投资者而言，越南既是经营所在地，也是供应链、贸易和资本流动的重要连接点。
@@ -61,10 +62,10 @@ export default function AboutPage() {
 
       <section className="content-section">
         <div className="container content-grid">
-          <aside className="content-grid__aside">
+          <div className="content-grid__aside">
             <p className="eyebrow">OUR POSITION</p>
             <h2>扎根越南，连接中国资源，以国际标准工作。</h2>
-          </aside>
+          </div>
           <div className="content-grid__body">
             <p>
               中国企业进入越南，面对的往往不是一个孤立问题，而是投资准入、选址、公司设立、税务与资金、劳动、数据、供应链、合同和政府程序同时发生。律所的价值，在于把这些问题放进同一张决策地图。
@@ -104,10 +105,10 @@ export default function AboutPage() {
 
       <section className="content-section content-section--sand">
         <div className="container content-grid">
-          <aside className="content-grid__aside">
+          <div className="content-grid__aside">
             <p className="eyebrow">MILESTONES</p>
             <h2>从越南项目经验到稳定的在地交付体系</h2>
-          </aside>
+          </div>
           <div className="content-grid__body">
             <div className="timeline">
               {timeline.map((item) => (
@@ -133,7 +134,7 @@ export default function AboutPage() {
         </div>
         <div className="container activity-grid">
           <article className="activity-card">
-            <img
+            <SiteImage
               src="/images/enterprise-exchange-hanoi.webp"
               alt="企业代表在越南和义观达河内办公室交流"
             />
@@ -144,7 +145,7 @@ export default function AboutPage() {
             </div>
           </article>
           <article className="activity-card">
-            <img
+            <SiteImage
               src="/images/regional-network-abnr.webp"
               alt="越南和义观达团队拜访印度尼西亚ABNR律师事务所"
             />
@@ -155,7 +156,7 @@ export default function AboutPage() {
             </div>
           </article>
           <article className="activity-card">
-            <img
+            <SiteImage
               src="/images/southeast-asia-usc.webp"
               alt="陈金林律师与刘锋律师参加印度尼西亚USC校友活动"
             />

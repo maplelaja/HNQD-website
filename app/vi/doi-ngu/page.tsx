@@ -1,3 +1,4 @@
+import { SiteImage } from "@/components/SiteImage";
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -16,5 +17,5 @@ const corePeople = [
 ];
 
 export default function VietnameseTeamPage() {
-  return <div lang="vi"><PageHero eyebrow="ĐỘI NGŨ" title="Đội ngũ hỗ trợ khách hàng Việt Nam kết nối luật sư Trung Quốc." lead="Luật sư quốc tế và luật sư Việt Nam phối hợp theo hệ thống pháp luật, điều kiện hành nghề và phạm vi ủy quyền của từng vấn đề." /><section className="content-section"><div className="container team-grid">{corePeople.map((person) => <article className="person-card" key={person.name}><img className="person-card__portrait" src={person.portrait} alt={person.name} /><h2>{person.name}</h2><p className="person-card__role">{person.role}</p><p className="person-card__bio">{person.text}</p><Link href={person.href}>Xem hồ sơ <span aria-hidden="true">↗</span></Link></article>)}</div></section></div>;
+  return <div lang="vi"><PageHero eyebrow="ĐỘI NGŨ" title="Đội ngũ hỗ trợ khách hàng Việt Nam kết nối luật sư Trung Quốc." lead="Luật sư quốc tế và luật sư Việt Nam phối hợp theo hệ thống pháp luật, điều kiện hành nghề và phạm vi ủy quyền của từng vấn đề." /><section className="content-section"><div className="container team-grid">{corePeople.map((person) => <article className="person-card" key={person.name}><SiteImage className="person-card__portrait" src={person.portrait} alt={person.name} /><h2>{person.name}</h2><p className="person-card__role">{person.role}</p><p className="person-card__bio">{person.text}</p><Link href={person.href}>Xem hồ sơ <span aria-hidden="true">↗</span></Link></article>)}</div></section></div>;
 }

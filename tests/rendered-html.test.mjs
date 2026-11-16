@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import fs from 'node:fs';
+const imageManifest = JSON.parse(fs.readFileSync(new URL('../lib/image-manifest.json', import.meta.url), 'utf8'));
 
 const routes = [
   "/",
@@ -78,7 +79,7 @@ test('Vietnamese contact, Zalo and China network are localized',async()=>{
 });
 
 test('Vietnamese restoration and alliance wording remain language-specific',async()=>{
- for(const path of ['/vi','/vi/doi-ngu','/vi/chuyen-gia/feng-liu']){const html=await(await render(path)).text();assert.ok(html.includes('/images/franc-liu-speaking.webp'));assert.ok(!html.includes('/images/liu-mark.svg'));}
+ for(const path of ['/vi','/vi/doi-ngu','/vi/chuyen-gia/feng-liu']){const html=await(await render(path)).text();assert.ok(html.includes(imageManifest['/images/franc-liu-speaking.webp'].src));assert.ok(!html.includes('/images/liu-mark.svg'));}
  const profile=await(await render('/vi/chuyen-gia/feng-liu')).text();for(const text of ['15 năm','Đại học Bắc Kinh','University of Southern California','Amazon','Luật sư thành viên cao cấp'])assert.ok(profile.includes(text),text);
  for(const path of ['/vi','/vi/gioi-thieu']){const html=await(await render(path)).text();assert.ok(html.includes('WinGlobal Law Firm Alliance'));assert.ok(html.includes('memberOf'));}
  const chinese=await(await render('/professionals/feng-liu')).text();assert.ok(chinese.includes('/images/liu-mark.svg'));assert.ok(!chinese.includes('/images/franc-liu-speaking.webp'));
@@ -176,7 +177,7 @@ test("homepage contains the finished brand, navigation, and social metadata", as
   assert.doesNotMatch(html, /HNQD \/ DECISION MAP/);
   assert.doesNotMatch(html, /获批设立并正式运营/);
   assert.match(html, /property="og:image"/);
-  assert.match(html, /https:\/\/vietnamlawyers\.ai\/og\.png/);
+  assert.match(html, /https:\/\/vietnamlawyers\.ai\/images\/optimized\/share-[a-f0-9]+\.jpg/);
   assert.match(html, /application\/ld\+json/);
 });
 
@@ -239,11 +240,11 @@ test("content pages expose GEO and accessibility basics", async () => {
   assert.match(team, /<h2>谭海东<\/h2>/);
   assert.match(team, /资深保函专家 · 融资高级顾问/);
   assert.match(team, /国际保函业务面向赴越及出海工程企业/);
-  assert.match(team, /tan-haidong\.jpg/);
+  assert.ok(team.includes(imageManifest['/images/tan-haidong.jpg'].src));
   assert.match(team, /查看专家及国际保函业务介绍/);
   assert.doesNotMatch(team, /张黄娥律师、法学博士|廖晓颖博士|学术支持/);
   assert.doesNotMatch(team, /新增专业力量|张道德律师/);
-  assert.match(team, /zhang-jianli-portrait\.webp/);
+  assert.ok(team.includes(imageManifest['/images/zhang-jianli-portrait.webp'].src));
   assert.match(team, /liu-mark\.svg/);
 
   const vietnamese = await (await render("/vi")).text();
@@ -319,4 +320,50 @@ test("temporarily hidden academic profiles are not publicly accessible", async (
   ]) {
     assert.equal((await render(route)).status, 404, route);
   }
+});
+
+test("production entry points redirect once and preserve path and query", async () => {
+  const worker = await getWorker();
+  for (const origin of ['http://vietnamlawyers.ai', 'http://www.vietnamlawyers.ai', 'https://www.vietnamlawyers.ai']) {
+    for (const path of ['/vi?source=a%20b', '/images/chen-jinlin-portrait.webp?version=1']) {
+      const response = await worker.fetch(new Request(origin + path), {}, {});
+      assert.equal(response.status, 308);
+      assert.equal(response.headers.get('location'), 'https://vietnamlawyers.ai' + path);
+    }
+  }
+});
+
+test("security policy covers pages, errors and static assets without merging HTML and RSC caches", async () => {
+  for (const path of ['/', '/vi', '/not-a-real-page']) {
+    const response = await render(path);
+    assert.equal(response.headers.get('x-content-type-options'), 'nosniff');
+    assert.equal(response.headers.get('referrer-policy'), 'strict-origin-when-cross-origin');
+    if (response.headers.get('content-type')?.includes('text/html')) {
+      assert.match(response.headers.get('content-security-policy'), /object-src 'none'/);
+      assert.match(response.headers.get('content-security-policy-report-only'), /script-src/);
+    }
+  }
+  const worker = await getWorker();
+  const response = await worker.fetch(new Request('https://vietnamlawyers.ai/images/optimized/test.webp'), {
+    ASSETS: { fetch: async () => new Response('asset', { headers: { 'content-type': 'image/webp' } }) }
+  }, {});
+  assert.equal(await response.text(), 'asset');
+  assert.equal(response.headers.get('strict-transport-security'), 'max-age=86400');
+  assert.match(response.headers.get('cache-control'), /immutable/);
+  assert.equal(response.headers.get('content-security-policy'), null);
+});
+
+test("homepage defers offscreen photos while profile hero photos remain eager", async () => {
+  const html = await (await render('/')).text();
+  assert.doesNotMatch(html, /<link[^>]+rel="preload"[^>]+as="image"/);
+  const images = [...html.matchAll(/<img\b[^>]*>/g)].map(m => m[0]);
+  assert.equal(images.length, 3);
+  for (const img of images) {
+    assert.match(img, /loading="lazy"/);
+    assert.match(img, /srcSet=/i);
+    assert.match(img, /width="\d+"/);
+    assert.match(img, /height="\d+"/);
+  }
+  const profile = await (await render('/professionals/chen-jinlin')).text();
+  assert.match(profile, /<img[^>]+loading="eager"[^>]+fetchPriority="high"/i);
 });
