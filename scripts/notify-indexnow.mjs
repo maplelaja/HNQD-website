@@ -1,0 +1,16 @@
+import fs from 'node:fs';
+const origin='https://vietnamlawyers.ai';
+const {keyFile}=JSON.parse(fs.readFileSync('.openai/indexnow.json','utf8'));
+if(!/^[a-f0-9]{32}\.txt$/.test(keyFile))throw new Error('Unexpected key filename');
+const key=fs.readFileSync('public/'+keyFile,'utf8').trim();
+const keyLocation=origin+'/'+keyFile;
+const proof=await fetch(keyLocation,{signal:AbortSignal.timeout(20000)});
+if(!proof.ok||(await proof.text()).trim()!==key)throw new Error('Live ownership verification file is not ready');
+const guide=JSON.parse(fs.readFileSync('content/vietnamese-guide.json','utf8'));
+const services=[...new Set(guide.articles.flatMap(a=>a.services))];
+const paths=['/vi','/vi/goc-nhin',guide.basePath,...guide.articles.map(a=>guide.basePath+'/'+a.slug),...services.map(s=>'/vi/dich-vu/'+s)];
+const response=await fetch('https://api.indexnow.org/indexnow',{method:'POST',headers:{'content-type':'application/json; charset=utf-8'},body:JSON.stringify({host:'vietnamlawyers.ai',key,keyLocation,urlList:paths.map(p=>origin+p)}),signal:AbortSignal.timeout(30000)});
+const result={submittedAt:new Date().toISOString(),endpoint:'https://api.indexnow.org/indexnow',status:response.status,urlCount:paths.length,urls:paths.map(p=>origin+p),response:await response.text(),meaning:'Receipt of a URL notification does not confirm crawling, indexing or ranking.'};
+fs.writeFileSync('docs/vietnamese-guide-indexnow-result.json',JSON.stringify(result,null,2));
+console.log(JSON.stringify({status:result.status,urlCount:result.urlCount,accepted:response.status===200||response.status===202}));
+if(![200,202].includes(response.status))process.exitCode=1;

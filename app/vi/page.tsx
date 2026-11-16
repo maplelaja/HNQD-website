@@ -4,6 +4,7 @@ import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import { site } from "@/lib/site";
 import { chinaServices, chinaServiceBoundary } from "@/lib/china-services";
+import { VietnameseGuideTeaser } from '@/components/VietnameseGuideLinks';
 
 export const metadata: Metadata = pageMetadata("/vi", {
   title: {
@@ -91,6 +92,7 @@ export default function VietnameseHomePage() {
           ))}
         </div>
       </section>
+      <VietnameseGuideTeaser />
       <section className="content-section content-section--sand"><div className="container audience-content"><h2>Doanh nghiệp Việt Nam cần luật sư Trung Quốc khi nào?</h2><p>Khi cần kiểm tra đối tác trước khi chuyển tiền, rà soát hợp đồng tiếng Trung, giải quyết tranh chấp mua bán hoặc đánh giá khoản công nợ, Quý khách có thể bắt đầu bằng một bản mô tả ngắn về giao dịch và mục tiêu cần hỗ trợ.</p><h2>Ai thực hiện công việc tại Trung Quốc?</h2><p>{chinaServiceBoundary}</p><Link className="button button--dark" href="/vi/lien-he">Trao đổi bằng tiếng Việt với Luật sư Phong →</Link></div></section>
     </div>
   );

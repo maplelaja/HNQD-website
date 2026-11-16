@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import seriesData from "@/content/legal-series.json";
 import { chinaServices } from "@/lib/china-services";
+import { guide, guidePath } from '@/lib/vietnamese-guide';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl =
@@ -20,6 +21,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...chinaServices.map(s => `/vi/dich-vu/${s.slug}`),
     "/vi/doi-ngu",
     "/vi/goc-nhin",
+    guide.basePath,
+    ...guide.articles.map(a=>guidePath(a.slug)),
     "/vi/lien-he",
     "/vi/chuyen-gia/chen-jinlin",
     "/vi/chuyen-gia/feng-liu",

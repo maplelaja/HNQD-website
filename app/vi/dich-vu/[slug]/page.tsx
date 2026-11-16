@@ -4,6 +4,7 @@ import { PageHero } from "@/components/PageHero";
 import { JsonLd } from "@/components/JsonLd";
 import { chinaServices, chinaServiceBoundary } from "@/lib/china-services";
 import { pageMetadata, serviceSchema, SITE_ORIGIN } from "@/lib/seo";
+import { VietnameseServiceReading } from '@/components/VietnameseGuideLinks';
 
 type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props) {
@@ -36,6 +37,7 @@ export default async function ChinaServicePage({ params }: Props) {
       <h2>Câu hỏi thường gặp</h2>{item.faqs.map(f => <section key={f.q}><h3>{f.q}</h3><p>{f.a}</p></section>)}
       <h2>Phạm vi phối hợp và tiếp nhận</h2><p>{chinaServiceBoundary}</p><p>Việc liên hệ không tự động tạo quan hệ luật sư–khách hàng. Dịch vụ chỉ bắt đầu sau khi kiểm tra xung đột lợi ích, xác định phạm vi và có thỏa thuận bằng văn bản.</p>
       <Link href="/vi/lien-he" className="button button--dark">Trao đổi bằng tiếng Việt với Luật sư Phong →</Link>
+      <VietnameseServiceReading slug={slug} />
       <h2>Nhu cầu liên quan</h2><ul>{chinaServices.filter(s => s.slug !== slug).map(s => <li key={s.slug}><Link href={`/vi/dich-vu/${s.slug}`}>{s.title}</Link></li>)}</ul>
     </article></section>
   </>;

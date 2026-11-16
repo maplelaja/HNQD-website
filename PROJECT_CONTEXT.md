@@ -2,6 +2,8 @@
 
 ## Website
 
+- Vietnamese China guide published at `/vi/cam-nang-trung-quoc`: introduction + 26 articles across seven themes. Only Vietnamese reader content is public; Chinese review drafts stay internal. Imported data: `content/vietnamese-guide.json`; preserve source reference dates separately from publication dates. Do not invent a named author or reviewer. Guide/business-service links are reciprocal. Publication record: `docs/越南语中国专栏_发布与SEO_GEO记录_2026-11-16.md`.
+
 - Audience split confirmed by the user on 2026-11-16: Chinese pages serve Chinese companies and entrepreneurs operating in Vietnam. Vietnamese pages serve Vietnamese companies and entrepreneurs needing Chinese lawyers, especially for trade disputes with Chinese companies, receivables/deposits, contract review and partner due diligence in mainland China.
 - These are distinct service journeys, not wholesale translations. Preserve self-canonicals; only pair genuinely equivalent organization/team/person pages with hreflang. The visible language switch may connect different audience hubs without claiming translation equivalence.
 - Vietnamese contact remains Luật sư Phong / Franc Liu with the existing email, telephone and original Zalo image. Describe work in China as performed/coordinated by appropriately qualified lawyers; do not invent offices, licenses, success rates or guarantees.

@@ -44,7 +44,7 @@ export function SiteFooter() {
           {isVietnamese && <p>{vietnameseContact.name}</p>}
           <a href={`mailto:${email}`}>{email}</a>
           <a href={`tel:${phone.replace(/\s/g, "")}`}>{phone}</a>
-          {isVietnamese && <Link href="/vi/lien-he">Kết nối qua Zalo →</Link>}
+          {isVietnamese && <><Link href="/vi/lien-he">Kết nối qua Zalo →</Link><Link href="/vi/cam-nang-trung-quoc">Cẩm nang Trung Quốc cho người Việt →</Link></>}
         </div>
       </div>
       <div className="container footer-bottom">
