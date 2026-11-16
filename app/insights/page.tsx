@@ -1,13 +1,14 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/insights", {
  alternates: { canonical: "/insights", languages: { 'zh-CN': '/insights', vi: '/vi/goc-nhin' }, },
   title: "越南法律与企业决策洞察",
   description:
     "面向中国企业董事长、总经理、CFO与法务的越南投资、公司治理、交易、数据合规与经营决策内容。",
-};
+});
 
 const items = [
   {tag: "法律连载 · 证券与融资",title: "越南证券与资本市场",excerpt: "银行信贷、跨境融资、公司债券、IPO、并购与资本战略的系统实务连载。",href: "/insights/vietnam-securities"},

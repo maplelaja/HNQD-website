@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -6,7 +7,7 @@ import seriesData from '@/content/legal-series.json';
 
 export async function generateMetadata({params}:{params:Promise<{series:string}>}):Promise<Metadata>{
  const {series}=await params;const item=seriesData.find(s=>s.id===series);
- return item?{title:item.title+'法律连载',description:item.description,alternates:{canonical:`/insights/${series}`}}:{};
+ return item?pageMetadata(`/insights/${series}`,{title:item.title+'法律连载',description:item.description}):{};
 }
 export default async function SeriesPage({params}:{params:Promise<{series:string}>}){
  const {series}=await params;const item=seriesData.find(s=>s.id===series);if(!item)notFound();

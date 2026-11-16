@@ -1,13 +1,14 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { JsonLd } from "@/components/JsonLd";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/insights/vietnam-foreign-investment-establishment", {
  alternates: { canonical: "/insights/vietnam-foreign-investment-establishment",  },
   title: "在越设立外资企业：先把资料、项目和许可顺序放进同一张清单",
   description:
     "中国企业在越南设立外资企业时，如何把投资者资料、项目方案、场地、行业许可与公司设立安排放进同一条决策链。",
-};
+});
 
 export default function ForeignInvestmentEstablishmentArticle() {
   const article = {

@@ -1,8 +1,9 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/vi/chuyen-gia/chen-jinlin", {
   title: {
     absolute: "Luật sư Trần Kim Lâm | Đầu tư, lao động và tranh chấp tại Việt Nam",
   },
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
       vi: "/vi/chuyen-gia/chen-jinlin",
     },
   },
-};
+});
 
 export default function ChenJinlinVietnamesePage() {
   const schema = {

@@ -4,7 +4,7 @@ export const site = {
   vietnameseName: "Công ty Luật TNHH Hòa Nghĩa Quan Đạt Việt Nam",
   englishName: "HNQD Vietnam Law Firm",
   description:
-    "企业家的越南拓展顾问：立足越南、连接中国资源，以法律、财税、交易、治理与经营视角支持企业拓展越南业务。",
+    "立足河内，为在越南的中国公司和中国企业家提供投资经营、合同、劳动、合规、融资及争议解决法律支持。",
   address:
     "Room S15, 29/F, Lotte Center, 54 Lieu Giai, Ba Dinh, Hanoi, Vietnam",
   email: "chenjinlin001@126.com",

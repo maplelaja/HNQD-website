@@ -15,7 +15,7 @@ export function SiteFooter() {
     <footer className="site-footer">
       <div className="container footer-grid">
         <div>
-          <Link className="brand brand--light" href="/">
+          <Link className="brand brand--light" href={isVietnamese ? "/vi" : "/"}>
             <span className="brand__mark">和</span>
             <span className="brand__type">
               <strong>{site.name}</strong>
@@ -24,8 +24,8 @@ export function SiteFooter() {
           </Link>
           <p className="footer-intro">
             {isVietnamese
-              ? "Cố vấn mở rộng tại Việt Nam cho doanh nhân, kết nối pháp lý, giao dịch, tài chính, quản trị và triển khai tại chỗ."
-              : "企业家的越南拓展顾问：扎根越南、理解中国企业，以国际化视野处理法律、交易、财税、治理与经营问题。"}
+              ? "Hỗ trợ doanh nghiệp và doanh nhân Việt Nam cần luật sư Trung Quốc về hợp đồng, công nợ, thẩm tra đối tác và tranh chấp. Trao đổi bằng tiếng Việt, phối hợp theo từng vụ việc."
+              : "扎根河内，为在越南的中国公司和中国企业家提供合同、用工、合规、投融资及争议解决法律支持。"}
           </p>
         </div>
         <div>

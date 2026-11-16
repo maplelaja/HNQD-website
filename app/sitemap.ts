@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import seriesData from "@/content/legal-series.json";
+import { chinaServices } from "@/lib/china-services";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl =
@@ -16,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/vi",
     "/vi/gioi-thieu",
     "/vi/dich-vu",
+    ...chinaServices.map(s => `/vi/dich-vu/${s.slug}`),
     "/vi/doi-ngu",
     "/vi/goc-nhin",
     "/vi/lien-he",
@@ -33,8 +35,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return routes.map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date(route.startsWith('/insights/vietnam-securities') || route.startsWith('/insights/vietnam-tax') ? "2026-11-10" : "2026-11-13"),
-    changeFrequency: route.startsWith("/insights") ? "monthly" : "quarterly",
+    lastModified: new Date(route.startsWith("/vi") || route === "" || route === "/services" ? "2026-11-16" : route.startsWith('/insights/vietnam-securities') || route.startsWith('/insights/vietnam-tax') ? "2026-11-10" : "2026-11-13"),
+    changeFrequency: "monthly",
     priority:
       route === ""
         ? 1

@@ -1137,7 +1137,13 @@ select {
   border-top: 3px solid var(--ink);
   background: var(--white);
   min-height: 340px;
+  min-width: 0;
   padding: 34px;
+}
+
+.service-detail-card .text-link {
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 .service-detail-card > span {
@@ -2015,3 +2021,16 @@ select {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Audience landing pages and readable language navigation. */
+.audience-content { max-width: 960px; overflow-wrap: anywhere; }
+.audience-content h2 { margin: 2rem 0 1rem; font-size: clamp(1.4rem, 1rem + 1vw, 2rem); }
+.audience-content h3 { margin: 1.5rem 0 .5rem; font-size: 1.15rem; }
+.audience-content ul,.audience-content ol { padding-left: 1.5rem; }
+.audience-content li { margin: .6rem 0; }
+.audience-content a:not(.button) { text-decoration: underline; text-underline-offset: .2em; }
+.language-nav a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; }
+.personal-feature { overflow: clip; }
+.contact-card { min-width: 0; }
+.contact-list a,.contact-list strong { overflow-wrap: anywhere; }
+@media (max-width: 480px) { .contact-card { padding: 24px; } .contact-list>div { grid-template-columns: minmax(0,72px) minmax(0,1fr); } }

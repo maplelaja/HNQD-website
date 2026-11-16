@@ -1,21 +1,21 @@
-import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
+import { JsonLd } from "@/components/JsonLd";
+import { pageMetadata, serviceSchema } from "@/lib/seo";
+import { chinaServices, chinaServiceBoundary } from "@/lib/china-services";
 
-export const metadata: Metadata = {
-  title: { absolute: "Dịch vụ pháp lý tại Việt Nam | Đầu tư, tuân thủ, giao dịch và tranh chấp" },
-  description: "Dịch vụ cho doanh nghiệp đầu tư và hoạt động tại Việt Nam: gia nhập thị trường, tư vấn thường xuyên, tuân thủ, lao động, dữ liệu, giao dịch và tranh chấp.",
-  alternates: { canonical: "/vi/dich-vu", languages: { "zh-CN": "/services", vi: "/vi/dich-vu" } },
-};
-
-const services = [
-  ["Gia nhập thị trường", "Điều kiện đầu tư, cấu trúc, thành lập doanh nghiệp, địa điểm, giấy phép, M&A và khởi động dự án."],
-  ["Vận hành thường xuyên", "Tư vấn pháp lý thường xuyên, hợp đồng, lao động, quản trị, dữ liệu, bí mật kinh doanh, chuỗi cung ứng và lịch tuân thủ."],
-  ["Giao dịch và tài chính", "Thẩm định, M&A, vay, bảo đảm, tài trợ vốn, tái cấu trúc và quản trị sau giao dịch."],
-  ["Lao động và nhân sự", "Nội quy, tuyển dụng, người lao động nước ngoài, chấm dứt, điều tra nội bộ và quản lý chứng cứ."],
-  ["Dữ liệu và quản trị AI", "Dữ liệu cá nhân, hợp đồng nhà cung cấp, chính sách sử dụng AI, rà soát của con người và trách nhiệm quản lý."],
-  ["Tranh chấp và rút lui", "Điều tra nội bộ, thương lượng, trọng tài, tố tụng, thi hành, thanh lý và chấm dứt hoạt động."],
-];
+export const metadata = pageMetadata("/vi/dich-vu", {
+  title: { absolute: "Dịch vụ luật sư tại Trung Quốc cho doanh nghiệp Việt Nam | HNQD" },
+  description: "Dịch vụ pháp lý tại Trung Quốc cho doanh nghiệp Việt Nam: tranh chấp với công ty Trung Quốc, thu hồi công nợ, hợp đồng và thẩm tra đối tác. Trao đổi bằng tiếng Việt.",
+});
 
 export default function VietnameseServicesPage() {
-  return <div lang="vi"><PageHero eyebrow="DỊCH VỤ" title="Từ gia nhập thị trường đến vận hành, giao dịch, rủi ro và rút lui." lead="Mỗi phạm vi công việc được xác định theo mục tiêu kinh doanh, hệ thống pháp luật, chủ thể cung cấp dịch vụ và người có đủ điều kiện hành nghề." /><section className="content-section"><div className="container service-detail-grid">{services.map(([title, text], index) => <article className="service-detail-card" key={title}><span>0{index + 1}</span><h2>{title}</h2><p>{text}</p></article>)}</div></section></div>;
+  return <>
+    <JsonLd data={serviceSchema("/vi/dich-vu", "Dịch vụ pháp lý tại Trung Quốc cho doanh nghiệp Việt Nam", metadata.description || "", true)} />
+    <PageHero eyebrow="DỊCH VỤ TẠI TRUNG QUỐC" title="Luật sư Trung Quốc hỗ trợ doanh nghiệp và doanh nhân Việt Nam." lead="Từ kiểm tra đối tác, rà soát hợp đồng đến xử lý tranh chấp và công nợ với công ty Trung Quốc. Quý khách có thể trao đổi bằng tiếng Việt; luật sư và hãng luật thực hiện được xác định theo địa điểm, chuyên môn và điều kiện hành nghề." />
+    <section className="content-section"><div className="container service-detail-grid">
+      {chinaServices.map((item, i) => <article className="service-detail-card" key={item.slug}><span>0{i + 1}</span><h2><Link href={`/vi/dich-vu/${item.slug}`}>{item.title}</Link></h2><p>{item.description}</p><Link className="text-link" href={`/vi/dich-vu/${item.slug}`}>Phạm vi hỗ trợ và thông tin cần chuẩn bị →</Link></article>)}
+    </div></section>
+    <section className="content-section content-section--sand"><div className="container audience-content"><h2>Đầu tư và các nhu cầu pháp lý khác tại Trung Quốc</h2><p>Doanh nghiệp Việt Nam chuẩn bị đầu tư, thành lập doanh nghiệp, mua bán doanh nghiệp hoặc bảo vệ nhãn hiệu tại Trung Quốc có thể trao đổi để xác định phạm vi hỗ trợ và chuyên gia phù hợp.</p><h2>Cách bắt đầu</h2><ol><li>Mô tả doanh nghiệp, đối tác, địa điểm và vấn đề cần xử lý.</li><li>Thống nhất thông tin cần bổ sung và kiểm tra xung đột lợi ích.</li><li>Xác định luật sư thực hiện, phạm vi, chi phí và phương thức báo cáo trước khi ký thỏa thuận.</li></ol><p>{chinaServiceBoundary}</p><Link href="/vi/lien-he" className="button button--dark">Liên hệ Luật sư Phong →</Link></div></section>
+  </>;
 }

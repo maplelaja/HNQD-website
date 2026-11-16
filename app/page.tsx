@@ -1,14 +1,15 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import { serviceStages, site } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/", {
  alternates: { canonical: "/", languages: { 'zh-CN': '/', vi: '/vi' }, },
-  title: "企业家的越南拓展顾问",
+  title: "在越南的中国企业法律顾问｜投资经营与争议解决",
   description:
-    "越南和义观达律师事务所立足河内，作为企业家的越南拓展顾问，连接法律、交易、财税、治理与本地执行资源。",
-};
+    "越南和义观达律师事务所立足河内，为在越南的中国公司和中国企业家提供投资、合同、劳动用工、合规、融资与争议解决法律支持，协同中越律师处理经营中的具体问题。",
+});
 
 const proofPoints = [
   {
@@ -80,14 +81,14 @@ export default function Home() {
       <section className="home-hero">
         <div className="container home-hero__grid home-hero__grid--single">
           <div className="home-hero__copy">
-            <p className="eyebrow">VIETNAM EXPANSION ADVISOR</p>
+            <p className="eyebrow">LEGAL SUPPORT FOR CHINESE BUSINESSES IN VIETNAM</p>
             <h1>
-              企业家的
+              在越南的中国企业
               <br />
-              <span>越南拓展顾问。</span>
+              <span>身边的法律顾问。</span>
             </h1>
             <p className="home-hero__lead">
-              从一个真实机会开始，我们协助企业管理层识别越南市场机会、设计交易与落地路径，并协调法律、财税、治理和本地执行问题。
+              面向在越南经营的中国公司和中国企业家，我们协助处理投资设立、合同交易、劳动用工、合规经营、融资担保与争议解决。由理解中国企业的中方律师与越南律师协同，衔接企业决策与本地执行。
             </p>
             <div className="hero-actions">
               <Link className="button button--gold" href="/contact">
@@ -128,7 +129,7 @@ export default function Home() {
         <div className="container section-heading">
           <div>
             <p className="eyebrow">SERVICES AROUND THE BUSINESS LIFECYCLE</p>
-            <h2>围绕企业在越南经营的七大法律服务</h2>
+            <h2>围绕中国企业在越南经营的七大法律服务</h2>
           </div>
           <Link className="text-link" href="/services">
             查看全部服务 <span aria-hidden="true">→</span>
@@ -140,7 +141,7 @@ export default function Home() {
               <div className="stage-row__number">{stage.number}</div>
               <div className="stage-row__title">
                 <span>{stage.eyebrow}</span>
-                <h3>{stage.title}</h3>
+                <h3><Link href={`/services#service-${stage.number.replace(/^0/, "")}`}>{stage.title}</Link></h3>
               </div>
               <p>{stage.description}</p>
               <ul>

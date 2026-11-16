@@ -1,12 +1,13 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/vi/doi-ngu", {
   title: { absolute: "Đội ngũ luật sư | HNQD Việt Nam" },
-  description: "Luật sư quốc tế và luật sư Việt Nam phối hợp về đầu tư, lao động, giao dịch, tranh chấp, tài chính và quản trị AI.",
+  description: "Tìm hiểu đội ngũ HNQD Việt Nam và cách phối hợp luật sư Trung Quốc để hỗ trợ doanh nghiệp Việt Nam về hợp đồng, giao dịch, công nợ và tranh chấp.",
   alternates: { canonical: "/vi/doi-ngu", languages: { "zh-CN": "/team", vi: "/vi/doi-ngu" } },
-};
+});
 
 const corePeople = [
   { initials: "Trần", name: "Luật sư Trần Kim Lâm", role: "Giám đốc · Luật sư thành viên cao cấp", text: "Làm việc thường xuyên tại Việt Nam, sử dụng tiếng Trung và tiếng Việt; tập trung vào đầu tư, lao động, bí mật kinh doanh, xây dựng, tuân thủ vận hành và tranh chấp.", portrait: "/images/chen-jinlin-portrait.webp", href: "/vi/chuyen-gia/chen-jinlin" },
@@ -15,5 +16,5 @@ const corePeople = [
 ];
 
 export default function VietnameseTeamPage() {
-  return <div lang="vi"><PageHero eyebrow="ĐỘI NGŨ" title="Nền tảng khác nhau, cùng chịu trách nhiệm về một phương án có thể thực hiện." lead="Luật sư quốc tế và luật sư Việt Nam phối hợp theo hệ thống pháp luật, điều kiện hành nghề và phạm vi ủy quyền của từng vấn đề." /><section className="content-section"><div className="container team-grid">{corePeople.map((person) => <article className="person-card" key={person.name}><img className="person-card__portrait" src={person.portrait} alt={person.name} /><h2>{person.name}</h2><p className="person-card__role">{person.role}</p><p className="person-card__bio">{person.text}</p><Link href={person.href}>Xem hồ sơ <span aria-hidden="true">↗</span></Link></article>)}</div></section></div>;
+  return <div lang="vi"><PageHero eyebrow="ĐỘI NGŨ" title="Đội ngũ hỗ trợ khách hàng Việt Nam kết nối luật sư Trung Quốc." lead="Luật sư quốc tế và luật sư Việt Nam phối hợp theo hệ thống pháp luật, điều kiện hành nghề và phạm vi ủy quyền của từng vấn đề." /><section className="content-section"><div className="container team-grid">{corePeople.map((person) => <article className="person-card" key={person.name}><img className="person-card__portrait" src={person.portrait} alt={person.name} /><h2>{person.name}</h2><p className="person-card__role">{person.role}</p><p className="person-card__bio">{person.text}</p><Link href={person.href}>Xem hồ sơ <span aria-hidden="true">↗</span></Link></article>)}</div></section></div>;
 }

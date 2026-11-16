@@ -1,13 +1,16 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { JsonLd } from "@/components/JsonLd";
+import { serviceSchema } from "@/lib/seo";
 import { PageHero } from "@/components/PageHero";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/services", {
  alternates: { canonical: "/services", languages: { 'zh-CN': '/services', vi: '/vi/dich-vu' }, },
-  title: "专业服务",
+  title: "在越中国企业法律服务｜合同、用工、合规与争议",
   description:
-    "越南投资准入、公司设立、工业地产、并购交易、公司治理、劳动用工、数据合规、融资与争议解决服务。",
-};
+    "面向在越南的中国公司和中国企业家，提供投资设立、合同交易、劳动用工、数据合规、融资担保、退出及跨境争议法律服务。",
+});
 
 const services = [
   {
@@ -105,15 +108,16 @@ const services = [
 export default function ServicesPage() {
   return (
     <>
+      <JsonLd data={serviceSchema("/services", "在越南的中国企业法律服务", metadata.description || "", false)} />
       <PageHero
         eyebrow="PROFESSIONAL SERVICES"
-        title="从进入越南到退出，每个阶段都围绕企业决策。"
-        lead="我们不把服务割裂为互不相干的法条问题，而是把许可、治理、财税、合同、人员、数据与交易结果放在同一项目框架中。"
+        title="中国企业在越南经营，每个阶段都有法律支持。"
+        lead="服务在越南的中国公司和中国企业家：围绕合同履行、用工管理、经营合规、投融资及争议处理，衔接中国总部决策与越南业务执行，并保留投资设立和退出阶段的支持。"
       />
       <section className="content-section content-section--sand">
         <div className="container service-detail-grid">
           {services.map((item, index) => (
-            <article className="service-detail-card" key={item.title}>
+            <article className="service-detail-card" id={`service-${index + 1}`} key={item.title}>
               <span>
                 0{index + 1} / {item.code}
               </span>
@@ -129,6 +133,15 @@ export default function ServicesPage() {
           ))}
         </div>
       </section>
+      <section className="content-section"><div className="container audience-content">
+        <h2>在越南的中国企业可以就哪些问题联系律师？</h2>
+        <p>合同履行或货款出现争议、员工管理和劳动内规需要落地、越南公司治理及授权需要调整、融资担保文件需要审查，或准备退出及注销时，都可以先说明问题、涉及主体、地点和关键期限，再确定具体服务范围。</p>
+        <h2>中国总部与越南业务团队如何协同？</h2>
+        <p>我们先明确总部和越南企业各自的目标、文件及责任，由中方律师与越南律师根据法律适用和执业条件协同。法律意见、财税专业工作和实际执行事项分别确定负责人及交付方式。</p>
+        <h2>首次联系需要提供什么？</h2>
+        <p>先提供公司名称、所在城市、业务类型、事项概况和关键时间节点。正式接收机密材料前，需完成利益冲突审查并确认接收方式及服务范围。</p>
+        <Link className="button button--dark" href="/contact">联系在越南的企业法律服务团队 →</Link>
+      </div></section>
       <section className="cta-band">
         <div className="container cta-band__inner">
           <div>

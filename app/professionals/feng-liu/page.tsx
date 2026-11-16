@@ -1,8 +1,9 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/professionals/feng-liu", {
   title: "刘锋律师｜英文法律服务、财务资本与企业经营",
   description:
     "刘锋律师是越南和义观达高级合伙人，具有技术、多年企业核心高管（CFO/COO）、Big Four审计、PE/VC和跨境法律背景。",
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
       vi: "/vi/chuyen-gia/feng-liu",
     },
   },
-};
+});
 
 export default function FengLiuPage() {
   const personSchema = {

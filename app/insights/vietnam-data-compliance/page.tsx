@@ -1,13 +1,14 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { JsonLd } from "@/components/JsonLd";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/insights/vietnam-data-compliance", {
  alternates: { canonical: "/insights/vietnam-data-compliance",  },
   title: "越南数据项目为什么必须从业务场景出发",
   description:
     "越南数据合规的业务场景方法：识别数据流、角色、目的、跨境位置、供应商与生命周期，再确定规则和文件。",
-};
+});
 
 export default function DataComplianceArticle() {
   const article = {

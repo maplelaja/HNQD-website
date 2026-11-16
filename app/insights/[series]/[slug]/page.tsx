@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -6,7 +7,7 @@ import './article.css';
 type Params=Promise<{series:string;slug:string}>;
 export async function generateMetadata({params}:{params:Params}):Promise<Metadata>{
  const {series,slug}=await params;const a=seriesData.find(s=>s.id===series)?.articles.find(a=>a.slug===slug);
- return a?{title:a.title,description:a.description,alternates:{canonical:`/insights/${series}/${slug}`},openGraph:{type:'article',title:a.title,description:a.description}}:{};
+ return a?pageMetadata(`/insights/${series}/${slug}`,{title:a.title,description:a.description,openGraph:{type:'article'}}):{};
 }
 export default async function Article({params}:{params:Params}){
  const {series,slug}=await params;const collection=seriesData.find(s=>s.id===series);const index=collection?.articles.findIndex(a=>a.slug===slug)??-1;if(!collection||index<0)notFound();const article=collection.articles[index];

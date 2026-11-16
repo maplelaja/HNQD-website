@@ -1,8 +1,9 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/professionals/chen-jinlin", {
   title: "陈金林律师｜越南投资、劳动与争议解决",
   description:
     "陈金林律师是越南和义观达律师事务所主任、高级合伙人，具备中国律师资格并持有越南司法部颁发的在越南执业许可，可使用中文和越南语工作。",
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
       vi: "/vi/chuyen-gia/chen-jinlin",
     },
   },
-};
+});
 
 const focusAreas = [
   ["越南投资与落地", "从准入、投资结构、设立和许可，到项目建设及持续经营，协助中国总部与越南执行团队形成同一套决策口径。"],

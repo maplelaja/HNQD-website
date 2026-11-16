@@ -29,6 +29,46 @@ const routes = [
 
 let workerPromise;
 
+test('audience-specific service pages are discoverable, indexable and accurately described', async () => {
+  const slugs = ['tranh-chap-voi-cong-ty-trung-quoc','thu-hoi-cong-no-tai-trung-quoc','hop-dong-voi-doi-tac-trung-quoc','tham-tra-cong-ty-trung-quoc'];
+  const sitemap = await (await render('/sitemap.xml')).text();
+  const home = await (await render('/vi')).text();
+  const hub = await (await render('/vi/dich-vu')).text();
+  for (const slug of slugs) {
+    const route = `/vi/dich-vu/${slug}`;
+    const response = await render(route); assert.equal(response.status,200);
+    const html=await response.text();
+    assert.match(html, /<html lang="vi"/);
+    assert.match(html, /Chuyển đến nội dung chính/);
+    assert.ok(html.includes(`href="https://vietnamlawyers.ai${route}"`));
+    assert.ok(html.includes(`property="og:url" content="https://vietnamlawyers.ai${route}"`));
+    assert.match(html, /property="og:locale" content="vi_VN"/);
+    assert.match(html, /"@type":"Service"/);
+    assert.match(html, /Doanh nghiệp và doanh nhân Việt Nam cần luật sư Trung Quốc/);
+    assert.match(html, /Câu hỏi thường gặp/);
+    assert.match(html, /Trung Quốc đại lục/);
+    assert.ok(sitemap.includes(route));assert.ok(home.includes(route));assert.ok(hub.includes(route));
+    assert.doesNotMatch(html, /rel="alternate"[^>]*hrefLang=/i);
+  }
+  assert.equal((await render('/vi/dich-vu/not-a-service')).status,404);
+});
+
+test('different service intents do not claim to be translations; entity profiles keep reciprocal alternates', async () => {
+  for(const route of ['/','/vi','/services','/vi/dich-vu','/insights','/vi/goc-nhin','/contact','/vi/lien-he']) {
+    const html=await (await render(route)).text();
+    assert.doesNotMatch(html, /rel="alternate"[^>]*hrefLang=/i,route);
+    assert.ok(html.includes(`property="og:url" content="https://vietnamlawyers.ai${route}"`),route);
+  }
+  for(const route of ['/professionals/chen-jinlin','/vi/chuyen-gia/chen-jinlin']) {
+    const html=await (await render(route)).text();
+    assert.match(html,/hrefLang="zh-CN" href="https:\/\/vietnamlawyers.ai\/professionals\/chen-jinlin"/);
+    assert.match(html,/hrefLang="vi" href="https:\/\/vietnamlawyers.ai\/vi\/chuyen-gia\/chen-jinlin"/);
+  }
+  const article=await (await render('/insights/vietnam-securities/chapter-01')).text();
+  assert.match(article,/property="og:url" content="https:\/\/vietnamlawyers.ai\/insights\/vietnam-securities\/chapter-01"/);
+  assert.match(article,/property="og:image"/);
+});
+
 test('Vietnamese contact, Zalo and China network are localized',async()=>{
  for(const path of routes.filter(p=>p.startsWith('/vi'))){const html=await(await render(path)).text();assert.ok(html.includes('Franc.f.LIU@gmail.com'),path);assert.ok(html.includes('tel:+84396317185'),path);assert.ok(html.includes('Luật sư Phong'),path);assert.ok(!html.includes('chenjinlin001@126.com'),path);}
  for(const path of ['/vi/lien-he','/vi/chuyen-gia/feng-liu'])assert.ok((await(await render(path)).text()).includes('/images/franc-liu-zalo.png'));
@@ -117,7 +157,7 @@ test("renders every public HTML route", async () => {
     );
 
     const html = await response.text();
-    assert.match(html, /<html[^>]*lang="zh-CN"/i, route);
+    assert.match(html, new RegExp(`<html[^>]*lang="${route === '/vi' || route.startsWith('/vi/') ? 'vi' : 'zh-CN'}"`, 'i'), route);
     assert.match(html, /<title>.+?<\/title>/i, route);
     assert.match(html, /<h1[\s>]/i, route);
     assert.doesNotMatch(html, /codex-preview|Your site is taking shape/i, route);
@@ -129,7 +169,7 @@ test("homepage contains the finished brand, navigation, and social metadata", as
   const html = await response.text();
 
   assert.match(html, /越南和义观达律师事务所/);
-  assert.match(html, /企业家的[\s\S]*越南拓展顾问/);
+  assert.match(html, /在越南的中国企业[\s\S]*身边的法律顾问/);
   assert.match(html, /专业服务/);
   assert.match(html, /陈金林律师/);
   assert.match(html, /预约事项研判/);
@@ -209,7 +249,7 @@ test("content pages expose GEO and accessibility basics", async () => {
   const vietnamese = await (await render("/vi")).text();
   assert.match(vietnamese, /Trần Kim Lâm/);
   assert.match(vietnamese, /Franc Liu/);
-  assert.match(vietnamese, /Cố vấn mở rộng tại Việt Nam cho doanh nhân/);
+  assert.match(vietnamese, /Luật sư Trung Quốc cho doanh nghiệp và doanh nhân Việt Nam/);
 
   for (const route of routes) {
     const html = await (await render(route)).text();

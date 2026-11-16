@@ -51,7 +51,10 @@ const worker = {
       }, allowedWidths);
     }
 
-    return handler.fetch(request, env, ctx);
+    // Always derive locale from the URL, never from a caller-supplied header.
+    const localeHeaders = new Headers(request.headers);
+    localeHeaders.set("x-site-language", /^\/vi(?:\/|\.rsc$|$)/.test(url.pathname) ? "vi" : "zh-CN");
+    return handler.fetch(new Request(request, { headers: localeHeaders }), env, ctx);
   },
 };
 

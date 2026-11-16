@@ -1,12 +1,13 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/about", {
  alternates: { canonical: "/about", languages: { 'zh-CN': '/about', vi: '/vi/gioi-thieu' }, },
   title: "关于我们",
   description:
     "了解越南和义观达律师事务所的在地服务方式、中越律师协同机制、发展历程与东南亚专业网络。",
-};
+});
 
 const timeline = [
   {

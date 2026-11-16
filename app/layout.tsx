@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { headers } from "next/headers";
+import { LanguageContext } from "@/components/LanguageContext";
 import "./globals.css";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -15,14 +17,6 @@ export async function generateMetadata(): Promise<Metadata> {
       template: "%s｜越南和义观达律师事务所",
     },
     description,
-    keywords: [
-      "越南律师事务所",
-      "中国企业越南投资",
-      "越南公司设立",
-      "越南并购",
-      "越南数据合规",
-      "HNQD Vietnam",
-    ],
     icons: {
       icon: "/favicon.png",
       shortcut: "/favicon.png",
@@ -56,17 +50,16 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const language = (await headers()).get("x-site-language") === "vi" ? "vi" : "zh-CN";
   return (
-    <html lang="zh-CN">
+    <html lang={language}>
       <body>
-        <a className="skip-link" href="#main-content">
-          跳至主要内容
-        </a>
+        <LanguageContext />
         <SiteHeader />
         <main id="main-content">{children}</main>
         <SiteFooter />

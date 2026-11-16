@@ -1,18 +1,19 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { JsonLd } from "@/components/JsonLd";
 
-export const metadata: Metadata = {
-  title: { absolute: "Giới thiệu HNQD Việt Nam | Hiện diện địa phương và phối hợp xuyên biên giới" },
+export const metadata: Metadata = pageMetadata("/vi/gioi-thieu", {
+  title: { absolute: "HNQD Việt Nam | Kết nối luật sư Trung Quốc cho khách hàng Việt Nam" },
   description: "HNQD Việt Nam là thành viên của WinGlobal Law Firm Alliance. Đội ngũ luật sư quốc tế và Việt Nam phối hợp phục vụ doanh nghiệp tại Hà Nội và trong các dự án xuyên biên giới.",
   alternates: { canonical: "/vi/gioi-thieu", languages: { "zh-CN": "/about", vi: "/vi/gioi-thieu" } },
-};
+});
 
 export default function VietnameseAboutPage() {
   return (
     <div lang="vi">
       <JsonLd data={{'@context':'https://schema.org','@type':'LegalService','@id':'https://vietnamlawyers.ai/#organization',name:'Công ty Luật TNHH Hòa Nghĩa Quan Đạt Việt Nam',memberOf:{'@type':'Organization',name:'WinGlobal Law Firm Alliance'}}} />
-      <PageHero eyebrow="GIỚI THIỆU" title="Hiện diện tại Việt Nam, hiểu doanh nghiệp xuyên biên giới và tổ chức công việc theo tiêu chuẩn quốc tế." lead="Đầu tư, giấy phép, vốn, thuế, lao động, dữ liệu, hợp đồng và chuỗi cung ứng thường xuất hiện cùng lúc. Vai trò của công ty luật là giúp ban lãnh đạo xác định thứ tự quyết định, trách nhiệm, tài liệu và lộ trình thực hiện." />
+      <PageHero eyebrow="GIỚI THIỆU" title="Hiện diện tại Việt Nam, phối hợp luật sư tại Trung Quốc." lead="HNQD Việt Nam hỗ trợ doanh nghiệp và doanh nhân Việt Nam cần dịch vụ pháp lý tại Trung Quốc: xác định vấn đề trong giao dịch, hợp đồng hoặc tranh chấp, trao đổi bằng tiếng Việt và phối hợp luật sư phù hợp với từng địa phương, chuyên môn." />
       <section className="content-section">
         <div className="container content-grid">
           <aside className="content-grid__aside"><p className="eyebrow">PHƯƠNG PHÁP LÀM VIỆC</p><h2>Từ mục tiêu kinh doanh đến phương án có thể thực hiện.</h2></aside>

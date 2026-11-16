@@ -1,10 +1,11 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import { VietnameseContact } from '@/components/VietnameseContact';
 import { vietnameseContact } from '@/lib/vietnamese-contact';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/vi/chuyen-gia/feng-liu", {
   title: {
     absolute: "Luật sư Franc Liu | Pháp lý, tài chính và quản trị xuyên biên giới",
   },
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
       vi: "/vi/chuyen-gia/feng-liu",
     },
   },
-};
+});
 
 export default function FengLiuVietnamesePage() {
   const schema = {
@@ -55,7 +56,7 @@ export default function FengLiuVietnamesePage() {
               Luật sư Franc Liu
             </h1>
             <p className="profile-hero__lead">
-              Kết nối pháp lý, tài chính, vốn và vận hành để hỗ trợ ban lãnh đạo ra quyết định tại Việt Nam và trong các giao dịch xuyên biên giới.
+              Hỗ trợ doanh nghiệp và doanh nhân Việt Nam làm rõ nhu cầu pháp lý khi giao dịch hoặc có tranh chấp với đối tác Trung Quốc; kết nối kinh nghiệm pháp lý, tài chính và vận hành để phối hợp nguồn lực phù hợp.
             </p>
           </div>
         </div>

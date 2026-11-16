@@ -2,6 +2,11 @@
 
 ## Website
 
+- Audience split confirmed by the user on 2026-11-16: Chinese pages serve Chinese companies and entrepreneurs operating in Vietnam. Vietnamese pages serve Vietnamese companies and entrepreneurs needing Chinese lawyers, especially for trade disputes with Chinese companies, receivables/deposits, contract review and partner due diligence in mainland China.
+- These are distinct service journeys, not wholesale translations. Preserve self-canonicals; only pair genuinely equivalent organization/team/person pages with hreflang. The visible language switch may connect different audience hubs without claiming translation equivalence.
+- Vietnamese contact remains Luật sư Phong / Franc Liu with the existing email, telephone and original Zalo image. Describe work in China as performed/coordinated by appropriately qualified lawyers; do not invent offices, licenses, success rates or guarantees.
+- SEO/GEO implementation and rationale: `docs/SEO_GEO_客户分流优化记录_2026-11-16.md`. Publishing to the historical Sites project alone is insufficient; verify the formal Cloudflare domain.
+
 - Vietnamese contact (2026-11-15): display “Luật sư Phong”, email `Franc.f.LIU@gmail.com`, international telephone `+84396317185` (local `0396 317 185`); preserve Franc Liu as the professional identity. Use the user-supplied unmodified Zalo QR image on contact/profile pages. Chinese contact details remain unchanged.
 - China network copy: describe nearly 500 cooperating law firms, not 500 owned branches; large/medium-city coverage and service coordination for Vietnamese clients. Public corroboration: https://www.yinghelawyer.com/institution/277.html (checked 2026-11-15). The figure is approximate and may change.
 

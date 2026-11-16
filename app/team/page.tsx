@@ -1,13 +1,14 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/team", {
  alternates: { canonical: "/team", languages: { 'zh-CN': '/team', vi: '/vi/doi-ngu' }, },
   title: "专业团队",
   description:
     "认识越南和义观达律师事务所的律师团队，以及资深保函专家、融资高级顾问谭海东；了解跨境法律服务与国际保函业务。",
-};
+});
 
 const corePeople = [
   {

@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { PageHero } from '@/components/PageHero';
@@ -11,12 +12,12 @@ const questions = [
   ['法律服务与保函实务如何配合？', '法律团队关注基础合同、保函文本、索赔条件、适用规则与争议条款；保函实务顾问协助梳理申请材料及机构沟通。具体服务范围与分工在项目委托中确定。'],
 ];
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/services/international-guarantees", {
   title: '国际工程保函｜投标、履约、预付款与质量保修',
   description: '面向赴越及出海工程企业，提供国际工程保函文本审查、申请准备与跨境协调。谭海东保函实务经验与律所法律服务协同。',
   alternates: { canonical: url },
   openGraph: { title: '国际工程保函', description: '法律审查与保函实务协同，支持企业海外工程项目。', url, images: ['/images/tan-haidong-meeting.jpg'] },
-};
+});
 
 export default function GuaranteesPage() {
   return <>
