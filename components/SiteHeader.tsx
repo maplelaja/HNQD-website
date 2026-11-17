@@ -12,7 +12,8 @@ export function SiteHeader() {
   const isVietnamese = pathname.startsWith("/vi");
   const pairs: Record<string,string> = {'/':'/vi','/about':'/vi/gioi-thieu','/services':'/vi/dich-vu','/team':'/vi/doi-ngu','/insights':'/vi/goc-nhin','/contact':'/vi/lien-he','/professionals/chen-jinlin':'/vi/chuyen-gia/chen-jinlin','/professionals/feng-liu':'/vi/chuyen-gia/feng-liu'};
   const chinesePath = isVietnamese ? Object.keys(pairs).find(key=>pairs[key]===pathname) || '/' : pathname;
-  const languageHref = (href:string) => href === '/vi' ? pairs[chinesePath] || '/vi' : chinesePath;
+  // Full document navigation lets the server remember an explicit choice, even without JS.
+  const languageHref = (href:string) => `${href === '/vi' ? pairs[chinesePath] || '/vi' : chinesePath}?lang=${href === '/vi' ? 'vi' : 'zh'}`;
   const navItems = isVietnamese ? vietnamesePrimaryNav : primaryNav;
   const ctaHref = isVietnamese ? "/vi/lien-he" : "/contact";
   const ctaLabel = isVietnamese ? "Trao đổi vụ việc" : "预约事项研判";
@@ -44,9 +45,9 @@ export function SiteHeader() {
 
           <nav className="language-nav" aria-label={isVietnamese ? "Chọn ngôn ngữ và nhu cầu" : "选择语言与服务需求"}>
             {languageNav.map((item) => (
-              <Link prefetch={false} href={languageHref(item.href)} key={item.href} title={item.longLabel} lang={item.href === "/vi" ? "vi" : "zh-CN"} aria-label={item.href === "/vi" ? "Tiếng Việt — Khách hàng Việt Nam cần luật sư Trung Quốc" : "中文 — 在越南经营的中国企业"}>
+              <a href={languageHref(item.href)} key={item.href} title={item.longLabel} lang={item.href === "/vi" ? "vi" : "zh-CN"} aria-label={item.href === "/vi" ? "Tiếng Việt — Khách hàng Việt Nam cần luật sư Trung Quốc" : "中文 — 在越南经营的中国企业"}>
                 {item.label}
-              </Link>
+              </a>
             ))}
           </nav>
 
@@ -68,9 +69,9 @@ export function SiteHeader() {
               ))}
               <div className="mobile-language-nav">
                 {languageNav.map((item) => (
-                  <Link prefetch={false} href={languageHref(item.href)} key={item.href}>
+                  <a href={languageHref(item.href)} key={item.href} lang={item.href === "/vi" ? "vi" : "zh-CN"}>
                     {item.longLabel}
-                  </Link>
+                  </a>
                 ))}
               </div>
               <Link prefetch={false} className="button button--dark" href={ctaHref}>

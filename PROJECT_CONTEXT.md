@@ -27,6 +27,7 @@
 - Primary audience: Chinese enterprise decision-makers, management teams, CFOs, legal teams, Chinese law firms and international referral partners
 - Primary language: Simplified Chinese
 - Core language routes: Simplified Chinese and Vietnamese (Vietnamese requires professional review before publication)
+- Homepage language selection (2026-11-17): `/` uses the visitor's saved manual language choice, otherwise browser `Accept-Language` (zh variants → `/`, vi → `/vi`, unsupported → Chinese). Deep links keep their URL's language. Header language links explicitly persist a one-year first-party preference; do not replace this with forced redirects on every page. See `docs/自动语言识别与切换_修改记录_2026-11-17.md`.
 - English firm pages are deferred; Franc Liu's English profile and English GEO content belong to `vietnamlawyer.ai`
 
 ## Positioning

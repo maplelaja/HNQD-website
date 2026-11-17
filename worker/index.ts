@@ -2,6 +2,7 @@
 import { handleImageOptimization, DEFAULT_DEVICE_SIZES, DEFAULT_IMAGE_SIZES } from "vinext/server/image-optimization";
 import handler from "vinext/server/app-router-entry";
 import { canonicalRedirect, secureResponse } from "./security";
+import { languageRedirect, languageResponse } from "./language";
 
 interface Env {
   ASSETS: Fetcher;
@@ -30,6 +31,8 @@ const worker = {
     const url = new URL(request.url);
     const redirect = canonicalRedirect(request);
     if (redirect) return secureResponse(redirect, request);
+    const localeRedirect = languageRedirect(request);
+    if (localeRedirect) return secureResponse(localeRedirect, request);
 
     // Apply canonical redirects and security headers to assets as well as pages.
     // ASSETS still serves the files; never cache HTML and RSC under the same key.
@@ -58,7 +61,7 @@ const worker = {
     const localeHeaders = new Headers(request.headers);
     localeHeaders.set("x-site-language", /^\/vi(?:\/|\.rsc$|$)/.test(url.pathname) ? "vi" : "zh-CN");
     const response = await handler.fetch(new Request(request, { headers: localeHeaders }), env, ctx);
-    return secureResponse(response, request);
+    return secureResponse(languageResponse(response, request), request);
   },
 };
 
