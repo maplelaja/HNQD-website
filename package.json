@@ -46,6 +46,15 @@
   },
   "type": "module",
   "overrides": {
-    "image-size": "2.1.0"
+    "image-size": "2.1.0",
+    "@esbuild-kit/core-utils": {
+      "esbuild": "0.25.12"
+    },
+    "vinext": {
+      "@vercel/og": "1.0.3"
+    },
+    "satori": {
+      "fflate": "0.7.5"
+    }
   }
 }
