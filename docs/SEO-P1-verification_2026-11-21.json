@@ -1,0 +1,68 @@
+{
+  "checkedAt": "2026-11-21T06:13:54.433Z",
+  "passed": true,
+  "uniquePages": 137,
+  "zh": 97,
+  "vi": 40,
+  "seriesAuthorsAndOriginalBodies": 77,
+  "guideAuthorsAndDates": 27,
+  "articles": {
+    "total": 109,
+    "missingAuthor": 0,
+    "missingImage": 0,
+    "missingCitation": 82
+  },
+  "browserPages": 19,
+  "layoutChecks": 76,
+  "contacts": [
+    {
+      "route": "/contact",
+      "href": "tel:+84978764010",
+      "top": 357.75,
+      "bottom": 411.75,
+      "height": 54,
+      "inFirstScreen": true
+    },
+    {
+      "route": "/vi/lien-he",
+      "href": "tel:+84396317185",
+      "top": 333.53125,
+      "bottom": 384.03125,
+      "height": 50.5,
+      "inFirstScreen": true
+    }
+  ],
+  "note": "Root URL with/without trailing slash counted once. Author and image presence is not proof of legal re-review or search indexing. Citation field remains absent on 82 Articles; visible source coverage is distinct.",
+  "implementationCommit": "4293e0d5c66b86b04addc3ea40a9fe1e7f6b0251",
+  "productionVersion": "1dd87b49-f44b-4c9f-be94-46be1f3c7d5c",
+  "rollbackVersion": "1ef3c241-b52a-47bd-a6a2-a23e45119fe8",
+  "deployedAt": "2026-11-21T13:11:27+07:00",
+  "buildPassed": true,
+  "typeScriptPassed": true,
+  "regressionTests": {
+    "passed": 36,
+    "failed": 0
+  },
+  "seriesResourceRegression": {
+    "passed": 184,
+    "failed": 0
+  },
+  "preview": {
+    "pages": 19,
+    "layouts": 76,
+    "passed": true
+  },
+  "liveBrowser": {
+    "pages": 19,
+    "layouts": 76,
+    "automaticAccessibilityViolations": 0,
+    "mobileMenu": true,
+    "languageSwitch": true,
+    "noJavaScriptPages": 4,
+    "passed": true
+  },
+  "pending": [
+    "S-03: no usable GSC/GA4 resources or data; Windsor/GSC connection incomplete",
+    "P2/P3: remain pending or ongoing, not completed by this release"
+  ]
+}

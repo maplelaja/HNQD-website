@@ -1,5 +1,12 @@
 # Status
 
+## Chinese and Vietnamese P1 SEO release — 2026-11-21
+
+- Published and verified eight P1 items from the 2026-11-20 audit; S-03 remains pending because GSC/GA4 data and a completed Windsor connection are unavailable. User-confirmed authors are reflected in visible content and Article metadata. See `SEO.md` for the complete historical action log and execution evidence.
+- Implementation `4293e0d5c66b86b04addc3ea40a9fe1e7f6b0251` is on GitHub main. Production Cloudflare version `1dd87b49-f44b-4c9f-be94-46be1f3c7d5c`, deployed 2026-11-21 13:11:27 Asia/Saigon; previous version `1ef3c241-b52a-47bd-a6a2-a23e45119fe8` retained as rollback reference.
+- Build, TypeScript and 36 regression tests passed. Formal-domain verification: 137 unique pages (97 Chinese, 40 Vietnamese), 109 Article objects with no missing authors/images, original bodies preserved across all 77 series articles, confirmed attribution/dates across 27 Vietnamese guides, 184 series/resource/hidden-route checks. Preview and production each passed 19 pages × 4 viewport widths, automatic accessibility checks, mobile navigation and four no-JavaScript journeys. Both contact telephone actions fit within 320×568 first screens.
+- These checks establish publication and functionality, not search rankings, Google indexing, legal re-review or consultation growth. P2/P3 work is not marked complete.
+
 ## Vietnamese contact and China network — 2026-11-15
 
 - Live verification passed for six pages and Zalo image SHA-256 (`scripts/verify-live-contact.mjs`). Vietnamese contacts now use Luật sư Phong, Franc.f.LIU@gmail.com and +84396317185; Chinese contacts unchanged. QR matches the user original; no Zalo account/scan test performed.
