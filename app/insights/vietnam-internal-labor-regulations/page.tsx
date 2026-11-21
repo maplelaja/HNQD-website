@@ -1,4 +1,7 @@
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, SITE_ORIGIN } from "@/lib/seo";
+import shareImage from "@/lib/share-image.json";
+import { ArticleNextSteps, ArticleSources } from "@/components/ArticleNextSteps";
+import { articleSources } from "@/lib/article-sources";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { JsonLd } from "@/components/JsonLd";
@@ -14,14 +17,19 @@ export default function InternalLaborRegulationsArticle() {
   const article = {
     "@context": "https://schema.org",
     "@type": "Article",
+    "@id": `${SITE_ORIGIN}/insights/vietnam-internal-labor-regulations#article`,
+    url: `${SITE_ORIGIN}/insights/vietnam-internal-labor-regulations`,
+    mainEntityOfPage: `${SITE_ORIGIN}/insights/vietnam-internal-labor-regulations`,
+    image: `${SITE_ORIGIN}${shareImage.url}`,
     headline: "越南劳动内规：为什么中文版员工手册不能替代可执行的本地内规",
     inLanguage: "zh-CN",
     datePublished: "2026-07-27",
-    dateModified: "2026-07-27",
+    dateModified: "2026-11-21",
     author: {
       "@type": "Person",
       name: "陈金林律师",
-      url: "/professionals/chen-jinlin",
+      "@id": `${SITE_ORIGIN}/professionals/chen-jinlin/#person`,
+      url: `${SITE_ORIGIN}/professionals/chen-jinlin`,
     },
     publisher: {
       "@type": "LegalService",
@@ -53,7 +61,7 @@ export default function InternalLaborRegulationsArticle() {
             <strong>劳动合规与争议预防</strong>
           </div>
           <div>
-            <span>最后核验</span>
+            <span>原文核验</span>
             <strong>2026-07-27</strong>
           </div>
         </div>
@@ -101,6 +109,13 @@ export default function InternalLaborRegulationsArticle() {
           <p>
             本文仅作一般信息分享，不构成劳动争议、解雇、纪律处分或员工手册项目的专项法律意见。实施前应基于企业实际用工、现有合同、集体协商安排和届时有效法规进行审查。
           </p>
+          <ArticleSources sources={articleSources.laborRules} />
+          <ArticleNextSteps
+            context="准备发布或调整员工手册、处理违纪或商业秘密问题时，可先说明实际用工、现有制度版本和处理期限。"
+            service={{"href":"/services/vietnam-employment","label":"了解越南劳动用工与劳动内规服务"}}
+            related={[{"href":"/insights/vietnam-foreign-employee-permit-residency","label":"延伸阅读：外籍员工许可与持续管理"},{"href":"/insights/vietnam-data-compliance","label":"延伸阅读：员工数据、权限与治理证据"},{"href":"/services/vietnam-commercial-disputes","label":"了解涉及合同履行与商业秘密的商事争议服务"}]}
+            contactLabel="咨询越南劳动内规与用工管理事项"
+          />
         </div>
       </article>
     </>

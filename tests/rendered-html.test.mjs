@@ -261,7 +261,9 @@ test("content pages expose GEO and accessibility basics", async () => {
     await render("/insights/vietnam-data-compliance")
   ).text();
   assert.match(article, /"@type":"Article"/);
-  assert.match(article, /最后核验/);
+  assert.match(article, /原文核验/);
+  assert.match(article, /2026-07-24/);
+  assert.match(article, /"dateModified":"2026-11-21"/);
 
   const foreignEmployee = await (
     await render("/insights/vietnam-foreign-employee-permit-residency")

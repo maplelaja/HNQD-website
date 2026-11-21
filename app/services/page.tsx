@@ -4,6 +4,7 @@ import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import { serviceSchema } from "@/lib/seo";
 import { PageHero } from "@/components/PageHero";
+import { vietnamServices, vietnamServicePath } from "@/lib/vietnam-services";
 
 export const metadata: Metadata = pageMetadata("/services", {
  alternates: { canonical: "/services", languages: { 'zh-CN': '/services', vi: '/vi/dich-vu' }, },
@@ -121,7 +122,7 @@ export default function ServicesPage() {
               <span>
                 0{index + 1} / {item.code}
               </span>
-              <h2>{item.title}</h2>
+              <h2 id={item.code === "COMPLIANCE OPERATIONS" ? "compliance-operations" : undefined}>{item.title}</h2>
               {item.code === 'CREDIT, FINANCING & IPO' && <p><Link href="/services/international-guarantees">国际工程保函：业务介绍与实务顾问 →</Link></p>}
               <p>{item.description}</p>
               <ul>
@@ -129,6 +130,9 @@ export default function ServicesPage() {
                   <li key={service}>{service}</li>
                 ))}
               </ul>
+              {vietnamServices.filter((service) => service.stageCode === item.code).map((service) => (
+                <p key={service.slug}><Link className="text-link" href={vietnamServicePath(service.slug)}>{service.title}：范围与接洽说明</Link></p>
+              ))}
             </article>
           ))}
         </div>

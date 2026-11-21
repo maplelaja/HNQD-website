@@ -1,4 +1,7 @@
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, SITE_ORIGIN } from "@/lib/seo";
+import shareImage from "@/lib/share-image.json";
+import { ArticleNextSteps, ArticleSources } from "@/components/ArticleNextSteps";
+import { articleSources } from "@/lib/article-sources";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { JsonLd } from "@/components/JsonLd";
@@ -14,13 +17,19 @@ export default function MarketEntryArticle() {
   const article = {
     "@context": "https://schema.org",
     "@type": "Article",
+    "@id": `${SITE_ORIGIN}/insights/vietnam-market-entry-decision-sequence#article`,
+    url: `${SITE_ORIGIN}/insights/vietnam-market-entry-decision-sequence`,
+    mainEntityOfPage: `${SITE_ORIGIN}/insights/vietnam-market-entry-decision-sequence`,
+    image: `${SITE_ORIGIN}${shareImage.url}`,
     headline: "进入越南前，管理层应先回答的七个问题",
     inLanguage: "zh-CN",
     datePublished: "2026-07-24",
-    dateModified: "2026-07-24",
+    dateModified: "2026-11-21",
     author: {
       "@type": "Organization",
       name: "越南和义观达律师事务所",
+      "@id": `${SITE_ORIGIN}/#organization`,
+      url: `${SITE_ORIGIN}/about`,
     },
     publisher: {
       "@type": "LegalService",
@@ -52,7 +61,7 @@ export default function MarketEntryArticle() {
             <strong>管理层决策框架</strong>
           </div>
           <div>
-            <span>最后核验</span>
+            <span>原文核验</span>
             <strong>2026-07-24</strong>
           </div>
         </div>
@@ -106,6 +115,13 @@ export default function MarketEntryArticle() {
           <p>
             本文为一般决策框架，不构成针对具体项目的法律、税务或投资意见。越南项目应根据具体行业、地点、投资者身份、届时有效法律及主管机关实践另行核验。
           </p>
+          <ArticleSources sources={articleSources.investment} />
+          <ArticleNextSteps
+            context="在确定越南项目的行业、股东、地点和资金安排后，可把七个问题整理成项目事实表，用于讨论准入和落地步骤。"
+            service={{"href":"/services/vietnam-company-establishment","label":"了解越南公司设立与投资落地服务"}}
+            related={[{"href":"/insights/vietnam-foreign-investment-establishment","label":"延伸阅读：设立外资企业的资料与许可准备"},{"href":"/insights/vietnam-foreign-employee-permit-residency","label":"延伸阅读：中国员工的派驻与工作许可安排"}]}
+            contactLabel="咨询越南投资与公司设立事项"
+          />
         </div>
       </article>
     </>

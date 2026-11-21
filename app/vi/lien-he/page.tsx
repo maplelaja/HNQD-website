@@ -1,10 +1,10 @@
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
-import { PageHero } from "@/components/PageHero";
 import { site } from "@/lib/site";
 import { VietnameseContact } from '@/components/VietnameseContact';
 import { JsonLd } from '@/components/JsonLd';
 import { vietnameseContact as contact } from '@/lib/vietnamese-contact';
+import './vi-contact.css';
 
 export const metadata: Metadata = pageMetadata("/vi/lien-he", {
   title: { absolute: "Liên hệ luật sư về giao dịch và tranh chấp tại Trung Quốc | HNQD" },
@@ -13,5 +13,33 @@ export const metadata: Metadata = pageMetadata("/vi/lien-he", {
 });
 
 export default function VietnameseContactPage() {
-  return <div lang="vi"><JsonLd data={{'@context':'https://schema.org','@type':'ContactPage',url:'https://vietnamlawyers.ai/vi/lien-he',inLanguage:'vi',mainEntity:{'@type':'Person','@id':'https://vietnamlawyers.ai/professionals/feng-liu/#person',name:'Franc Liu',alternateName:'Luật sư Phong',email:contact.email,telephone:contact.telephone}}} /><PageHero eyebrow="LIÊN HỆ" title="Liên hệ Luật sư Phong" lead="Doanh nghiệp và doanh nhân Việt Nam cần luật sư Trung Quốc có thể trao đổi bằng tiếng Việt về hợp đồng, công nợ, hàng hóa hoặc tranh chấp với công ty Trung Quốc qua email, điện thoại hoặc Zalo." /><section className="content-section"><div className="container content-grid"><div className="content-grid__aside"><p className="eyebrow">VĂN PHÒNG HÀ NỘI</p><h2>{site.address}</h2></div><div className="content-grid__body"><VietnameseContact /><p>Vui lòng giới thiệu doanh nghiệp, loại vấn đề, địa điểm và thời hạn cần hỗ trợ. Không gửi tài liệu mật hoặc dữ liệu cá nhân nhạy cảm trước khi thống nhất quy trình tiếp nhận.</p><p>Việc gửi yêu cầu không tự động hình thành quan hệ luật sư–khách hàng. Dịch vụ chính thức chỉ được cung cấp sau khi kiểm tra xung đột lợi ích, xác định phạm vi và ký hợp đồng bằng văn bản.</p></div></div></section></div>;
+  return <div lang="vi" className="vi-contact-page">
+    <JsonLd data={{'@context':'https://schema.org','@type':'ContactPage',url:'https://vietnamlawyers.ai/vi/lien-he',inLanguage:'vi',mainEntity:{'@type':'Person','@id':'https://vietnamlawyers.ai/professionals/feng-liu/#person',name:'Franc Liu',alternateName:'Luật sư Phong',email:contact.email,telephone:contact.telephone}}} />
+    <section className="vi-contact-hero">
+      <div className="container">
+        <p className="eyebrow">LIÊN HỆ</p>
+        <h1>Liên hệ Luật sư Phong</h1>
+        <p className="vi-contact-hero__identity">Luật sư thành viên cao cấp · Franc Liu</p>
+        <nav className="vi-contact-actions" aria-label="Cách liên hệ">
+          <a className="button button--dark" href={`tel:${contact.telephone}`}>Gọi {contact.phoneLocal}</a>
+          <a className="button vi-contact-actions__secondary" href={`mailto:${contact.email}`}>Gửi email</a>
+          <a className="button vi-contact-actions__secondary" href="#zalo-contact">Liên hệ qua Zalo</a>
+        </nav>
+        <p className="vi-contact-hero__lead">Doanh nghiệp và doanh nhân Việt Nam có thể trao đổi bằng tiếng Việt về hợp đồng, công nợ, hàng hóa hoặc tranh chấp với công ty Trung Quốc.</p>
+        <p className="vi-contact-hero__notice">Lần liên hệ đầu chỉ cần mô tả ngắn; chưa gửi hồ sơ mật hoặc dữ liệu cá nhân nhạy cảm.</p>
+      </div>
+    </section>
+    <section className="content-section">
+      <div className="container content-grid">
+        <div className="content-grid__aside"><p className="eyebrow">VĂN PHÒNG HÀ NỘI</p><h2>{site.address}</h2></div>
+        <div className="content-grid__body">
+          <div id="zalo-contact" className="vi-contact-details" tabIndex={-1}><VietnameseContact /></div>
+          <p>Vui lòng giới thiệu doanh nghiệp, loại vấn đề, địa điểm và thời hạn cần hỗ trợ. Không gửi tài liệu mật hoặc dữ liệu cá nhân nhạy cảm trước khi thống nhất quy trình tiếp nhận.</p>
+          <h2>Trước khi bắt đầu dịch vụ</h2>
+          <ol><li>Kiểm tra xung đột lợi ích.</li><li>Xác định phạm vi công việc.</li><li>Ký hợp đồng bằng văn bản.</li></ol>
+          <p>Việc gửi yêu cầu không tự động hình thành quan hệ luật sư–khách hàng. Dịch vụ chính thức chỉ được cung cấp sau khi hoàn tất các bước trên.</p>
+        </div>
+      </div>
+    </section>
+  </div>;
 }

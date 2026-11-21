@@ -1,4 +1,7 @@
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, SITE_ORIGIN } from "@/lib/seo";
+import shareImage from "@/lib/share-image.json";
+import { ArticleNextSteps, ArticleSources } from "@/components/ArticleNextSteps";
+import { articleSources } from "@/lib/article-sources";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { JsonLd } from "@/components/JsonLd";
@@ -14,13 +17,19 @@ export default function DataComplianceArticle() {
   const article = {
     "@context": "https://schema.org",
     "@type": "Article",
+    "@id": `${SITE_ORIGIN}/insights/vietnam-data-compliance#article`,
+    url: `${SITE_ORIGIN}/insights/vietnam-data-compliance`,
+    mainEntityOfPage: `${SITE_ORIGIN}/insights/vietnam-data-compliance`,
+    image: `${SITE_ORIGIN}${shareImage.url}`,
     headline: "越南数据项目为什么必须从业务场景出发",
     inLanguage: "zh-CN",
     datePublished: "2026-07-24",
-    dateModified: "2026-07-24",
+    dateModified: "2026-11-21",
     author: {
       "@type": "Organization",
       name: "越南和义观达律师事务所",
+      "@id": `${SITE_ORIGIN}/#organization`,
+      url: `${SITE_ORIGIN}/about`,
     },
   };
 
@@ -48,7 +57,7 @@ export default function DataComplianceArticle() {
             <strong>数据治理方法</strong>
           </div>
           <div>
-            <span>最后核验</span>
+            <span>原文核验</span>
             <strong>2026-07-24</strong>
           </div>
         </div>
@@ -92,6 +101,13 @@ export default function DataComplianceArticle() {
           <p>
             越南数据与个人信息规则处于持续发展中。本文提供治理方法，不代替根据具体数据、行业、系统、传输路径和届时有效法律进行的专项审查。
           </p>
+          <ArticleSources sources={articleSources.officialLookup} />
+          <ArticleNextSteps
+            context="如果集团系统、员工或客户数据涉及越南业务，可先整理数据流、使用目的、访问方与跨境路径，再讨论需要核验的责任和文件。"
+            service={{"href":"/services#compliance-operations","label":"查看越南经营合规与数据事项服务"}}
+            related={[{"href":"/insights/vietnam-internal-labor-regulations","label":"延伸阅读：劳动内规如何衔接保密、数据与权限管理"}]}
+            contactLabel="咨询越南业务的数据合规事项"
+          />
         </div>
       </article>
     </>

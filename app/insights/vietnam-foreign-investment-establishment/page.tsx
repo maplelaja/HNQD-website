@@ -1,4 +1,7 @@
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, SITE_ORIGIN } from "@/lib/seo";
+import shareImage from "@/lib/share-image.json";
+import { ArticleNextSteps, ArticleSources } from "@/components/ArticleNextSteps";
+import { articleSources } from "@/lib/article-sources";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { JsonLd } from "@/components/JsonLd";
@@ -14,14 +17,19 @@ export default function ForeignInvestmentEstablishmentArticle() {
   const article = {
     "@context": "https://schema.org",
     "@type": "Article",
+    "@id": `${SITE_ORIGIN}/insights/vietnam-foreign-investment-establishment#article`,
+    url: `${SITE_ORIGIN}/insights/vietnam-foreign-investment-establishment`,
+    mainEntityOfPage: `${SITE_ORIGIN}/insights/vietnam-foreign-investment-establishment`,
+    image: `${SITE_ORIGIN}${shareImage.url}`,
     headline: "在越设立外资企业：先把资料、项目和许可顺序放进同一张清单",
     inLanguage: "zh-CN",
     datePublished: "2026-07-27",
-    dateModified: "2026-07-27",
+    dateModified: "2026-11-21",
     author: {
       "@type": "Person",
       name: "陈金林律师",
-      url: "/professionals/chen-jinlin",
+      "@id": `${SITE_ORIGIN}/professionals/chen-jinlin/#person`,
+      url: `${SITE_ORIGIN}/professionals/chen-jinlin`,
     },
     publisher: {
       "@type": "LegalService",
@@ -53,7 +61,7 @@ export default function ForeignInvestmentEstablishmentArticle() {
             <strong>市场进入准备框架</strong>
           </div>
           <div>
-            <span>最后核验</span>
+            <span>原文核验</span>
             <strong>2026-07-27</strong>
           </div>
         </div>
@@ -96,11 +104,18 @@ export default function ForeignInvestmentEstablishmentArticle() {
 
           <h2>资料来源与适用边界</h2>
           <p>
-            本文根据陈金林律师微信公众号文章《在越设立外资企业的信息材料及流程和程序》整理改写，并结合截至2026年7月的公开法规信息作一般性更新。可参阅越南政府法库发布的《投资法（61/2020/QH14）》；该法已有部分修订，具体项目须以届时有效法规及主管机关要求为准。
+            本文根据陈金林律师微信公众号文章《在越设立外资企业的信息材料及流程和程序》整理改写。原文核验日期见上方；本次补充官方来源，并将投资法引用更新为《投资法（143/2025/QH15）》。其第51—52条涉及生效、旧法替代与过渡安排，历史项目不能只凭旧法或新法名称直接判断适用规则。具体项目仍须按行业、地点、申请及实施时间核对届时有效法规和主管机关要求。
           </p>
           <p>
             本文仅作一般信息分享，不构成针对任何项目的法律、税务、投资或商业意见，也不替代对行业准入、土地场地、投资者身份及地方实践的专项核验。
           </p>
+          <ArticleSources sources={articleSources.investment} editNote="补充法源、更新投资法引用与相关阅读" />
+          <ArticleNextSteps
+            context="准备设立公司或启动项目时，可先说明投资者、行业、拟选场地和时间节点，识别应当先核验的条件与资料。"
+            service={{"href":"/services/vietnam-company-establishment","label":"了解越南公司设立与投资落地服务"}}
+            related={[{"href":"/insights/vietnam-market-entry-decision-sequence","label":"延伸阅读：进入越南前的七个管理层问题"},{"href":"/insights/vietnam-foreign-employee-permit-residency","label":"延伸阅读：让公司筹备与员工派驻同步推进"}]}
+            contactLabel="咨询越南公司设立的前期准备"
+          />
         </div>
       </article>
     </>

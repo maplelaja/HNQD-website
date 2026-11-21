@@ -1,0 +1,87 @@
+.vi-contact-hero {
+  padding-block: 56px;
+  background: var(--sand);
+  border-bottom: 1px solid var(--line);
+}
+
+.vi-contact-hero h1 {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(32px, 5vw, 64px);
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+
+.vi-contact-hero__identity {
+  margin: 12px 0 20px;
+  color: var(--ink-soft);
+}
+
+.vi-contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.vi-contact-actions .button {
+  min-height: 48px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  letter-spacing: normal;
+}
+
+.vi-contact-actions__secondary {
+  border-color: var(--ink);
+  color: var(--ink);
+  background: var(--paper);
+}
+
+.vi-contact-actions__secondary:hover {
+  background: var(--jade-light);
+}
+
+.vi-contact-hero__lead {
+  max-width: 760px;
+  margin: 24px 0 12px;
+  color: var(--ink-soft);
+  font-size: 17px;
+}
+
+.vi-contact-hero__notice {
+  max-width: 760px;
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 14px;
+}
+
+.vi-contact-details {
+  scroll-margin-top: 120px;
+}
+
+.vi-contact-page .content-grid__aside h2 {
+  font-size: 24px;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .vi-contact-hero {
+    padding-block: 28px 32px;
+  }
+
+  .vi-contact-hero .eyebrow {
+    margin-bottom: 12px;
+  }
+
+  .vi-contact-actions {
+    gap: 10px;
+  }
+
+  .vi-contact-actions .button {
+    padding-inline: 16px;
+  }
+
+  .vi-contact-page .content-section {
+    padding-block: 40px;
+  }
+}

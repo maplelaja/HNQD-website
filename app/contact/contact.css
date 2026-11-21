@@ -1,0 +1,24 @@
+.contact-intro {
+  background: var(--sand);
+  border-bottom: 1px solid var(--line);
+  padding-block: clamp(2rem, 5vw, 4.5rem);
+}
+.contact-intro h1 {
+  font-family: var(--serif);
+  font-size: clamp(2rem, 4.5vw, 3.6rem);
+  font-weight: 500;
+  line-height: 1.25;
+  margin: .5rem 0 1rem;
+  max-width: 18em;
+  overflow-wrap: anywhere;
+}
+.contact-intro__lead { margin: 0 0 1.25rem; font-size: 1.125rem; }
+.contact-intro__actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.contact-intro__actions a { min-height: 48px; font-size: 1rem; }
+.contact-intro__email { border: 1px solid var(--ink); background: var(--paper); color: var(--ink); }
+.contact-intro__email:hover { background: var(--jade-light); }
+.contact-intro__notice { max-width: 46rem; margin: 1rem 0 0; font-size: .9375rem; }
+@media (max-width: 480px) {
+  .contact-intro h1 { font-size: 2rem; }
+  .contact-intro__actions a { padding: .75rem 1rem; }
+}

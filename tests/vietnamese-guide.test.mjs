@@ -37,7 +37,10 @@ test('all 27 Vietnamese articles render complete reader text, truthful metadata 
   const schema=schemas.find(s=>s['@type']==='Article');assert.ok(schema,path);
   assert.equal(schema.inLanguage,'vi');assert.equal(schema.mainEntityOfPage['@id'],'https://vietnamlawyers.ai'+path);
   assert.deepEqual(schema.citation,a.citations);assert.equal(schema.datePublished,'2026-11-16');
-  assert.equal(schema.publisher.name,'Công ty Luật TNHH Hòa Nghĩa Quan Đạt Việt Nam');assert.equal(schema.author,undefined);
+  assert.equal(schema.publisher.name,'Công ty Luật TNHH Hòa Nghĩa Quan Đạt Việt Nam');
+  assert.deepEqual(schema.author.map(a=>a.url),['https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu','https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin']);
+  assert.equal(schema.dateModified,'2026-11-21');
+  assert.ok(html.includes('Mốc đối chiếu tài liệu: 16/11/2026'));
   assert.ok(schemas.some(s=>s['@type']==='BreadcrumbList'));
   assert.ok(sitemap.includes(path));assert.ok(html.includes('tel:+84396317185'));assert.ok(html.includes('Franc.f.LIU@gmail.com'));
   for(const m of body.matchAll(/href="(\/vi\/[^"#]*)(#[^"]*)?"/g)){
@@ -61,6 +64,6 @@ test('guide hub and existing customer journeys make articles discoverable and se
   assert.ok(s.html.includes(`${guide.basePath}/${a.slug}`),`Backlink from ${service} to ${a.id}`);
  }
  const map=(await render('/sitemap.xml')).html;
- assert.equal((map.match(/<loc>/g)||[]).length,134);
+ assert.equal((map.match(/<loc>/g)||[]).length,137);
  assert.doesNotMatch(map,/\.md<|bilingual|ZH_REVIEW/);
 });

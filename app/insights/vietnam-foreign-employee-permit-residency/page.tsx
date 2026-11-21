@@ -1,4 +1,7 @@
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, SITE_ORIGIN } from "@/lib/seo";
+import shareImage from "@/lib/share-image.json";
+import { ArticleNextSteps, ArticleSources } from "@/components/ArticleNextSteps";
+import { articleSources } from "@/lib/article-sources";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { JsonLd } from "@/components/JsonLd";
@@ -14,14 +17,19 @@ export default function ForeignEmployeePermitResidencyArticle() {
   const article = {
     "@context": "https://schema.org",
     "@type": "Article",
+    "@id": `${SITE_ORIGIN}/insights/vietnam-foreign-employee-permit-residency#article`,
+    url: `${SITE_ORIGIN}/insights/vietnam-foreign-employee-permit-residency`,
+    mainEntityOfPage: `${SITE_ORIGIN}/insights/vietnam-foreign-employee-permit-residency`,
+    image: `${SITE_ORIGIN}${shareImage.url}`,
     headline: "在越南派驻中国员工：工作许可、豁免程序、签证与居留如何同步安排",
     inLanguage: "zh-CN",
     datePublished: "2026-07-27",
-    dateModified: "2026-07-27",
+    dateModified: "2026-11-21",
     author: {
       "@type": "Person",
       name: "陈金林律师",
-      url: "/professionals/chen-jinlin",
+      "@id": `${SITE_ORIGIN}/professionals/chen-jinlin/#person`,
+      url: `${SITE_ORIGIN}/professionals/chen-jinlin`,
     },
     publisher: {
       "@type": "LegalService",
@@ -53,7 +61,7 @@ export default function ForeignEmployeePermitResidencyArticle() {
             <strong>劳动与出入境协同</strong>
           </div>
           <div>
-            <span>最后核验</span>
+            <span>原文核验</span>
             <strong>2026-07-27</strong>
           </div>
         </div>
@@ -101,6 +109,13 @@ export default function ForeignEmployeePermitResidencyArticle() {
           <p>
             本文为一般信息分享，不构成对个人或企业的移民、劳动或税务意见。每位外籍员工的岗位、国籍、入境记录、资格材料、雇佣关系及企业项目情况均应单独核验。
           </p>
+          <ArticleSources sources={articleSources.workPermit} />
+          <ArticleNextSteps
+            context="如果员工即将赴越、岗位或雇主发生变化，或许可与居留临近到期，可先整理岗位、派驻关系、工作地点和关键日期。"
+            service={{"href":"/services/vietnam-employment","label":"了解越南劳动用工与外派人员服务"}}
+            related={[{"href":"/insights/vietnam-internal-labor-regulations","label":"延伸阅读：劳动内规与本地管理程序"},{"href":"/insights/vietnam-foreign-investment-establishment","label":"延伸阅读：项目设立与用工前提如何衔接"}]}
+            contactLabel="咨询中国员工赴越派驻与用工安排"
+          />
         </div>
       </article>
     </>

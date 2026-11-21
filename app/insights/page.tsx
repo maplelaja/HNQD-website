@@ -14,12 +14,6 @@ const items = [
   {tag: "法律连载 · 证券与融资",title: "越南证券与资本市场",excerpt: "银行信贷、跨境融资、公司债券、IPO、并购与资本战略的系统实务连载。",href: "/insights/vietnam-securities"},
   {tag: "法律连载 · 税法实务",title: "越南税法",excerpt: "从企业设立、税种判断与跨境交易，到税务管理、申报证据与争议解决。",href: "/insights/vietnam-tax"},
   {
-    tag: "优先上线 · 越南数据法系列",
-    title: "越南数据法与个人信息保护：企业合规系列导读",
-    excerpt: "围绕数据角色、跨境传输、员工与客户数据、供应商审查、事件响应及AI使用建立持续更新的知识体系。",
-    href: "/insights/vietnam-data-compliance",
-  },
-  {
     tag: "越南经营者案头书",
     title: "进入越南前，管理层应先回答的七个问题",
     excerpt: "建立商业目标、准入、地点、控制、资金、团队和退出之间的决策顺序。",
