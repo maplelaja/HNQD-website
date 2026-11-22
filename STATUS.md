@@ -1,5 +1,8 @@
 # Status
 
+Latest release, 2026-11-22 evening: staff editor at /editor, public news at /news and /vi/tin-tuc; source 20820f981cd6dceca60392c4dea8698872925c25, Cloudflare 8646cb60-c569-4a26-b8be-1b40dcd5f60c. AdSense script verified in 157 public page heads; private editor and previews excluded. 43 regression tests passed; credentials stored only as a salted hash in Cloudflare secrets. Personal site audience implementation is also live (Sites version 6). See the latest SEO.md section and docs/员工动态发布指南.md. Entries below describe earlier releases.
+
+
 Latest completed release: 2026-11-22. Source `7841c92789a26f56e957b737a5ab03bd59b52baa`; Cloudflare `4fd65a21-afc1-4169-808c-387795c6956f`. 155 sitemap pages, 117 complete Article records; 39 tests and 17 pages × 4 live browser widths passed. Credentials, four policy pages, AdSense verification configuration, Chinese practical resources and an eight-part Vietnamese China work-permit series are live. Full scope, limits and linked personal-site release: `SEO.md` sections 11–12. Earlier entries below are historical.
 
 ## Chinese and Vietnamese P1 SEO release — 2026-11-21

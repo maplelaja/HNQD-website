@@ -1,5 +1,8 @@
 # Project Context
 
+Latest release, 2026-11-22 evening: staff editor at /editor, public news at /news and /vi/tin-tuc; source 20820f981cd6dceca60392c4dea8698872925c25, Cloudflare 8646cb60-c569-4a26-b8be-1b40dcd5f60c. AdSense script verified in 157 public page heads; private editor and previews excluded. 43 regression tests passed; credentials stored only as a salted hash in Cloudflare secrets. Personal site audience implementation is also live (Sites version 6). See the latest SEO.md section and docs/员工动态发布指南.md. Entries below describe earlier releases.
+
+
 ## Current audience requirements — 2026-11-22
 
 Read [POSITIONING.md](POSITIONING.md) and [AGENTS.md](AGENTS.md) before every change. The firm serves Chinese entrepreneurs in Vietnam in Chinese, and Vietnamese entrepreneurs needing Chinese lawyers in Vietnamese. The separate personal site serves Western clients in English under “AI enhanced legal counselor for your business in Vietnam”; its Vietnamese audience needs AI-enhanced legal counselor solutions with client control over data. Cross-links to the firm are secondary for that personal Vietnamese journey. Data-control claims must match verified capabilities and agreed solution scope. This update changes documentation only; previous production records below do not verify implementation of this new clarification.

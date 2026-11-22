@@ -1,0 +1,122 @@
+{
+  "date": "2026-11-22",
+  "firm": {
+    "source": "20820f981cd6dceca60392c4dea8698872925c25",
+    "cloudflareVersion": "8646cb60-c569-4a26-b8be-1b40dcd5f60c",
+    "previousVersion": "8a5af955-d9a5-4b3f-b946-b70f880c1224",
+    "tests": 43,
+    "crawl": {
+      "site": "plural",
+      "base": "https://vietnamlawyers.ai",
+      "checkedAt": "2026-11-22T12:54:53.390Z",
+      "pages": 157,
+      "articleCount": 117,
+      "errors": [],
+      "passed": true
+    },
+    "publicChecks": {
+      "checkedAt": "2026-11-22T12:55:11.055Z",
+      "passed": true,
+      "publicAdHeads": 157,
+      "pages": [
+        {
+          "route": "/editor",
+          "layouts": [
+            1440,
+            768,
+            390,
+            320
+          ],
+          "violations": []
+        },
+        {
+          "route": "/news",
+          "layouts": [
+            1440,
+            768,
+            390,
+            320
+          ],
+          "violations": []
+        },
+        {
+          "route": "/vi/tin-tuc",
+          "layouts": [
+            1440,
+            768,
+            390,
+            320
+          ],
+          "violations": []
+        }
+      ]
+    },
+    "editorIntegration": {
+      "checkedAt": "2026-11-22T12:49:22.764Z",
+      "passed": true,
+      "checks": [
+        "unauthenticated API denied",
+        "cross-origin mutations denied",
+        "secure login and CSRF protection",
+        "invalid uploads rejected; draft photos private",
+        "Chinese detection, preview, publish, SEO, sitemap, revision conflict and unpublish",
+        "Vietnamese detection, preview, publish, SEO, sitemap, revision conflict and unpublish",
+        "logout invalidates server session"
+      ]
+    },
+    "editorBrowser": {
+      "passed": true,
+      "layouts": [
+        {
+          "width": 1440,
+          "overflow": false
+        },
+        {
+          "width": 768,
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "overflow": false
+        },
+        {
+          "width": 320,
+          "overflow": false
+        }
+      ],
+      "axe": [],
+      "errors": [],
+      "photoPreview": true
+    },
+    "productionLogin": {
+      "checkedAt": "2026-11-22T12:54:45.079Z",
+      "passed": true,
+      "login": true,
+      "editorButtons": true,
+      "noPrivateAds": true,
+      "emptyProduction": true,
+      "logoutInvalidated": true
+    }
+  },
+  "personal": {
+    "source": "96603b054782680466eb9d7c166c96afea8690e3",
+    "siteVersion": 6,
+    "deploymentId": "appgdep_6b02e239b14481918ac17ffda4c54e73",
+    "tests": 9,
+    "crawl": {
+      "site": "singular",
+      "base": "https://vietnamlawyer.ai",
+      "checkedAt": "2026-11-22T12:39:29.517Z",
+      "pages": 30,
+      "articleCount": 0,
+      "errors": [],
+      "passed": true
+    }
+  },
+  "limitations": [
+    "AdSense installation does not establish account approval or regional consent configuration.",
+    "No GSC/GA4 performance data.",
+    "SEO button generates editable suggestions from source text; it does not use an external AI model or verify facts.",
+    "Local test articles were never published to production."
+  ]
+}
