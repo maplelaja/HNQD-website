@@ -1,5 +1,7 @@
 # Status
 
+Latest completed release: 2026-11-22. Source `7841c92789a26f56e957b737a5ab03bd59b52baa`; Cloudflare `4fd65a21-afc1-4169-808c-387795c6956f`. 155 sitemap pages, 117 complete Article records; 39 tests and 17 pages × 4 live browser widths passed. Credentials, four policy pages, AdSense verification configuration, Chinese practical resources and an eight-part Vietnamese China work-permit series are live. Full scope, limits and linked personal-site release: `SEO.md` sections 11–12. Earlier entries below are historical.
+
 ## Chinese and Vietnamese P1 SEO release — 2026-11-21
 
 - Published and verified eight P1 items from the 2026-11-20 audit; S-03 remains pending because GSC/GA4 data and a completed Windsor connection are unavailable. User-confirmed authors are reflected in visible content and Article metadata. See `SEO.md` for the complete historical action log and execution evidence.

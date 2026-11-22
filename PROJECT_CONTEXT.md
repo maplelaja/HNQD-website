@@ -1,5 +1,7 @@
 # Project Context
 
+Latest completed release: 2026-11-22. Source `7841c92789a26f56e957b737a5ab03bd59b52baa`; Cloudflare `4fd65a21-afc1-4169-808c-387795c6956f`. 155 sitemap pages, 117 complete Article records; 39 tests and 17 pages × 4 live browser widths passed. Credentials, four policy pages, AdSense verification configuration, Chinese practical resources and an eight-part Vietnamese China work-permit series are live. Full scope, limits and linked personal-site release: `SEO.md` sections 11–12. Earlier entries below are historical.
+
 ## Website
 
 - Latest P1 SEO release (2026-11-21, 13:11 Asia/Saigon): source `4293e0d5c66b86b04addc3ea40a9fe1e7f6b0251`, synchronized to GitHub main; Cloudflare `1dd87b49-f44b-4c9f-be94-46be1f3c7d5c`. Added three Chinese service pages, contextual sources/contact links, Vietnamese title/language clarity, first-screen contact actions and article attribution. Production sitemap has 137 unique pages (97 zh, 40 vi); all 109 Article objects have authors and images. Build, types, 36 regression tests, 184 live series/resource checks and 19 pages × 4 browser widths passed. Full history, evidence and remaining priorities: `SEO.md`.

@@ -384,7 +384,7 @@
 
 ## 11. 2026-11-22：AdSense预检整改、证照及越南语新连载
 
-执行状态：已实现并通过本地验证，正在发布及正式域名验收。
+执行状态：**已发布并通过正式域名验收（2026-11-22）**。
 
 本轮新增18个页面，站点地图由137增至155页；117个Article均有作者与图片。包括4个政策页、2个证照页、3个企业实务资源页，以及1个越南语工作签证专题目录和8篇连载。原77篇中文连载和27篇越南语中国指南保持完整正文与确认署名。
 
@@ -392,8 +392,30 @@
 - [新稿转换及编辑差异](docs/work-permit-import-2026-11-22.json)
 - [AdSense预检复核与后台自查](docs/AdSense复检与站长自查_2026-11-21.md)
 
-预览结果：构建和类型检查通过，39/39自动回归测试通过，155页规范网址／语言／独立标题摘要／内部链接检查通过；17个重点页面×4档宽度，无横向溢出、脚本报错或无障碍自动检查违规；目录搜索、主题筛选及关闭JavaScript阅读通过。发布结果待回填。
+预览结果：构建和类型检查通过，39/39自动回归测试通过，155页规范网址／语言／独立标题摘要／内部链接检查通过；17个重点页面×4档宽度，无横向溢出、脚本报错或无障碍自动检查违规；目录搜索、主题筛选及关闭JavaScript阅读通过。正式域名复验同样通过：155页完整抓取、17页×4宽度的68组布局、筛选和无脚本阅读；未发现本次检查范围内的失败。
 
 本批次只配置真实发布商ID对应的ads.txt和所有权meta，没有加载广告脚本，没有声明AdSense账号已验证或批准。隐私说明披露线上已有Cloudflare Web Analytics。GSC/GA4/Windsor的数据接入状态未改变，S-03仍待接入。
 
 个人网站 vietnamlawyer.ai 的越南语入口、USC公开资源与主题调整在其对应仓库 franc-liu-website 的SEO.md另行记录。两个域名分别部署，避免以一个网站的成功替代另一个的发布证据。
+
+
+### 11.1 发布、回退及验收证据
+
+- 实施源码：[7841c92](https://github.com/maplelaja/HNQD-website/commit/7841c92789a26f56e957b737a5ab03bd59b52baa)，已同步GitHub主分支。
+- Cloudflare正式版本：`4fd65a21-afc1-4169-808c-387795c6956f`。前一可回退版本：`1dd87b49-f44b-4c9f-be94-46be1f3c7d5c`；没有执行回退。
+- [结构化验收摘要](docs/seo-validation-2026-11-22.json)。详细工作区证据：`seo-trust-2026-11-21/live/plural-crawl.json`、`live/browser-plural.json`、`tests-plural.log`、`deploy-plural.log`。目录名称沿用任务开始日，实际发布日为11月22日。
+- 正式`/ads.txt`为200、text/plain，发布商编号一致。浏览器未发现Google广告／GA4请求；Cloudflare Web Analytics仍存在，政策已披露。
+- 对原审查清单的进展：ZH-05核心证照补齐，其他任职名册仍待持续核对；ZH-07目录任务导航和筛选已完成，逐篇简明答案等仍待；VI-03企业入口与一般指南衔接已增强。未把全部P2/P3或S-03一并标记完成。
+
+## 12. 2026-11-22：个人网站主题及跨站越南语入口
+
+[vietnamlawyer.ai](https://vietnamlawyer.ai/)已统一为用户指定主题 **AI enhanced Legal counselor for your business in Vietnam**。首页、主要栏目、CTA、页眉页脚、搜索与社交元数据、新分享图片、结构化身份及托管显示名称同步调整。金融、运营与AI经验服务于法律顾问定位；已确认履历保留，内部测试软件不冒充已上市产品。
+
+[个人网站越南语入口](https://vietnamlawyer.ai/vi)连接[律所越南语频道](https://vietnamlawyers.ai/vi)和[中国工作签证8篇连载](https://vietnamlawyers.ai/vi/thi-thuc-lao-dong-trung-quoc)。新增USC英越公开资源页，引用校方目录及注明2017原日期的历史报道；目前无需WhatsApp群链接，没有发布私人群聊或邀请地址。
+
+- 对应GitHub：`maplelaja/franc-liu-website`，实施提交[ b7f0b8d](https://github.com/maplelaja/franc-liu-website/commit/b7f0b8d00da15edee98bb28ea6c75b860cad55fe)。同用途的`vietnamlawyer-ai`空仓库未被重复使用。
+- Sites第5版发布成功，部署ID：`appgdep_6b028f40b9e8819180c5f9fb13cc2937`；正式自定义域名已复核显示新主题。
+- 构建、类型与9/9回归测试通过；30页正式SEO／链接抓取通过；6页×4宽度的24组正式浏览器检查通过。两站合计48项回归测试、185页抓取、92组正式页面布局检查。
+- [个人网站SEO记录及技能经验](https://github.com/maplelaja/franc-liu-website/blob/main/SEO.md)，工作区对应`vietnamlawyer-site/.sites-checkout/SEO.md`。
+
+跨站可复用经验：先确定域名／受众／真实发布平台；定位修改同步可见内容与搜索信号；只有对等翻译设置hreflang；新DOCX按原结构保留表格并记录差异；公开证照遵循必要字段原则；普通链接和服务端正文确保关闭脚本仍可访问；最终记录必须区分代码、生产发布、账号审核和搜索效果。
