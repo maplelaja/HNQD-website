@@ -16,6 +16,7 @@
   "images": {
     "binding": "IMAGES"
   },
+  "d1_databases": [{ "binding": "EDITOR_DB", "database_name": "hnqd-editor", "database_id": "06b870e0-b001-48a3-83ad-857b0573852e", "migrations_dir": "migrations" }],
   "routes": [
     {
       "pattern": "vietnamlawyers.ai",

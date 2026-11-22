@@ -3,8 +3,9 @@ import { handleImageOptimization, DEFAULT_DEVICE_SIZES, DEFAULT_IMAGE_SIZES } fr
 import handler from "vinext/server/app-router-entry";
 import { canonicalRedirect, secureResponse } from "./security";
 import { languageRedirect, languageResponse } from "./language";
+import { editorRoutes, appendNewsSitemap, type EditorEnv } from "./editor";
 
-interface Env {
+interface Env extends EditorEnv {
   ASSETS: Fetcher;
   IMAGES: {
     input(stream: ReadableStream): {
@@ -31,6 +32,8 @@ const worker = {
     const url = new URL(request.url);
     const redirect = canonicalRedirect(request);
     if (redirect) return secureResponse(redirect, request);
+    const editorial = await editorRoutes(request, env);
+    if (editorial) return secureResponse(editorial, request);
     const localeRedirect = languageRedirect(request);
     if (localeRedirect) return secureResponse(localeRedirect, request);
 
@@ -60,7 +63,8 @@ const worker = {
     // Always derive locale from the URL, never from a caller-supplied header.
     const localeHeaders = new Headers(request.headers);
     localeHeaders.set("x-site-language", /^\/vi(?:\/|\.rsc$|$)/.test(url.pathname) ? "vi" : "zh-CN");
-    const response = await handler.fetch(new Request(request, { headers: localeHeaders }), env, ctx);
+    let response = await handler.fetch(new Request(request, { headers: localeHeaders }), env, ctx);
+    if (url.pathname === '/sitemap.xml') response = await appendNewsSitemap(response, env);
     return secureResponse(languageResponse(response, request), request);
   },
 };

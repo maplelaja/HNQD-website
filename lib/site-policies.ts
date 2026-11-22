@@ -35,7 +35,7 @@ const privacyZh: PolicyDocument = {
     {
       id: "information", title: "2. 浏览网站与主动联系涉及哪些信息",
       paragraphs: ["为将网页传送到您的设备并保障访问安全，网站托管及网络服务会处理 IP 地址、所请求的网址、访问时间、浏览器发送的技术信息及请求状态；排查故障或滥用时也可能涉及相关技术日志。浏览器提供的语言偏好用于选择首页语言。", "当您通过邮件、电话或 Zalo 主动联系时，我们会收到您提供的联系方式、所属单位、事项概况及通信内容。请先只发送判断服务范围所需的信息；在确认接收方式前，请勿发送身份证件、账户密码、完整合同或其他敏感及保密资料。"],
-      bullets: ["当前公开网站没有注册账号、咨询提交表单、文件上传或在线付款功能。", "网站加载 Google AdSense，Google及合作伙伴可能处理设备、IP、Cookie和广告互动信息，用于投放、衡量和防止欺诈；网站未启用 Google Analytics。", "网站不请求您的精确位置、相机或麦克风权限。"],
+      bullets: ["公开网站不提供客户注册或付款。员工编辑入口使用必要的登录Cookie，支持上传已获授权的活动稿件和照片；登录会话最长8小时，草稿及图片存入Cloudflare数据库，发布后对公众可见。登录失败会作短期安全限流记录。", "网站加载 Google AdSense，Google及合作伙伴可能处理设备、IP、Cookie和广告互动信息，用于投放、衡量和防止欺诈；网站未启用 Google Analytics。", "网站不请求您的精确位置、相机或麦克风权限。"],
     },
     {
       id: "purposes", title: "3. 信息用于什么目的",
@@ -85,7 +85,7 @@ const privacyVi: PolicyDocument = {
     {
       id: "information", title: "2. Dữ liệu khi truy cập và khi liên hệ",
       paragraphs: ["Để chuyển trang đến thiết bị và bảo vệ việc truy cập, dịch vụ lưu trữ và mạng xử lý địa chỉ IP, địa chỉ trang được yêu cầu, thời điểm truy cập, thông tin kỹ thuật do trình duyệt gửi và trạng thái yêu cầu. Nhật ký kỹ thuật liên quan cũng có thể được xử lý khi kiểm tra lỗi hoặc hành vi lạm dụng. Ngôn ngữ do trình duyệt cung cấp được dùng để chọn ngôn ngữ trang chủ.", "Khi bạn chủ động gửi email, gọi điện hoặc liên hệ qua Zalo, chúng tôi nhận thông tin liên lạc, đơn vị của bạn, mô tả vụ việc và nội dung trao đổi mà bạn cung cấp. Ban đầu, chỉ nên gửi thông tin cần thiết để xác định phạm vi hỗ trợ. Chưa gửi giấy tờ định danh, mật khẩu, hợp đồng đầy đủ hoặc tài liệu nhạy cảm, bí mật trước khi thống nhất cách tiếp nhận."],
-      bullets: ["Website công khai hiện không có tài khoản đăng ký, biểu mẫu gửi yêu cầu, chức năng tải hồ sơ lên hoặc thanh toán trực tuyến.", "Website tải mã Google AdSense; Google Analytics chưa được bật.", "Website không yêu cầu quyền truy cập vị trí chính xác, camera hoặc micro."],
+      bullets: ["Website không cung cấp tài khoản khách hàng hoặc thanh toán. Cổng nhân viên dùng Cookie đăng nhập cần thiết, phiên tối đa 8 giờ; bản nháp và ảnh hoạt động được phép sử dụng được lưu trong cơ sở dữ liệu Cloudflare, công khai sau khi xuất bản. Lần đăng nhập thất bại được ghi nhận ngắn hạn để hạn chế lạm dụng.", "Website tải mã Google AdSense; Google Analytics chưa được bật.", "Website không yêu cầu quyền truy cập vị trí chính xác, camera hoặc micro."],
     },
     {
       id: "purposes", title: "3. Mục đích xử lý",

@@ -20,7 +20,7 @@ export function secureResponse(response: Response, request: Request): Response {
   if (url.protocol === "https:" && productionHosts.has(url.hostname)) {
     headers.set("Strict-Transport-Security", "max-age=86400");
   }
-  if (headers.get("content-type")?.includes("text/html")) {
+  if (headers.get("content-type")?.includes("text/html") && !headers.has("Content-Security-Policy")) {
     headers.set("Content-Security-Policy", "base-uri 'self'; object-src 'none'; frame-ancestors 'self'");
     // Observe a broader source policy before enforcing it on streamed React scripts.
     headers.set("Content-Security-Policy-Report-Only", "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; frame-ancestors 'self'");

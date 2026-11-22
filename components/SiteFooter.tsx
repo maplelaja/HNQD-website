@@ -31,6 +31,8 @@ export function SiteFooter() {
         <div>
           <p className="footer-title">{isVietnamese ? "Điều hướng" : "网站导航"}</p>
           <div className="footer-links">
+            <a href={isVietnamese ? '/vi/tin-tuc' : '/news'}>{isVietnamese ? 'Tin tức & hoạt động' : '律所动态'}</a>
+            <a href="/editor">{isVietnamese ? 'Biên tập viên' : '员工编辑入口'}</a>
             <Link prefetch={false} href={isVietnamese ? '/vi/thong-tin-phap-ly' : '/credentials'}>{isVietnamese ? 'Thông tin pháp lý & giấy phép' : '律所与律师证照'}</Link>
             {navItems.map((item) => (
               <Link prefetch={false} href={item.href} key={item.href}>

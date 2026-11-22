@@ -1,0 +1,8 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {detectLanguage,cleanDraft,optimizeDraft,bodyHtml,imageMime} from '../worker/editor-core.ts';
+const zh={title:'律所企业合规交流活动',body:'本次活动围绕企业合规与法律服务展开，参与人员分享实践经验，并讨论后续交流安排。',language:'auto',images:[]};
+test('editor classifies Chinese and Vietnamese, requiring a decision on uncertain input',()=>{assert.equal(cleanDraft(zh).language,'zh');assert.equal(detectLanguage('Công ty luật tổ chức hoạt động trao đổi với doanh nghiệp Việt Nam về hợp đồng và quản trị dữ liệu.'),'vi');assert.equal(detectLanguage('This English manuscript requires an explicit language choice.'),null);assert.throws(()=>cleanDraft({...zh,body:'English text for a news article with enough characters.',title:'English event'}));});
+test('editor escapes executable content while preserving paragraphs and headings',()=>{const h=bodyHtml('## 标题\n\n<script>alert(1)</script>\n活动内容');assert.match(h,/<h2>标题<\/h2>/);assert.doesNotMatch(h,/<script>/);assert.match(h,/&lt;script&gt;/);});
+test('SEO suggestions preserve source facts and existing image descriptions',()=>{const d=cleanDraft({...zh,images:[{id:'12345678-1234-1234-1234-123456789abc',alt:'获授权的活动合影'}]});const optimized=optimizeDraft(d);assert.equal(optimized.body,d.body);assert.equal(optimized.images[0].alt,d.images[0].alt);assert.ok(optimized.description);assert.ok(optimized.seoTitle);});
+test('editor rejects invalid uploads and overlong manuscripts',()=>{assert.equal(imageMime(new TextEncoder().encode('<svg onload="alert(1)">')),null);assert.equal(imageMime(new Uint8Array([255,216,255,0])),'image/jpeg');assert.throws(()=>cleanDraft({...zh,body:'x'.repeat(60001)}));assert.throws(()=>cleanDraft({...zh,images:[{id:'../../private',alt:''}]}));});
