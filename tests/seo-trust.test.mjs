@@ -10,7 +10,7 @@ test('trust and practical pages are indexed, have one heading and match their la
   const {status,html}=await render(path);assert.equal(status,200,path);assert.equal((html.match(/<h1[ >]/g)||[]).length,1,path);assert.equal((html.match(/rel="canonical"/g)||[]).length,1,path);assert.ok(html.includes(`href="https://vietnamlawyers.ai${path}"`),path);assert.match(html,new RegExp(`<html lang="${path.startsWith('/vi')?'vi':'zh-CN'}"`));
  }
  for(const path of ['/credentials','/vi/thong-tin-phap-ly']){const {html}=await render(path);for(const number of ['180/BTP/GP','44/TP/ĐKHĐ','780/BTP/GP','801/BTP/GP','13302200710906884','13101202210482220'])assert.ok(html.includes(number));assert.doesNotMatch(html,/private-credential-review|\.pdf["<]|passportNumber|birthDate/);}
- const {html}=await render('/privacy');assert.match(html,/Cloudflare/);assert.match(html,/site_language/);assert.match(html,/ca-pub-6597747524430001/);assert.doesNotMatch(html,/<script[^>]+src="[^\"]*(?:adsbygoogle|gtag|googletagmanager)/);
+ const {html}=await render('/privacy');assert.match(html,/Cloudflare/);assert.match(html,/site_language/);assert.match(html,/ca-pub-6597747524430001/);assert.match(html.split('</head>')[0], /<script[^>]+src="[^\"]*adsbygoogle/);assert.doesNotMatch(html,/<script[^>]+src="[^\"]*(?:gtag|googletagmanager)/);
  assert.equal(fs.readFileSync(new URL('../public/ads.txt',import.meta.url),'utf8').trim(),'google.com, pub-6597747524430001, DIRECT, f08c47fec0942fa0');
 });
 test('eight-part Vietnamese series preserves every imported block and table in SSR',async()=>{

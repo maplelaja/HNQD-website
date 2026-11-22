@@ -26,7 +26,7 @@ export const policyPaths = {
 const privacyZh: PolicyDocument = {
   title: "隐私政策与 Cookie 说明",
   description: "了解越南和义观达网站的语言偏好 Cookie、访问技术信息、主动联系资料、第三方服务、数据保留与隐私联系途径。",
-  lead: "说明您浏览网站或主动联系我们时涉及的信息、用途及可作出的选择。当前网站未启用第三方广告或 Google Analytics。",
+  lead: "说明您浏览网站或主动联系我们时涉及的信息、用途及可作出的选择。网站已加入 Google AdSense 广告代码，尚未启用 Google Analytics；广告展示及审核结果由 Google 决定。",
   sections: [
     {
       id: "scope", title: "1. 适用范围与网站运营方",
@@ -35,7 +35,7 @@ const privacyZh: PolicyDocument = {
     {
       id: "information", title: "2. 浏览网站与主动联系涉及哪些信息",
       paragraphs: ["为将网页传送到您的设备并保障访问安全，网站托管及网络服务会处理 IP 地址、所请求的网址、访问时间、浏览器发送的技术信息及请求状态；排查故障或滥用时也可能涉及相关技术日志。浏览器提供的语言偏好用于选择首页语言。", "当您通过邮件、电话或 Zalo 主动联系时，我们会收到您提供的联系方式、所属单位、事项概况及通信内容。请先只发送判断服务范围所需的信息；在确认接收方式前，请勿发送身份证件、账户密码、完整合同或其他敏感及保密资料。"],
-      bullets: ["当前公开网站没有注册账号、咨询提交表单、文件上传或在线付款功能。", "网站未启用 Google AdSense、Google Analytics 或再营销标签。", "网站不请求您的精确位置、相机或麦克风权限。"],
+      bullets: ["当前公开网站没有注册账号、咨询提交表单、文件上传或在线付款功能。", "网站加载 Google AdSense，Google及合作伙伴可能处理设备、IP、Cookie和广告互动信息，用于投放、衡量和防止欺诈；网站未启用 Google Analytics。", "网站不请求您的精确位置、相机或麦克风权限。"],
     },
     {
       id: "purposes", title: "3. 信息用于什么目的",
@@ -51,8 +51,8 @@ const privacyZh: PolicyDocument = {
       links: [{ href: "https://www.cloudflare.com/privacypolicy/", label: "Cloudflare 隐私政策" }, { href: "https://developers.cloudflare.com/speed/observatory/rum-beacon/", label: "Cloudflare 页面性能统计及隐私说明" }],
     },
     {
-      id: "advertising", title: "6. 广告与分析服务：当前状态及未来变更",
-      paragraphs: ["截至本政策更新日，本网站未加载 Google AdSense 或 Google Analytics，也未设置广告或分析 Cookie。以下说明是未来启用相关服务时需要遵循的安排，并不表示这些服务已经运行。", "如果今后启用 Google 广告，Google 及其他实际接入的广告供应商可能使用 Cookie 或类似标识符，依据您访问本站及其他网站的记录投放或衡量广告，包括在适用情况下提供个性化广告。启用前，我们将更新本政策，列明实际供应商、数据用途及可用控制，并按适用要求取得同意。涉及欧洲经济区、英国或瑞士用户的广告时，将按当时适用的 Google 要求配置经认证的同意管理平台；本说明本身不是同意工具。", "您可通过 Google 广告设置管理 Google 的个性化广告偏好。该设置与未来网站上的同意选择是不同控制；关闭个性化不必然代表所有广告或技术信息处理停止。"],
+      id: "advertising", title: "6. Google AdSense 广告与您的选择",
+      paragraphs: ["网站已加入 Google AdSense 代码（发布商 ca-pub-6597747524430001）。代码接入不代表 Google 已批准网站或一定展示广告。网站未接入 Google Analytics。", "Google及实际广告合作伙伴可能使用Cookie或类似标识，处理IP、设备、页面访问和广告互动信息，用于投放、衡量、个性化及防止欺诈；相关处理可能发生在境外。您可在Google广告设置中管理个性化偏好，也可通过浏览器限制Cookie。", "涉及欧洲经济区、英国及瑞士的广告，应按Google适用要求配置经认证的同意管理平台；本隐私说明并不代替同意工具。账号中的地区投放及同意设置需由管理员确认。"],
       links: [
         { href: "https://adssettings.google.com/", label: "Google 广告设置" },
         { href: "https://policies.google.com/technologies/partner-sites?hl=zh-CN", label: "Google 如何使用合作网站提供的信息" },
@@ -76,7 +76,7 @@ const privacyZh: PolicyDocument = {
 const privacyVi: PolicyDocument = {
   title: "Chính sách bảo mật và Cookie",
   description: "Cách HNQD xử lý dữ liệu truy cập, Cookie ngôn ngữ, thông tin liên hệ, dịch vụ bên thứ ba và yêu cầu về quyền riêng tư trên website.",
-  lead: "Thông tin được xử lý khi bạn đọc website hoặc chủ động liên hệ, mục đích sử dụng và các lựa chọn của bạn. Website hiện chưa sử dụng quảng cáo bên thứ ba hoặc Google Analytics.",
+  lead: "Thông tin được xử lý khi bạn đọc website hoặc chủ động liên hệ, mục đích sử dụng và các lựa chọn của bạn. Website đã tích hợp mã Google AdSense; việc xét duyệt và hiển thị quảng cáo do Google quyết định. Google Analytics chưa được bật.",
   sections: [
     {
       id: "scope", title: "1. Phạm vi và đơn vị cung cấp website",
@@ -85,7 +85,7 @@ const privacyVi: PolicyDocument = {
     {
       id: "information", title: "2. Dữ liệu khi truy cập và khi liên hệ",
       paragraphs: ["Để chuyển trang đến thiết bị và bảo vệ việc truy cập, dịch vụ lưu trữ và mạng xử lý địa chỉ IP, địa chỉ trang được yêu cầu, thời điểm truy cập, thông tin kỹ thuật do trình duyệt gửi và trạng thái yêu cầu. Nhật ký kỹ thuật liên quan cũng có thể được xử lý khi kiểm tra lỗi hoặc hành vi lạm dụng. Ngôn ngữ do trình duyệt cung cấp được dùng để chọn ngôn ngữ trang chủ.", "Khi bạn chủ động gửi email, gọi điện hoặc liên hệ qua Zalo, chúng tôi nhận thông tin liên lạc, đơn vị của bạn, mô tả vụ việc và nội dung trao đổi mà bạn cung cấp. Ban đầu, chỉ nên gửi thông tin cần thiết để xác định phạm vi hỗ trợ. Chưa gửi giấy tờ định danh, mật khẩu, hợp đồng đầy đủ hoặc tài liệu nhạy cảm, bí mật trước khi thống nhất cách tiếp nhận."],
-      bullets: ["Website công khai hiện không có tài khoản đăng ký, biểu mẫu gửi yêu cầu, chức năng tải hồ sơ lên hoặc thanh toán trực tuyến.", "Website chưa sử dụng Google AdSense, Google Analytics hoặc thẻ tiếp thị lại.", "Website không yêu cầu quyền truy cập vị trí chính xác, camera hoặc micro."],
+      bullets: ["Website công khai hiện không có tài khoản đăng ký, biểu mẫu gửi yêu cầu, chức năng tải hồ sơ lên hoặc thanh toán trực tuyến.", "Website tải mã Google AdSense; Google Analytics chưa được bật.", "Website không yêu cầu quyền truy cập vị trí chính xác, camera hoặc micro."],
     },
     {
       id: "purposes", title: "3. Mục đích xử lý",
@@ -101,8 +101,8 @@ const privacyVi: PolicyDocument = {
       links: [{ href: "https://www.cloudflare.com/privacypolicy/", label: "Chính sách bảo mật của Cloudflare" }, { href: "https://developers.cloudflare.com/speed/observatory/rum-beacon/", label: "Thống kê hiệu suất trang và quyền riêng tư tại Cloudflare" }],
     },
     {
-      id: "advertising", title: "6. Quảng cáo và phân tích: hiện trạng và thay đổi sau này",
-      paragraphs: ["Tại ngày cập nhật chính sách, website chưa tải Google AdSense hoặc Google Analytics và chưa đặt Cookie quảng cáo hay phân tích. Nội dung dưới đây mô tả điều cần thực hiện nếu các dịch vụ này được triển khai sau này, không có nghĩa là chúng đang hoạt động.", "Nếu triển khai quảng cáo Google, Google và các nhà cung cấp quảng cáo thực tế được tích hợp có thể sử dụng Cookie hoặc mã định danh tương tự dựa trên việc bạn từng truy cập website này và các website khác để phân phối, đo lường hoặc, khi áp dụng, cá nhân hóa quảng cáo. Trước khi triển khai, chúng tôi sẽ cập nhật chính sách, nêu nhà cung cấp, mục đích dữ liệu và lựa chọn kiểm soát, đồng thời xin sự đồng ý theo yêu cầu áp dụng. Với quảng cáo liên quan đến người dùng tại EEA, Vương quốc Anh hoặc Thụy Sĩ, nền tảng quản lý sự đồng ý được chứng nhận sẽ được cấu hình theo yêu cầu Google áp dụng khi đó. Bản thông báo này không phải một công cụ thu thập sự đồng ý.", "Bạn có thể quản lý tùy chọn quảng cáo cá nhân hóa của Google qua phần cài đặt quảng cáo. Cài đặt này khác với lựa chọn đồng ý trên website nếu được triển khai sau này. Tắt cá nhân hóa không nhất thiết dừng mọi quảng cáo hoặc mọi xử lý thông tin kỹ thuật."],
+      id: "advertising", title: "6. Google AdSense và lựa chọn của bạn",
+      paragraphs: ["Website đã tích hợp mã Google AdSense (ca-pub-6597747524430001). Tích hợp mã không có nghĩa là Google đã phê duyệt website hoặc quảng cáo chắc chắn được hiển thị. Google Analytics chưa được tích hợp.", "Google và đối tác quảng cáo có thể dùng Cookie hoặc mã định danh tương tự, xử lý IP, thiết bị, lượt truy cập và tương tác quảng cáo để phân phối, đo lường, cá nhân hóa và chống gian lận. Việc xử lý có thể diễn ra ngoài quốc gia của bạn. Bạn có thể quản lý tùy chọn cá nhân hóa trong cài đặt Google và hạn chế Cookie trong trình duyệt.", "Quảng cáo cho người dùng EEA, Vương quốc Anh và Thụy Sĩ cần cấu hình nền tảng quản lý đồng ý được Google chứng nhận theo yêu cầu áp dụng. Chính sách này không thay thế công cụ đồng ý; quản trị viên cần xác nhận cài đặt khu vực và đồng ý trong tài khoản."],
       links: [
         { href: "https://adssettings.google.com/", label: "Cài đặt quảng cáo Google" },
         { href: "https://policies.google.com/technologies/partner-sites?hl=vi", label: "Cách Google dùng thông tin từ website đối tác" },
