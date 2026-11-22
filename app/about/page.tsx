@@ -2,6 +2,7 @@ import { SiteImage } from "@/components/SiteImage";
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
+import { FirmIdentity } from "@/components/FirmIdentity";
 
 export const metadata: Metadata = pageMetadata("/about", {
  alternates: { canonical: "/about", languages: { 'zh-CN': '/about', vi: '/vi/gioi-thieu' }, },
@@ -40,9 +41,10 @@ export default function AboutPage() {
         eyebrow="ABOUT HNQD VIETNAM"
         title="本地律师的在地能力，中国团队的跨境理解。"
         lead="我们希望成为企业管理层和中国合作律所在越南可以长期依赖的专业团队：把客户目标翻译成越南当地可执行的方案，并对实施过程持续负责。"
-        meta="资料最后更新：2026年7月"
+        meta="页面更新：2026年11月21日；活动年份按原记录保留"
       />
 
+      <FirmIdentity />
       <section className="content-section content-section--sand">
         <div className="container content-grid">
           <div className="content-grid__aside">

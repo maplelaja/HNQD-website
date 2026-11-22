@@ -83,7 +83,8 @@ export default function ChenJinlinVietnamesePage() {
               <li>Từng là chuyên viên pháp lý phục vụ nhân tài cấp cao của thành phố Ninh Ba (2020–2023).</li>
             </ul>
             <p>Chức danh hiện tại và trước đây được phân biệt theo thời hạn trên hồ sơ hiện có; nếu có quyết định tái bổ nhiệm, thông tin mới nhất sẽ được cập nhật.</p>
-            <Link className="button button--dark" href="/contact">
+            <p><Link href="/vi/thong-tin-phap-ly#chen-vietnam">Xem giấy phép hành nghề và cách đối chiếu</Link></p>
+            <Link className="button button--dark" href="/vi/lien-he">
               Liên hệ đội ngũ <span aria-hidden="true">↗</span>
             </Link>
           </div>

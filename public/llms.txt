@@ -32,6 +32,7 @@ Phạm vi giới thiệu là Trung Quốc đại lục. Luật sư và hãng lu�
 - [联系律所](https://vietnamlawyers.ai/contact)
 
 ## 专业文章
+- [越南经营实务清单](https://vietnamlawyers.ai/resources)：用工资料整理与合同争议证据准备；属于管理准备清单，不是法定完整材料表。
 - [洞察](https://vietnamlawyers.ai/insights)
 - [越南证券与资本市场](https://vietnamlawyers.ai/insights/vietnam-securities)
 - [越南税法](https://vietnamlawyers.ai/insights/vietnam-tax)
@@ -39,3 +40,14 @@ Phạm vi giới thiệu là Trung Quốc đại lục. Luật sư và hãng lu�
 - [网站地图](https://vietnamlawyers.ai/sitemap.xml)
 
 文章为一般知识参考，不是针对具体事项的法律、税务或投资意见。适用时间、规则与限制以文章正文为准；上线日期不等于法律核验日期。正式服务范围以委托约定为准。
+
+## 网站使用与隐私
+- [隐私政策](https://vietnamlawyers.ai/privacy)
+- [网站使用条款](https://vietnamlawyers.ai/terms)
+- [Chính sách bảo mật](https://vietnamlawyers.ai/vi/chinh-sach-bao-mat)
+- [Điều khoản sử dụng](https://vietnamlawyers.ai/vi/dieu-khoan-su-dung)
+
+## Credentials and Vietnamese work-permit series
+- [律所与律师证照](https://vietnamlawyers.ai/credentials)
+- [Thông tin pháp lý](https://vietnamlawyers.ai/vi/thong-tin-phap-ly)
+- [Thị thực và giấy phép lao động Trung Quốc — 8 phần](https://vietnamlawyers.ai/vi/thi-thuc-lao-dong-trung-quoc)

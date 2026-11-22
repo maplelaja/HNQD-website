@@ -11,6 +11,7 @@ export const metadata: Metadata = pageMetadata("/insights", {
 });
 
 const items = [
+  {tag: "实务清单 · 企业准备",title: "越南用工与合同争议：先把材料准备完整",excerpt: "按任务整理用工资料、制度版本、合同履行与争议证据，明确缺口、负责人和下一步核对事项。",href: "/resources"},
   {tag: "法律连载 · 证券与融资",title: "越南证券与资本市场",excerpt: "银行信贷、跨境融资、公司债券、IPO、并购与资本战略的系统实务连载。",href: "/insights/vietnam-securities"},
   {tag: "法律连载 · 税法实务",title: "越南税法",excerpt: "从企业设立、税种判断与跨境交易，到税务管理、申报证据与争议解决。",href: "/insights/vietnam-tax"},
   {

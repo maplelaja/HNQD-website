@@ -147,6 +147,7 @@ export default function FengLiuPage() {
           </Link>
         </div>
       </section>
+      <section className="content-section"><div className="container"><Link href="/credentials">查看执业许可证信息与核对方式</Link></div></section>
     </>
   );
 }

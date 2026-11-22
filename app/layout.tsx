@@ -13,6 +13,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
   return {
     metadataBase: new URL(origin),
+    other: { "google-adsense-account": "ca-pub-6597747524430001" },
     title: {
       default: "越南和义观达律师事务所｜企业家的越南拓展顾问",
       template: "%s｜越南和义观达律师事务所",

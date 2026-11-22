@@ -1,0 +1,22 @@
+.vi-business-home .language-hero { padding-block: 64px; }
+.vi-business-home .language-hero h1 { font-size: clamp(2rem, 4.6vw, 4.2rem); line-height: 1.15; margin-bottom: 24px; }
+.vi-business-home .language-hero__lead { font-size: 1.0625rem; margin: 24px 0 0; }
+.vi-business-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.vi-business-actions .button { min-height: 48px; letter-spacing: 0; }
+.vi-business-start { background: var(--sand); scroll-margin-top: 130px; }
+.vi-business-task-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 32px; }
+.vi-business-task-grid article { padding: 28px; border: 1px solid var(--line); background: var(--white); }
+.vi-business-task-grid h3 { font-family: var(--serif); font-size: clamp(1.35rem, 2vw, 1.7rem); line-height: 1.35; margin: 14px 0 18px; }
+.vi-business-task-grid h3 a { text-decoration: underline; text-underline-offset: 5px; }
+.vi-business-task-grid p { color: var(--ink-soft); margin: 14px 0 0; }
+.vi-business-secondary { margin: 24px 0 0; text-decoration: underline; text-underline-offset: 4px; }
+.vi-business-steps li { padding-block: 8px; }
+.vi-general-reading { border-top: 1px solid var(--line); }
+.vi-general-reading .content-section { background: var(--white); }
+@media (max-width: 700px) {
+  .vi-business-home .language-hero { padding-block: 32px; }
+  .vi-business-home .language-hero__grid { gap: 32px; }
+  .vi-business-home .language-hero h1 { font-size: clamp(2rem, 7vw, 2.75rem); }
+  .vi-business-task-grid { grid-template-columns: 1fr; gap: 18px; }
+  .vi-business-task-grid article { padding: 24px 20px; }
+}

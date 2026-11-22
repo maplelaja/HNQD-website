@@ -84,6 +84,7 @@ export default function FengLiuVietnamesePage() {
             <p><a href="https://www.amazon.com/dp/3659394726" target="_blank" rel="noreferrer">Xem sách trên Amazon</a></p>
             <p>Dịch vụ pháp lý cụ thể được cung cấp theo phạm vi ủy quyền, điều kiện hành nghề và hợp đồng dịch vụ chính thức.</p>
             <VietnameseContact />
+            <p><Link href="/vi/thong-tin-phap-ly#liu-vietnam">Xem giấy phép hành nghề và cách đối chiếu</Link></p>
             <Link className="button button--dark" href="/vi/lien-he">
               Liên hệ đội ngũ <span aria-hidden="true">↗</span>
             </Link>

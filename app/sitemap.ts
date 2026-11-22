@@ -1,3 +1,4 @@
+import { workPermitGuide, workPermitPath } from '@/lib/work-permit-guide';
 import type { MetadataRoute } from "next";
 import seriesData from "@/content/legal-series.json";
 import { chinaServices } from "@/lib/china-services";
@@ -10,6 +11,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     "",
     "/about",
+    "/credentials",
+    "/vi/thong-tin-phap-ly",
+    workPermitGuide.basePath,
+    ...workPermitGuide.chapters.map(c => workPermitPath(c.slug)),
+    "/privacy",
+    "/terms",
+    "/resources",
+    "/resources/vietnam-employment-document-checklist",
+    "/resources/vietnam-contract-dispute-evidence",
     "/services",
     "/services/international-guarantees",
     ...vietnamServices.map(service => vietnamServicePath(service.slug)),
@@ -19,6 +29,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/professionals/feng-liu",
     "/vi",
     "/vi/gioi-thieu",
+    "/vi/chinh-sach-bao-mat",
+    "/vi/dieu-khoan-su-dung",
     "/vi/dich-vu",
     ...chinaServices.map(s => `/vi/dich-vu/${s.slug}`),
     "/vi/doi-ngu",
@@ -41,6 +53,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return routes.map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified: new Date(
+      ["/privacy", "/terms", "/vi/chinh-sach-bao-mat", "/vi/dieu-khoan-su-dung", "/resources", "/resources/vietnam-employment-document-checklist", "/resources/vietnam-contract-dispute-evidence", "/insights", "/insights/vietnam-tax", "/insights/vietnam-securities", "/vi", "/vi/goc-nhin", "/about", "/vi/gioi-thieu", "/credentials", "/vi/thong-tin-phap-ly", "/professionals/chen-jinlin", "/professionals/feng-liu", "/vi/chuyen-gia/chen-jinlin", "/vi/chuyen-gia/feng-liu"].includes(route) || route.startsWith(workPermitGuide.basePath) ? "2026-11-22" :
+      ["/about", "/vi/gioi-thieu", "/privacy", "/terms", "/vi/chinh-sach-bao-mat", "/vi/dieu-khoan-su-dung", "/insights/vietnam-securities", "/insights/vietnam-tax"].includes(route) || route.startsWith("/resources") ||
       route === "/contact" || route === "/vi/lien-he" || route === "/vi/doi-ngu" || route === "/services" ||
       vietnamServices.some(service => route === vietnamServicePath(service.slug)) ||
       route === "/insights" || route.startsWith("/insights/vietnam-") && route !== "/insights/vietnam-securities" && route !== "/insights/vietnam-tax" ||

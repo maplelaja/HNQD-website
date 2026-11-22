@@ -1,0 +1,77 @@
+{
+  "source": "Huong-dan-thi-thuc-lao-dong-va-giay-phep-lao-dong-Trung-Quoc-VN.docx",
+  "sha256": "0fe2090c7bb2a9b1862641e685f8800b60b9ac49882cbb1f1f2003874fa4057b",
+  "chapterCount": 8,
+  "tableCount": 8,
+  "nonemptyParagraphCount": 80,
+  "edits": [
+    {
+      "before": "Hướng dẫn áp dụng cho công dân Việt Nam và đơn vị sử dụng lao động dự kiến làm việc tại Trung Quốc từ 90 ngày trở lên (không bao gồm 90 ngày); trường hợp làm việc từ 90 ngày trở xuống (bao gồm 90 ngày) thực hiện theo thủ tục cấp phép lao động ngắn hạn, các điểm khác biệt được nêu tại Phần I.",
+      "after": "Hướng dẫn áp dụng cho công dân Việt Nam và đơn vị sử dụng lao động dự kiến làm việc tại Trung Quốc trên 90 ngày; trường hợp làm việc từ 90 ngày trở xuống (bao gồm 90 ngày) thực hiện theo thủ tục cấp phép lao động ngắn hạn, các điểm khác biệt được nêu tại Phần I."
+    },
+    {
+      "before": "1. Làm việc từ 90 ngày trở lên: đơn vị sử dụng lao động xin Thông báo giấy phép lao động → xin thị thực loại Z → sau khi nhập cảnh nhận thẻ bảo hiểm xã hội điện tử có thông tin giấy phép lao động → xin thẻ cư trú loại lao động; giấy tờ chứng minh việc làm hợp pháp là “giấy phép lao động (thẻ bảo hiểm xã hội điện tử) + thẻ cư trú loại lao động”.",
+      "after": "1. Làm việc trên 90 ngày: đơn vị sử dụng lao động xin Thông báo giấy phép lao động → xin thị thực loại Z → sau khi nhập cảnh nhận thẻ bảo hiểm xã hội điện tử có thông tin giấy phép lao động → xin thẻ cư trú loại lao động; giấy tờ chứng minh việc làm hợp pháp là “giấy phép lao động (thẻ bảo hiểm xã hội điện tử) + thẻ cư trú loại lao động”."
+    },
+    {
+      "before": "2. Làm việc từ 90 ngày trở xuống (bao gồm 90 ngày): đơn vị sử dụng lao động xin Thông báo ghi rõ ngày bắt đầu và ngày kết thúc → xin thị thực loại Z trước ngày bắt đầu ghi trong Thông báo → làm việc trong thời hạn ghi trong Thông báo; nếu thời gian lưu trú của thị thực không quá 30 ngày thì không phải làm thẻ cư trú loại lao động, nếu trên 30 ngày (bao gồm 30 ngày) vẫn phải làm.",
+      "after": "2. Làm việc từ 90 ngày trở xuống (bao gồm 90 ngày): đơn vị sử dụng lao động xin Thông báo ghi rõ ngày bắt đầu và ngày kết thúc → xin thị thực loại Z trước ngày bắt đầu ghi trong Thông báo → làm việc trong thời hạn ghi trong Thông báo; nếu thời gian lưu trú của thị thực không quá 30 ngày thì không phải làm thẻ cư trú loại lao động, nếu trên 30 ngày vẫn phải làm."
+    },
+    {
+      "before": "Làm việc dài hạn\n(từ 90 ngày trở lên)",
+      "after": "Làm việc dài hạn\n(trên 90 ngày)"
+    },
+    {
+      "before": "Thời gian lưu trú không quá 30 ngày thì không phải làm; trên 30 ngày (gồm 30 ngày) thì phải làm",
+      "after": "Thời gian lưu trú không quá 30 ngày thì không phải làm; trên 30 ngày thì phải làm"
+    },
+    {
+      "before": "Thẻ cư trú loại lao động phải nộp giấy phép lao động; xin thẻ cư trú có hiệu lực trên 1 năm phải nộp giấy khám sức khỏe, giấy này có hiệu lực 6 tháng kể từ ngày cấp",
+      "after": "Thẻ cư trú loại lao động phải nộp giấy phép lao động; xin thẻ cư trú có hiệu lực từ 1 năm trở lên phải nộp giấy khám sức khỏe, giấy này có hiệu lực 6 tháng kể từ ngày cấp"
+    },
+    {
+      "before": "Có bằng cử nhân trở lên và trên 2 năm kinh nghiệm liên quan, độ tuổi không quá 60; có chứng chỉ kỹ năng nghề phổ biến quốc tế hoặc thuộc diện kỹ năng khan hiếm; là giáo viên ngoại ngữ; thu nhập bình quân không thấp hơn 4 lần thu nhập bình quân xã hội của địa phương năm trước; chuyên gia thuộc diện quy định của nhà nước hoặc thực hiện dự án; tổng điểm từ 60 điểm trở lên",
+      "after": "Có bằng cử nhân trở lên và ít nhất 2 năm kinh nghiệm liên quan, độ tuổi không quá 60; có chứng chỉ kỹ năng nghề phổ biến quốc tế hoặc thuộc diện kỹ năng khan hiếm; là giáo viên ngoại ngữ; thu nhập bình quân không thấp hơn 4 lần thu nhập bình quân xã hội của địa phương năm trước; chuyên gia thuộc diện quy định của nhà nước hoặc thực hiện dự án; tổng điểm từ 60 điểm trở lên"
+    },
+    {
+      "before": "Hạn chế theo nhu cầu thị trường; lộ trình bằng cử nhân về nguyên tắc không quá 60 tuổi; từ năm 2026 nhiều địa phương thắt chặt",
+      "after": "Hạn chế theo nhu cầu thị trường; lộ trình bằng cử nhân về nguyên tắc không quá 60 tuổi; xác nhận điều kiện cụ thể với cơ quan tiếp nhận"
+    },
+    {
+      "before": "2. Độ tuổi. Loại A không giới hạn độ tuổi; lộ trình “cử nhân trở lên + 2 năm kinh nghiệm” của loại B quy định rõ không quá 60 tuổi. Từ năm 2026, nhiều địa phương áp dụng cách thắt chặt: người trên 60 tuổi xin mới loại B về nguyên tắc không được chấp nhận, việc gia hạn thường chỉ được một lần và không quá 1 năm, tiêu chuẩn như nhau với nam và nữ; một số nơi vẫn còn dư địa cho người đạt điểm nhưng đã thu hẹp rõ rệt. Cách làm trên là quan điểm thực hiện của địa phương, chưa thấy sửa đổi thống nhất ở cấp nhà nước, nên trước khi làm hồ sơ phải xác nhận với cơ quan tiếp nhận.",
+      "after": "2. Độ tuổi. Loại A không giới hạn độ tuổi; lộ trình “cử nhân trở lên + 2 năm kinh nghiệm” của loại B quy định rõ không quá 60 tuổi. Việc tiếp nhận hoặc gia hạn cho người trên 60 tuổi cần xác nhận với cơ quan tiếp nhận theo lộ trình cụ thể; không áp dụng một giới hạn gia hạn chung cho mọi địa phương. Cách làm trên là quan điểm thực hiện của địa phương, chưa thấy sửa đổi thống nhất ở cấp nhà nước, nên trước khi làm hồ sơ phải xác nhận với cơ quan tiếp nhận."
+    },
+    {
+      "before": "Bảng 4. Danh mục hồ sơ xin Thông báo giấy phép lao động (làm việc từ 90 ngày trở lên)",
+      "after": "Bảng 4. Danh mục hồ sơ xin Thông báo giấy phép lao động (làm việc trên 90 ngày)"
+    },
+    {
+      "before": "Giấy khám sức khỏe không thuộc hồ sơ xin thị thực loại Z. Theo Điều 16 Quy định về quản lý việc nhập cảnh, xuất cảnh của người nước ngoài, giấy khám sức khỏe là tài liệu nộp khi xin thẻ cư trú có hiệu lực trên 1 năm; giấy khám sức khỏe ở giai đoạn xin giấy phép có thể áp dụng cơ chế cam kết và bổ sung sau khi nhập cảnh.",
+      "after": "Giấy khám sức khỏe không thuộc hồ sơ xin thị thực loại Z. Theo Điều 16 Quy định về quản lý việc nhập cảnh, xuất cảnh của người nước ngoài, giấy khám sức khỏe là tài liệu nộp khi xin thẻ cư trú có hiệu lực từ 1 năm trở lên; giấy khám sức khỏe ở giai đoạn xin giấy phép có thể áp dụng cơ chế cam kết và bổ sung sau khi nhập cảnh."
+    },
+    {
+      "before": "Nộp khi xin thẻ cư trú có hiệu lực trên 1 năm, thời điểm cấp trong vòng 6 tháng",
+      "after": "Nộp khi xin thẻ cư trú có hiệu lực từ 1 năm trở lên, thời điểm cấp trong vòng 6 tháng"
+    },
+    {
+      "before": "Hiệu lực của thẻ cư trú không tương ứng trực tiếp với thời hạn hợp đồng mà được chia theo nhóm người: người làm việc tại đơn vị đã đăng ký có uy tín tốt có thể được cấp không quá 2 năm; người khác không quá 1 năm; nhân tài cao cấp nước ngoài, chuyên gia khan hiếm cấp thiết và nhà đầu tư có thể được cấp không quá 5 năm. Cách diễn đạt “hiệu lực 1–5 năm, trùng với thời hạn hợp đồng” trong bản gốc đã bỏ qua quy tắc chia nhóm này. Việc gia hạn phải được đề nghị trong 30 ngày trước khi hết hiệu lực.",
+      "after": "Hiệu lực của thẻ cư trú không tương ứng trực tiếp với thời hạn hợp đồng mà được chia theo nhóm người: người làm việc tại đơn vị đã đăng ký có uy tín tốt có thể được cấp không quá 2 năm; người khác không quá 1 năm; nhân tài cao cấp nước ngoài, chuyên gia khan hiếm cấp thiết và nhà đầu tư có thể được cấp không quá 5 năm. Cách diễn đạt “hiệu lực 1–5 năm, trùng với thời hạn hợp đồng” trong bản gốc đã bỏ qua quy tắc chia nhóm này. Việc gia hạn phải được đề nghị chậm nhất 30 ngày trước khi hết hiệu lực."
+    },
+    {
+      "before": "2. Giấy phép hết hạn mà không gia hạn. Việc gia hạn giấy phép lao động phải được đề nghị trong 30 ngày trước khi hết hiệu lực, hệ thống có thể tiếp nhận sớm nhất trong 90 ngày trước khi hết hiệu lực; tiếp tục làm việc sau khi giấy phép hết hiệu lực là làm việc bất hợp pháp.",
+      "after": "2. Giấy phép hết hạn mà không gia hạn. Việc gia hạn giấy phép lao động phải được đề nghị chậm nhất 30 ngày trước khi hết hiệu lực, hệ thống có thể tiếp nhận sớm nhất trong 90 ngày trước khi hết hiệu lực; tiếp tục làm việc sau khi giấy phép hết hiệu lực là làm việc bất hợp pháp."
+    },
+    {
+      "before": "Giấy khám sức khỏe không phải hồ sơ xin thị thực Z; chỉ nộp khi xin thẻ cư trú có hiệu lực trên 1 năm, và có hiệu lực 6 tháng kể từ ngày cấp",
+      "after": "Giấy khám sức khỏe không phải hồ sơ xin thị thực Z; chỉ nộp khi xin thẻ cư trú có hiệu lực từ 1 năm trở lên, và có hiệu lực 6 tháng kể từ ngày cấp"
+    },
+    {
+      "before": "Từ năm 2026 nhiều địa phương thắt chặt độ tuổi loại B: người trên 60 tuổi xin mới về nguyên tắc không được chấp nhận, gia hạn thường chỉ một lần và không quá 1 năm; loại A không giới hạn tuổi. Cách làm này là quan điểm địa phương, chưa thấy sửa đổi thống nhất ở cấp nhà nước, phải xác nhận từng nơi",
+      "after": "Lộ trình thông thường của loại B có điều kiện tuổi; cần xác nhận việc tiếp nhận và gia hạn cho người trên 60 tuổi ở địa phương. Loại A không giới hạn tuổi theo tiêu chuẩn phân loại. Cách làm này là quan điểm địa phương, chưa thấy sửa đổi thống nhất ở cấp nhà nước, phải xác nhận từng nơi"
+    },
+    {
+      "before": "Chia theo nhóm: người thông thường không quá 1 năm; người tại đơn vị đã đăng ký có uy tín tốt không quá 2 năm; nhân tài cao cấp, chuyên gia khan hiếm cấp thiết và nhà đầu tư không quá 5 năm; gia hạn phải đề nghị trong 30 ngày trước khi hết hiệu lực",
+      "after": "Chia theo nhóm: người thông thường không quá 1 năm; người tại đơn vị đã đăng ký có uy tín tốt không quá 2 năm; nhân tài cao cấp, chuyên gia khan hiếm cấp thiết và nhà đầu tư không quá 5 năm; gia hạn phải đề nghị chậm nhất 30 ngày trước khi hết hiệu lực"
+    }
+  ]
+}

@@ -1,0 +1,709 @@
+{
+  "title": "Hướng dẫn thị thực lao động và giấy phép lao động Trung Quốc cho công dân Việt Nam",
+  "basePath": "/vi/thi-thuc-lao-dong-trung-quoc",
+  "sourceUpdated": "2026-11-19",
+  "published": "2026-11-22",
+  "intro": [
+    "Hướng dẫn này được biên soạn trên cơ sở Luật Quản lý xuất nhập cảnh của Cộng hòa Nhân dân Trung Hoa, Quy định về quản lý việc nhập cảnh, xuất cảnh của người nước ngoài (sửa đổi năm 2025, Nghị định số 814 của Quốc vụ viện), Tiêu chuẩn phân loại người nước ngoài đến Trung Quốc làm việc (áp dụng thử), Hướng dẫn dịch vụ cấp giấy phép lao động cho người nước ngoài (tạm thời), Thông tư số 75 năm 2024 của Bộ Nhân lực và An sinh xã hội về việc tích hợp giấy phép lao động với thẻ bảo hiểm xã hội (人社部发〔2024〕75号), Thông tư số 141 năm 2025 về “một việc làm, một lần giải quyết” (人社厅函〔2025〕141号), Công ước về việc miễn hợp pháp hóa đối với giấy tờ công của nước ngoài (sau đây gọi là Công ước Apostille) và Nghị định số 293/2026/NĐ-CP của Việt Nam.",
+    "Công dân Việt Nam áp dụng cùng một chế độ cấp giấy phép lao động như công dân các quốc gia khác, không có điều khoản miễn trừ riêng. Hai thay đổi quan trọng nhất trong năm 2026 gồm: thứ nhất, việc tích hợp giấy phép lao động vào thẻ bảo hiểm xã hội đã được triển khai toàn diện, thông tin giấy phép lao động được ghi nhận trên thẻ bảo hiểm xã hội điện tử; thứ hai, Công ước Apostille có hiệu lực đối với Việt Nam từ ngày 11/9/2026, giấy tờ công của Việt Nam chỉ cần chứng nhận Apostille là có thể sử dụng tại Trung Quốc.",
+    "Hướng dẫn áp dụng cho công dân Việt Nam và đơn vị sử dụng lao động dự kiến làm việc tại Trung Quốc trên 90 ngày; trường hợp làm việc từ 90 ngày trở xuống (bao gồm 90 ngày) thực hiện theo thủ tục cấp phép lao động ngắn hạn, các điểm khác biệt được nêu tại Phần I."
+  ],
+  "chapters": [
+    {
+      "slug": "giay-to-va-lo-trinh",
+      "title": "I. QUY ĐỊNH CHUNG: TRƯỚC HẾT PHẢI XÁC ĐỊNH VAI TRÒ CỦA TỪNG GIẤY TỜ",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "1.1. Hai giấy tờ cốt lõi của việc làm hợp pháp"
+        },
+        {
+          "type": "paragraph",
+          "text": "Theo Điều 41 Luật Quản lý xuất nhập cảnh, người nước ngoài làm việc tại Trung Quốc phải có giấy phép lao động và thẻ cư trú loại lao động; mọi tổ chức, cá nhân không được tuyển dụng người nước ngoài chưa có hai giấy tờ này. Từ ngày 1/12/2024, giấy phép lao động cho người nước ngoài được tích hợp với thẻ bảo hiểm xã hội, thông tin giấy phép được ghi nhận trên thẻ bảo hiểm xã hội vật lý và thẻ điện tử; sau khi nhập cảnh không còn cấp giấy phép lao động vật lý (Thông tư 75/2024). Theo chế độ hiện hành, giấy phép lao động tồn tại dưới hình thức thẻ bảo hiểm xã hội điện tử có ghi thông tin giấy phép lao động."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thông báo giấy phép lao động cho người nước ngoài là văn bản phê duyệt do cơ quan nhân lực và an sinh xã hội (cơ quan quản lý công tác chuyên gia nước ngoài) cấp trực tuyến ở giai đoạn nộp hồ sơ từ nước ngoài, có hiệu lực 3 tháng kể từ ngày cấp. Văn bản này dùng để xin thị thực loại Z và làm thẻ cư trú loại lao động; bản thân nó không phải là giấy tờ cho phép làm việc tại Trung Quốc."
+        },
+        {
+          "type": "paragraph",
+          "text": "Theo đó, chuỗi giấy tờ để làm việc hợp pháp tại Trung Quốc được diễn đạt như sau:"
+        },
+        {
+          "type": "paragraph",
+          "text": "1. Làm việc trên 90 ngày: đơn vị sử dụng lao động xin Thông báo giấy phép lao động → xin thị thực loại Z → sau khi nhập cảnh nhận thẻ bảo hiểm xã hội điện tử có thông tin giấy phép lao động → xin thẻ cư trú loại lao động; giấy tờ chứng minh việc làm hợp pháp là “giấy phép lao động (thẻ bảo hiểm xã hội điện tử) + thẻ cư trú loại lao động”."
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Làm việc từ 90 ngày trở xuống (bao gồm 90 ngày): đơn vị sử dụng lao động xin Thông báo ghi rõ ngày bắt đầu và ngày kết thúc → xin thị thực loại Z trước ngày bắt đầu ghi trong Thông báo → làm việc trong thời hạn ghi trong Thông báo; nếu thời gian lưu trú của thị thực không quá 30 ngày thì không phải làm thẻ cư trú loại lao động, nếu trên 30 ngày vẫn phải làm."
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Thị thực loại Z giải quyết việc “nhập cảnh”, thẻ cư trú giải quyết việc “cư trú”, giấy phép lao động giải quyết “tư cách làm việc”; ba giấy tờ có chức năng khác nhau, không thể thay thế nhau và cũng không tồn tại kiểu cộng gộp “thiếu một là bất hợp pháp”."
+        },
+        {
+          "type": "heading",
+          "text": "1.2. Hai lộ trình thực hiện"
+        },
+        {
+          "type": "table",
+          "caption": "Bảng 1. Hai lộ trình làm việc tại Trung Quốc của công dân Việt Nam",
+          "rows": [
+            [
+              "Lộ trình",
+              "Giai đoạn tại nước ngoài",
+              "Giai đoạn sau khi nhập cảnh",
+              "Thẻ cư trú"
+            ],
+            [
+              "Làm việc dài hạn\n(trên 90 ngày)",
+              "Xin Thông báo giấy phép lao động (hiệu lực 3 tháng); dùng Thông báo để xin thị thực loại Z",
+              "Khai báo lưu trú trong 24 giờ; khám sức khỏe; xin giấy phép lao động và nhận thẻ bảo hiểm xã hội điện tử trong 15 ngày kể từ ngày nhập cảnh; đăng ký bảo hiểm xã hội",
+              "Xin thẻ cư trú loại lao động trong 30 ngày kể từ ngày nhập cảnh"
+            ],
+            [
+              "Làm việc ngắn hạn\n(từ 90 ngày trở xuống, gồm 90 ngày)",
+              "Xin Thông báo ghi rõ ngày bắt đầu, ngày kết thúc; phải xin thị thực loại Z trước ngày bắt đầu ghi trong Thông báo",
+              "Làm việc theo thời hạn và địa điểm ghi trong Thông báo; có thể làm việc cho nhiều đơn vị nhưng phải khai báo đầy đủ địa điểm khi nộp hồ sơ",
+              "Thời gian lưu trú không quá 30 ngày thì không phải làm; trên 30 ngày thì phải làm"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "1.3. Căn cứ pháp lý"
+        },
+        {
+          "type": "table",
+          "caption": "Bảng 2. Các căn cứ pháp lý chính và điều khoản tương ứng",
+          "rows": [
+            [
+              "STT",
+              "Văn bản và điều khoản",
+              "Nội dung cốt lõi",
+              "Vai trò trong hướng dẫn"
+            ],
+            [
+              "1",
+              "Luật Quản lý xuất nhập cảnh, Điều 41",
+              "Người nước ngoài làm việc phải có giấy phép lao động và thẻ cư trú loại lao động; cấm tuyển dụng người không có giấy tờ",
+              "Xác lập nguyên tắc “hai giấy tờ”"
+            ],
+            [
+              "2",
+              "Luật Quản lý xuất nhập cảnh, Điều 30",
+              "Phải xin thẻ cư trú trong 30 ngày kể từ ngày nhập cảnh; thẻ cư trú loại lao động có hiệu lực tối thiểu 90 ngày, tối đa 5 năm",
+              "Thời hạn nộp hồ sơ và giới hạn hiệu lực"
+            ],
+            [
+              "3",
+              "Luật Quản lý xuất nhập cảnh, Điều 39",
+              "Cư trú ngoài khách sạn: khai báo lưu trú trong 24 giờ kể từ khi nhận phòng",
+              "Nghĩa vụ đầu tiên sau nhập cảnh"
+            ],
+            [
+              "4",
+              "Luật Quản lý xuất nhập cảnh, Điều 43, 80, 62",
+              "Định nghĩa và xử phạt hành vi làm việc bất hợp pháp; bị trục xuất thì cấm nhập cảnh từ 1 đến 5 năm",
+              "Căn cứ xử lý vi phạm"
+            ],
+            [
+              "5",
+              "Quy định quản lý nhập cảnh, xuất cảnh của người nước ngoài (sửa đổi 2025, Nghị định 814), Điều 7",
+              "Xin thị thực loại Z phải nộp giấy phép lao động và các tài liệu chứng minh theo quy định",
+              "Căn cứ pháp lý về hồ sơ thị thực Z"
+            ],
+            [
+              "6",
+              "Cùng Quy định, Điều 16",
+              "Thẻ cư trú loại lao động phải nộp giấy phép lao động; xin thẻ cư trú có hiệu lực từ 1 năm trở lên phải nộp giấy khám sức khỏe, giấy này có hiệu lực 6 tháng kể từ ngày cấp",
+              "Điều kiện và thời hạn của giấy khám sức khỏe"
+            ],
+            [
+              "7",
+              "Tiêu chuẩn phân loại người nước ngoài đến Trung Quốc làm việc (áp dụng thử), kèm Công văn 40/2017",
+              "Phân loại A, B, C và cách tính điểm",
+              "Xác định loại và lộ trình"
+            ],
+            [
+              "8",
+              "Hướng dẫn dịch vụ cấp giấy phép lao động cho người nước ngoài (tạm thời)",
+              "Danh mục hồ sơ; sơ duyệt 5 ngày làm việc, thẩm tra 10 ngày làm việc; xin giấy phép trong 15 ngày sau khi nhập cảnh",
+              "Hồ sơ và thời hạn cụ thể"
+            ],
+            [
+              "9",
+              "Thông tư 75/2024 (ngày 27/10/2024) của Bộ Nhân lực và An sinh xã hội",
+              "Từ ngày 1/12/2024 tích hợp giấy phép vào thẻ bảo hiểm xã hội, không cấp giấy phép vật lý; dùng Thông báo hoặc thẻ bảo hiểm xã hội điện tử để làm thẻ cư trú",
+              "Hình thức giấy phép hiện hành"
+            ],
+            [
+              "10",
+              "Thông tư 141/2025 (ngày 8/9/2025) và danh mục “một việc làm, một lần giải quyết” năm 2026",
+              "Liên thông giấy phép lao động, đăng ký bảo hiểm xã hội và xét duyệt chức danh nghề nghiệp; thời gian cấp phép bình quân toàn quốc giảm còn khoảng 6 ngày làm việc",
+              "Biện pháp tạo thuận lợi mới nhất"
+            ],
+            [
+              "11",
+              "Công ước Apostille",
+              "Trung Quốc áp dụng từ ngày 7/11/2023; Việt Nam áp dụng từ ngày 11/9/2026; giấy tờ công của nước thành viên chỉ cần chứng nhận Apostille, không cần hợp pháp hóa lãnh sự",
+              "Cách thức chứng nhận giấy tờ nước ngoài"
+            ],
+            [
+              "12",
+              "Nghị định số 293/2026/NĐ-CP và Thông tư số 12/2026/TT-BNG của Việt Nam",
+              "Quy định cơ quan cấp, trình tự và thời hạn cấp chứng nhận Apostille tại Việt Nam",
+              "Căn cứ phía Việt Nam"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Quy định về việc làm của người nước ngoài tại Trung Quốc (sửa đổi năm 2017) vẫn là một trong những nguồn của chế độ tuyển dụng người nước ngoài, nhưng thủ tục cấp giấy chứng nhận việc làm và giấy phép đã được thay thế bằng chế độ cấp giấy phép lao động hiện hành, nên khi áp dụng cần căn cứ vào các văn bản số 5 đến số 9 trong bảng trên. Ngoài ra, lần sửa đổi năm 2025 đã bổ sung thị thực loại K (cấp cho nhân tài khoa học công nghệ trẻ nhập cảnh), số thứ tự các mục của thị thực loại Z cũng theo đó thay đổi, do vậy nên trích dẫn theo nội dung điều khoản thay vì theo số thứ tự cũ."
+        }
+      ]
+    },
+    {
+      "slug": "phan-loai-a-b-c",
+      "title": "II. TIÊU CHUẨN PHÂN LOẠI: QUYẾT ĐỊNH LỘ TRÌNH, THỜI HẠN VÀ MỨC ĐỘ HỒ SƠ",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "2.1. Điều kiện xác định loại A, B, C"
+        },
+        {
+          "type": "table",
+          "caption": "Bảng 3. Tiêu chuẩn phân loại giấy phép lao động cho người nước ngoài",
+          "rows": [
+            [
+              "Loại",
+              "Điều kiện (chỉ cần thỏa mãn một điều kiện)",
+              "Số lượng và độ tuổi",
+              "Thời hạn thẩm tra tham khảo"
+            ],
+            [
+              "Loại A\nNhân tài cao cấp nước ngoài",
+              "Thuộc chương trình thu hút nhân tài trong nước; đáp ứng tiêu chuẩn thành tựu chuyên môn được quốc tế công nhận; phù hợp nhu cầu vị trí khuyến khích theo định hướng thị trường (bao gồm thu nhập bình quân không thấp hơn 6 lần thu nhập bình quân xã hội của địa phương năm trước); nhân tài khởi nghiệp, đổi mới sáng tạo; nhân tài trẻ xuất sắc dưới 40 tuổi làm nghiên cứu sau tiến sĩ tại trường đại học hàng đầu ở nước ngoài hoặc trong nước; tổng điểm từ 85 điểm trở lên",
+              "Không giới hạn số lượng; không giới hạn độ tuổi và kinh nghiệm làm việc",
+              "Kênh ưu tiên, chấp nhận hồ sơ còn thiếu bổ sung sau; nhiều địa phương cam kết ra quyết định trong 5 ngày làm việc"
+            ],
+            [
+              "Loại B\nChuyên gia nước ngoài",
+              "Có bằng cử nhân trở lên và ít nhất 2 năm kinh nghiệm liên quan, độ tuổi không quá 60; có chứng chỉ kỹ năng nghề phổ biến quốc tế hoặc thuộc diện kỹ năng khan hiếm; là giáo viên ngoại ngữ; thu nhập bình quân không thấp hơn 4 lần thu nhập bình quân xã hội của địa phương năm trước; chuyên gia thuộc diện quy định của nhà nước hoặc thực hiện dự án; tổng điểm từ 60 điểm trở lên",
+              "Hạn chế theo nhu cầu thị trường; lộ trình bằng cử nhân về nguyên tắc không quá 60 tuổi; xác nhận điều kiện cụ thể với cơ quan tiếp nhận",
+              "Pháp định 20 ngày làm việc; nhiều địa phương cam kết 10–15 ngày làm việc"
+            ],
+            [
+              "Loại C\nNgười nước ngoài khác",
+              "Người nước ngoài đáp ứng quy định hiện hành về việc làm của người nước ngoài tại Trung Quốc; người làm việc tạm thời, ngắn hạn (không quá 90 ngày); người thuộc diện quản lý theo hạn ngạch (thanh niên nước ngoài đến thực tập theo hiệp định liên chính phủ, lưu học sinh và sinh viên tốt nghiệp đại học nước ngoài đáp ứng điều kiện, lao động đánh bắt xa bờ và các lĩnh vực đặc biệt khác)",
+              "Số lượng theo quy định của nhà nước; người làm việc ngắn hạn làm việc theo thời hạn ghi trong Thông báo",
+              "Xét theo hạn ngạch và thủ tục ngắn hạn"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "2.2. Ba cách hiểu dễ sai"
+        },
+        {
+          "type": "paragraph",
+          "text": "1. Cách tính tiền lương. Tiêu chuẩn sử dụng cụm “thu nhập bình quân không thấp hơn 6 lần hoặc 4 lần thu nhập bình quân xã hội của địa phương năm trước”, đây là thu nhập tính theo năm, không phải “bội số của lương tháng”. Trên thực tế, cơ quan tiếp nhận đối chiếu mức thu nhập năm ghi trong hợp đồng lao động, hồ sơ thuế thu nhập cá nhân và bản ghi đóng bảo hiểm xã hội, nên điều khoản tiền lương trong hợp đồng, mức thu nhập năm khai trong biểu mẫu và hồ sơ thuế phải thống nhất với nhau; nếu chỉ lấy “lương tháng × 12” để điền ngược lại thì rất dễ bị coi là khai không đúng trong khâu kiểm tra."
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Độ tuổi. Loại A không giới hạn độ tuổi; lộ trình “cử nhân trở lên + 2 năm kinh nghiệm” của loại B quy định rõ không quá 60 tuổi. Việc tiếp nhận hoặc gia hạn cho người trên 60 tuổi cần xác nhận với cơ quan tiếp nhận theo lộ trình cụ thể; không áp dụng một giới hạn gia hạn chung cho mọi địa phương. Cách làm trên là quan điểm thực hiện của địa phương, chưa thấy sửa đổi thống nhất ở cấp nhà nước, nên trước khi làm hồ sơ phải xác nhận với cơ quan tiếp nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Tính điểm và quan hệ thay thế. Đạt từ 85 điểm trở lên có thể nộp theo loại A, đạt từ 60 điểm trở lên có thể nộp theo loại B; đạt điểm có thể thay thế ngưỡng tiền lương, trong đó trình độ học vấn, số năm công tác, độ tuổi, trình độ tiếng Trung, định hướng công việc đều là yếu tố tính điểm và phải cung cấp tài liệu chứng minh cho từng yếu tố. Do vậy, cách nói “không đạt ngưỡng lương là bị hệ thống chặn ngay” là chưa đầy đủ, người nộp đơn phù hợp lộ trình tính điểm vẫn có thể nộp."
+        }
+      ]
+    },
+    {
+      "slug": "quy-trinh-va-ho-so",
+      "title": "III. QUY TRÌNH THỰC HIỆN: BỐN GIAI ĐOẠN",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "3.1. Giai đoạn 1: Đơn vị sử dụng lao động xin Thông báo giấy phép lao động"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đơn vị sử dụng lao động trước hết đăng ký đơn vị trên Nền tảng dịch vụ hành chính an sinh xã hội và nhân lực toàn quốc (www.12333.gov.cn), sau đó vào “Hệ thống dịch vụ quản lý việc làm của người nước ngoài đến Trung Quốc” để khai trực tuyến. Cơ quan tiếp nhận hoàn thành sơ duyệt trong 5 ngày làm việc kể từ ngày nộp hồ sơ; khi hồ sơ đầy đủ thì chuyển sang tiếp nhận và thẩm tra; sau khi thẩm tra đạt, hệ thống cấp trực tuyến Thông báo giấy phép lao động cho đơn vị tải về và giao cho người nộp đơn. Thời hạn pháp định là 20 ngày làm việc; sau khi tích hợp giấy phép vào thẻ bảo hiểm xã hội và triển khai “một việc làm, một lần giải quyết”, thời gian cấp phép bình quân toàn quốc đã giảm còn khoảng 6 ngày làm việc."
+        },
+        {
+          "type": "table",
+          "caption": "Bảng 4. Danh mục hồ sơ xin Thông báo giấy phép lao động (làm việc trên 90 ngày)",
+          "rows": [
+            [
+              "STT",
+              "Tên tài liệu",
+              "Yêu cầu cụ thể"
+            ],
+            [
+              "1",
+              "Đơn xin giấy phép lao động cho người nước ngoài",
+              "Khai trực tuyến, in ra, người nộp đơn ký, đóng dấu của đơn vị sử dụng lao động hoặc con dấu nghiệp vụ đã được ủy quyền và đăng ký"
+            ],
+            [
+              "2",
+              "Hộ chiếu hoặc giấy tờ du lịch quốc tế của người nộp đơn",
+              "Bản quét rõ trang thông tin, thời hạn phải bao trùm thời gian dự kiến làm việc"
+            ],
+            [
+              "3",
+              "Chứng minh kinh nghiệm công tác",
+              "Do đơn vị làm việc trước đây cấp, ghi rõ chức vụ, thời gian bắt đầu và kết thúc, nội dung công việc, có người liên hệ và phương thức liên hệ để xác minh; tài liệu không phải tiếng Trung phải kèm bản dịch tiếng Trung có đóng dấu của đơn vị; loại A thuộc chương trình thu hút nhân tài, đáp ứng tiêu chuẩn thành tựu chuyên môn quốc tế có thể áp dụng cơ chế cam kết"
+            ],
+            [
+              "4",
+              "Bằng cấp học vị cao nhất",
+              "Nếu lấy ở nước ngoài: làm chứng nhận Apostille của Việt Nam, hoặc hợp pháp hóa lãnh sự qua cơ quan đại diện của Trung Quốc tại nước ngoài, cơ quan đại diện của nước cấp bằng tại Trung Quốc, hoặc chứng nhận của cơ quan chứng nhận học vấn Trung Quốc; bốn diện loại A (chương trình thu hút nhân tài, thành tựu chuyên môn quốc tế, vị trí khuyến khích theo định hướng thị trường, nhân tài khởi nghiệp đổi mới) có thể áp dụng cơ chế cam kết"
+            ],
+            [
+              "5",
+              "Chứng nhận không có án tích",
+              "Do cơ quan công an, an ninh, tòa án của nước quốc tịch hoặc nơi thường trú cấp, kèm chứng nhận Apostille (hoặc hợp pháp hóa lãnh sự); thời điểm cấp phải trong vòng 6 tháng; loại A áp dụng cơ chế cam kết; không tiếp nhận chứng nhận chỉ mang tính tuyên thệ của cá nhân"
+            ],
+            [
+              "6",
+              "Giấy khám sức khỏe",
+              "Do cơ quan kiểm dịch Trung Quốc cấp, hoặc do cơ sở y tế nước ngoài được cơ quan này công nhận cấp; thời điểm cấp phải trong vòng 6 tháng; trước khi nhập cảnh có thể áp dụng cơ chế cam kết, sau khi nhập cảnh phải bổ sung giấy xác nhận hoặc giấy chứng nhận sức khỏe do cơ quan trong nước cấp"
+            ],
+            [
+              "7",
+              "Hợp đồng lao động hoặc văn bản bổ nhiệm",
+              "Nộp hợp đồng bằng tiếng Trung, gồm địa điểm làm việc, nội dung công việc, tiền lương, thời gian làm việc tại Trung Quốc, chức vụ và trang ký, đóng dấu; ngày hợp đồng có hiệu lực phải trong vòng 90 ngày kể từ ngày nộp hồ sơ; sau khi được duyệt từ nước ngoài, ngày bắt đầu và kết thúc của hợp đồng không thể sửa, nếu cần thay đổi phải hủy và làm lại"
+            ],
+            [
+              "8",
+              "Hồ sơ thân nhân đi cùng (nếu có)",
+              "Trang thông tin hộ chiếu của thân nhân, chứng minh quan hệ thân nhân; thân nhân từ 18 tuổi trở lên cần thêm báo cáo khám sức khỏe"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Cơ quan tiếp nhận sẽ kiểm tra bản gốc của hợp đồng lao động, chứng minh kinh nghiệm công tác, chứng nhận không có án tích, giấy khám sức khỏe, bằng cấp học vị cao nhất; bản quét không khớp với bản gốc là nguyên nhân bị trả hồ sơ phổ biến nhất, do vậy nên mang theo toàn bộ bản gốc khi nhập cảnh."
+        },
+        {
+          "type": "heading",
+          "text": "3.2. Giai đoạn 2: Xin thị thực loại Z tại Việt Nam"
+        },
+        {
+          "type": "paragraph",
+          "text": "Địa điểm làm thủ tục là Đại sứ quán Trung Quốc tại Việt Nam (Hà Nội), Tổng lãnh sự quán Trung Quốc tại TP. Hồ Chí Minh, hoặc Trung tâm xin thị thực Trung Quốc được ủy quyền. Người nộp đơn phải nộp hồ sơ trong thời hạn hiệu lực 3 tháng của Thông báo giấy phép lao động; với trường hợp làm việc ngắn hạn còn phải nộp không muộn hơn ngày bắt đầu ghi trong Thông báo. Thời hạn hiệu lực nhập cảnh, thời gian lưu trú và số lần nhập cảnh của thị thực do cơ quan cấp thị thực quyết định tùy từng trường hợp."
+        },
+        {
+          "type": "table",
+          "caption": "Bảng 5. Danh mục hồ sơ xin thị thực loại Z",
+          "rows": [
+            [
+              "STT",
+              "Tên tài liệu",
+              "Yêu cầu cụ thể"
+            ],
+            [
+              "1",
+              "Hộ chiếu",
+              "Còn hiệu lực trên 6 tháng kể từ ngày nộp đơn, còn trang trống; bản photocopy trang thông tin"
+            ],
+            [
+              "2",
+              "Mẫu đơn xin thị thực",
+              "Khai trực tuyến “Mẫu đơn xin thị thực Trung Quốc” và ký tên"
+            ],
+            [
+              "3",
+              "Ảnh",
+              "Ảnh chân dung màu nền trắng chụp trong 6 tháng, kích thước 33mm×48mm"
+            ],
+            [
+              "4",
+              "Thông báo giấy phép lao động",
+              "Do cơ quan nhân lực và an sinh xã hội (quản lý công tác chuyên gia nước ngoài) cấp, bản in là đủ"
+            ],
+            [
+              "5",
+              "Chứng minh lưu trú hợp pháp",
+              "Nộp khi không xin tại nước quốc tịch, ví dụ thẻ cư trú tại Việt Nam, giấy phép lao động hoặc chứng minh lưu trú hợp pháp khác"
+            ],
+            [
+              "6",
+              "Thị thực Trung Quốc trước đây",
+              "Người đã từng được cấp thị thực Trung Quốc nộp bản photocopy thị thực cùng loại gần nhất"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Giấy khám sức khỏe không thuộc hồ sơ xin thị thực loại Z. Theo Điều 16 Quy định về quản lý việc nhập cảnh, xuất cảnh của người nước ngoài, giấy khám sức khỏe là tài liệu nộp khi xin thẻ cư trú có hiệu lực từ 1 năm trở lên; giấy khám sức khỏe ở giai đoạn xin giấy phép có thể áp dụng cơ chế cam kết và bổ sung sau khi nhập cảnh."
+        },
+        {
+          "type": "heading",
+          "text": "3.3. Giai đoạn 3: Bốn việc phải làm trong 15 ngày sau khi nhập cảnh"
+        },
+        {
+          "type": "paragraph",
+          "text": "1. Khai báo lưu trú. Khách sạn nơi lưu trú thực hiện khai báo và báo cơ quan công an; trường hợp cư trú ngoài khách sạn, bản thân hoặc người cho lưu trú phải đến cơ quan công an nơi cư trú để khai báo trong 24 giờ kể từ khi nhận phòng (Điều 39 Luật Quản lý xuất nhập cảnh)."
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Khám sức khỏe. Đến Trung tâm chăm sóc sức khỏe du lịch quốc tế tại nơi làm việc để khám, nhận giấy xác nhận hồ sơ khám sức khỏe người nước ngoài hoặc giấy chứng nhận sức khỏe, dùng cho hồ sơ xin thẻ cư trú sau đó."
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Xin giấy phép lao động và nhận thẻ bảo hiểm xã hội điện tử. Đơn vị sử dụng lao động nộp “đơn chuyển chính thức” trên hệ thống, tải lên trang thị thực, trang dấu nhập cảnh, báo cáo khám sức khỏe, hợp đồng lao động để kiểm tra; Hướng dẫn dịch vụ cấp giấy phép lao động (tạm thời) yêu cầu người nộp đơn đề nghị cấp trong 15 ngày kể từ ngày nhập cảnh. Sau khi được duyệt, người nộp đơn tải ứng dụng thẻ bảo hiểm xã hội điện tử, xác thực bằng họ tên, mã số giấy phép lao động hoặc mã số bảo hiểm xã hội, nhận thẻ bảo hiểm xã hội điện tử có ghi thông tin giấy phép lao động."
+        },
+        {
+          "type": "paragraph",
+          "text": "4. Đăng ký bảo hiểm xã hội. Đơn vị hoặc bản thân người lao động có thể dùng Thông báo giấy phép lao động hoặc thẻ bảo hiểm xã hội điện tử để đăng ký tham gia bảo hiểm qua cổng trực tuyến hoặc cơ quan bảo hiểm xã hội. Theo Thông tư 141/2025, giấy phép lao động, đăng ký bảo hiểm xã hội và xét duyệt chức danh nghề nghiệp đang được liên thông; Thượng Hải, Liêu Ninh, Hà Nam, Ninh Hạ và một số địa phương khác đã thiết lập cửa sổ giải quyết một lần hoặc một cửa liên thông, có thể làm đồng thời."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cần phân biệt tính chất của hai loại thời hạn: 15 ngày là thời hạn thao tác do hướng dẫn dịch vụ quy định, nên hoàn thành càng sớm càng tốt, quá hạn sẽ ảnh hưởng tiến độ làm thẻ cư trú; còn 24 giờ (khai báo lưu trú) và 30 ngày (xin thẻ cư trú) là nghĩa vụ do pháp luật quy định rõ ràng."
+        },
+        {
+          "type": "heading",
+          "text": "3.4. Giai đoạn 4: Xin thẻ cư trú loại lao động trong 30 ngày kể từ ngày nhập cảnh"
+        },
+        {
+          "type": "paragraph",
+          "text": "Người nộp đơn phải nộp hồ sơ xin thẻ cư trú loại lao động trong 30 ngày kể từ ngày nhập cảnh tại cơ quan quản lý xuất nhập cảnh thuộc cơ quan công an cấp huyện trở lên nơi dự kiến cư trú (Điều 30 Luật Quản lý xuất nhập cảnh). Cơ quan công an ra quyết định trong 15 ngày kể từ ngày nhận hồ sơ. Người nhập cảnh bằng thị thực loại Z nộp chứng minh giấy phép lao động (Thông báo giấy phép lao động hoặc thẻ bảo hiểm xã hội điện tử có thông tin giấy phép) và văn bản xác nhận của đơn vị sử dụng lao động; cơ quan tiếp nhận có thể kiểm tra trực tiếp qua hệ thống thông tin, hoặc xem thẻ bảo hiểm xã hội điện tử, quét mã QR của giấy phép lao động."
+        },
+        {
+          "type": "table",
+          "caption": "Bảng 6. Danh mục hồ sơ xin thẻ cư trú loại lao động",
+          "rows": [
+            [
+              "STT",
+              "Tên tài liệu",
+              "Ghi chú"
+            ],
+            [
+              "1",
+              "Hộ chiếu hoặc giấy tờ du lịch quốc tế còn hiệu lực",
+              "Bản gốc, lưu bản photocopy"
+            ],
+            [
+              "2",
+              "Mẫu đơn xin thị thực, thẻ cư trú và ảnh",
+              "Theo tiêu chuẩn “Hướng dẫn chụp ảnh giấy tờ xuất nhập cảnh”"
+            ],
+            [
+              "3",
+              "Chứng minh giấy phép lao động",
+              "Thông báo giấy phép lao động hoặc thẻ bảo hiểm xã hội điện tử có thông tin giấy phép"
+            ],
+            [
+              "4",
+              "Văn bản xác nhận của đơn vị",
+              "Do đơn vị tuyển dụng cấp, nêu rõ quan hệ tuyển dụng và chức vụ"
+            ],
+            [
+              "5",
+              "Giấy khám sức khỏe",
+              "Nộp khi xin thẻ cư trú có hiệu lực từ 1 năm trở lên, thời điểm cấp trong vòng 6 tháng"
+            ],
+            [
+              "6",
+              "Chứng từ khai báo lưu trú",
+              "Phiếu khai báo lưu trú người nước ngoài do cơ quan công an hoặc khách sạn cấp"
+            ],
+            [
+              "7",
+              "Tài liệu bổ sung theo yêu cầu địa phương",
+              "Hợp đồng lao động, bản photocopy giấy phép kinh doanh…, theo yêu cầu của cơ quan tiếp nhận"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiệu lực của thẻ cư trú không tương ứng trực tiếp với thời hạn hợp đồng mà được chia theo nhóm người: người làm việc tại đơn vị đã đăng ký có uy tín tốt có thể được cấp không quá 2 năm; người khác không quá 1 năm; nhân tài cao cấp nước ngoài, chuyên gia khan hiếm cấp thiết và nhà đầu tư có thể được cấp không quá 5 năm. Cách diễn đạt “hiệu lực 1–5 năm, trùng với thời hạn hợp đồng” trong bản gốc đã bỏ qua quy tắc chia nhóm này. Việc gia hạn phải được đề nghị chậm nhất 30 ngày trước khi hết hiệu lực."
+        }
+      ]
+    },
+    {
+      "slug": "apostille-giay-to-viet-nam",
+      "title": "IV. CHỨNG NHẬN GIẤY TỜ CỦA NGƯỜI NỘP ĐƠN VIỆT NAM: APOSTILLE THAY THẾ HỢP PHÁP HÓA LÃNH SỰ",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "4.1. Lộ trình chứng nhận từ ngày 11/9/2026"
+        },
+        {
+          "type": "paragraph",
+          "text": "Việt Nam đã lưu chiểu văn kiện gia nhập ngày 31/12/2025, Công ước về việc miễn hợp pháp hóa đối với giấy tờ công của nước ngoài có hiệu lực đối với Việt Nam từ ngày 11/9/2026; Trung Quốc gia nhập ngày 8/3/2023, Công ước có hiệu lực tại Trung Quốc đại lục từ ngày 7/11/2023. Theo thông báo ngày 18/9/2026 của Đại sứ quán Trung Quốc tại Việt Nam, giấy tờ công thuộc phạm vi Công ước do Việt Nam cấp chỉ cần chứng nhận Apostille là có thể sử dụng tại Trung Quốc đại lục, Hồng Kông và Ma Cao, không cần hợp pháp hóa lãnh sự tại Bộ Ngoại giao Việt Nam và cơ quan đại diện Trung Quốc tại Việt Nam nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chứng nhận Apostille của Việt Nam do Cục Lãnh sự, Bộ Ngoại giao Việt Nam (Hà Nội) và Sở Ngoại vụ TP. Hồ Chí Minh tiếp nhận và cấp, có thể đặt lịch qua Cổng dịch vụ công của Bộ Ngoại giao Việt Nam. Thời hạn theo số lượng giấy tờ: từ 1 đến 4 giấy tờ là 1 ngày làm việc, từ 5 đến 9 giấy tờ là 2 ngày làm việc, từ 10 giấy tờ trở lên là 4 ngày làm việc; chứng nhận Apostille điện tử có quy định riêng. Căn cứ là Nghị định số 293/2026/NĐ-CP và Thông tư số 12/2026/TT-BNG."
+        },
+        {
+          "type": "heading",
+          "text": "4.2. Ba việc vẫn phải làm"
+        },
+        {
+          "type": "paragraph",
+          "text": "1. Giấy tờ cần công chứng trước vẫn phải công chứng. Bằng cấp, chứng minh quan hệ thân nhân… thường phải được công chứng tại tổ chức công chứng Việt Nam (có thể công chứng kèm bản dịch tiếng Trung) trước khi xin chứng nhận Apostille; các giấy tờ do cơ quan nhà nước cấp trực tiếp như chứng nhận không có án tích có thể xin chứng nhận Apostille ngay. Cách tiếp nhận cụ thể theo Cục Lãnh sự."
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Bản dịch tiếng Trung không thể bỏ qua. Chứng nhận Apostille chỉ xác nhận tính xác thực của chữ ký và con dấu, không giải quyết vấn đề ngôn ngữ. Giấy tờ không phải tiếng Trung vẫn phải kèm bản dịch tiếng Trung, có thể công chứng cùng tại tổ chức công chứng Việt Nam, hoặc do cơ sở có tư cách trong nước dịch và đóng dấu của đơn vị sử dụng lao động, tùy theo yêu cầu của cơ quan tiếp nhận."
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Yêu cầu của cơ quan sử dụng giấy tờ vẫn tồn tại độc lập. Đại sứ quán Trung Quốc tại Việt Nam nêu rõ: đã làm chứng nhận Apostille không có nghĩa giấy tờ chắc chắn được cơ quan sử dụng tiếp nhận, các yêu cầu về hình thức, nội dung, thời hạn, bản dịch vẫn phải xác nhận trước với cơ quan tiếp nhận giấy phép lao động. Các yêu cầu thực chất như nội dung giấy tờ và thời hạn 6 tháng không được nới lỏng chỉ vì cách thức chứng nhận đã đơn giản hơn."
+        },
+        {
+          "type": "heading",
+          "text": "4.3. Chuyển tiếp và phạm vi áp dụng"
+        },
+        {
+          "type": "paragraph",
+          "text": "Giấy tờ đã làm xong hợp pháp hóa lãnh sự theo thủ tục cũ trước ngày 11/9/2026 về cơ bản không phải làm lại; nếu cơ quan tiếp nhận có yêu cầu khác về hình thức chứng nhận thì làm theo yêu cầu đó. Công ước không áp dụng cho giấy tờ do cơ quan ngoại giao, lãnh sự lập, cũng như giấy tờ hành chính liên quan trực tiếp đến hoạt động thương mại hoặc hải quan; các giấy tờ này vẫn thực hiện theo kênh cũ. Giấy tờ Việt Nam được cấp tại nước thứ ba hoặc cần sử dụng tại nước thứ ba phải xét riêng việc nước đó có phải thành viên Công ước hay không."
+        },
+        {
+          "type": "heading",
+          "text": "4.4. Ba thời hạn cần tính ngược"
+        },
+        {
+          "type": "paragraph",
+          "text": "1. Thời hạn “6 tháng” của chứng nhận không có án tích được tính từ ngày cấp giấy chứng nhận, không phải từ ngày cấp chứng nhận Apostille. Công chứng và chứng nhận Apostille tại Việt Nam thường mất 1 đến 2 tuần (chưa kể thời gian bổ sung hồ sơ và xác minh), vẫn phải tính ngược từ ngày cấp để tránh trường hợp làm xong chứng nhận thì thời hạn còn lại không đủ."
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Giấy khám sức khỏe cũng yêu cầu thời điểm cấp trong vòng 6 tháng, và giấy bổ sung sau khi nhập cảnh phải do cơ quan kiểm dịch trong lãnh thổ Trung Quốc cấp giấy xác nhận hoặc giấy chứng nhận sức khỏe; báo cáo khám sức khỏe thông thường ở nước ngoài không thể thay thế."
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Thông báo giấy phép lao động có hiệu lực 3 tháng kể từ ngày cấp, quá hạn mà chưa sử dụng thì chỉ có thể do đơn vị sử dụng lao động xin lại, không được gia hạn. Đơn vị nên nộp hồ sơ sau khi lịch trình của người lao động đã được xác định."
+        },
+        {
+          "type": "heading",
+          "text": "4.5. Thuận lợi cơ chế cam kết cho nhân tài loại A"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nhân tài loại A đáp ứng điều kiện có thể áp dụng cơ chế cam kết đối với chứng minh kinh nghiệm công tác, bằng cấp học vị cao nhất và chứng nhận không có án tích, không cần hoàn thành chứng nhận ở nước ngoài mà vẫn có thể nộp trước, sau khi nhập cảnh bổ sung theo yêu cầu của cơ quan tiếp nhận; giấy khám sức khỏe ở giai đoạn xin giấy phép nói chung có thể áp dụng cơ chế cam kết và bổ sung sau khi nhập cảnh. Đây là công cụ chính sách hiệu quả nhất để rút ngắn thời gian. Để xác định có thuộc loại A hay không, trước hết phải đối chiếu từng điều kiện của tiêu chuẩn phân loại rồi mới quyết định chiến lược hồ sơ."
+        },
+        {
+          "type": "heading",
+          "text": "4.6. Yêu cầu bắt buộc khi khai trên hệ thống"
+        },
+        {
+          "type": "paragraph",
+          "text": "Các yêu cầu dưới đây xuất phát từ quy tắc kiểm tra của hệ thống khai trực tuyến, là yêu cầu thao tác chứ không phải nghĩa vụ pháp lý, nhưng vi phạm sẽ bị hệ thống chặn ngay: tài liệu tải lên (trừ trang thông tin hộ chiếu) phải ở định dạng PDF, hệ thống không nhận ảnh và tài liệu Word; ô họ tên chỉ cho phép 26 chữ cái Latinh, dấu cách, gạch nối, dấu nháy đơn và dấu chấm, phải bỏ toàn bộ dấu thanh của tiếng Việt; trục thời gian của quá trình làm việc, học tập, thất nghiệp trong 10 năm gần nhất phải liên tục, không được có khoảng trống, khoảng trống phải ghi “không có việc làm”; quan hệ logic giữa thời hạn hộ chiếu, ngày bắt đầu và kết thúc hợp đồng, thời hạn làm việc khai báo phải nhất quán."
+        }
+      ]
+    },
+    {
+      "slug": "rui-ro-tuyen-dung",
+      "title": "V. NĂM ĐIỂM RỦI RO TRONG TOÀN BỘ QUÁ TRÌNH TUYỂN DỤNG",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1. Quá hạn không làm thẻ cư trú. Không xin thẻ cư trú loại lao động trong 30 ngày kể từ ngày nhập cảnh có thể cấu thành cư trú bất hợp pháp, không liên quan đến việc đã có giấy phép lao động hay chưa."
+        },
+        {
+          "type": "paragraph",
+          "text": "2. Giấy phép hết hạn mà không gia hạn. Việc gia hạn giấy phép lao động phải được đề nghị chậm nhất 30 ngày trước khi hết hiệu lực, hệ thống có thể tiếp nhận sớm nhất trong 90 ngày trước khi hết hiệu lực; tiếp tục làm việc sau khi giấy phép hết hiệu lực là làm việc bất hợp pháp."
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Tự ý thay đổi đơn vị sử dụng lao động hoặc vị trí. Khi thay đổi đơn vị tuyển dụng, vị trí hoặc địa điểm làm việc vượt quá phạm vi giấy phép, phải làm thủ tục thay đổi giấy phép hoặc xin lại trước, không được làm việc trước rồi bổ sung sau."
+        },
+        {
+          "type": "paragraph",
+          "text": "4. Thay đổi thông tin đăng ký của thẻ cư trú mà không khai báo. Khi họ tên, số hộ chiếu, lý do cư trú và các thông tin đăng ký khác thay đổi, phải đề nghị làm thủ tục thay đổi trong 10 ngày kể từ ngày thay đổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "5. Làm việc ngắn hạn quá hạn hoặc vượt phạm vi. Việc làm dưới 90 ngày không được gia hạn, cũng không được vượt quá địa điểm và thời hạn ghi trong Thông báo, nếu không sẽ bị xử lý như làm việc bất hợp pháp."
+        }
+      ]
+    },
+    {
+      "slug": "thoi-gian-va-trach-nhiem",
+      "title": "VI. THỜI GIAN VÀ PHÂN CÔNG TRÁCH NHIỆM",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Bảng 7. Thời gian và phân công trách nhiệm",
+          "rows": [
+            [
+              "Khâu",
+              "Bên chịu trách nhiệm",
+              "Thời gian dự phòng",
+              "Mốc quan trọng"
+            ],
+            [
+              "Công chứng giấy tờ và chứng nhận Apostille",
+              "Người nộp đơn",
+              "1–3 tuần",
+              "Apostille 1–4 ngày làm việc; chứng nhận không có án tích có hiệu lực 6 tháng kể từ ngày cấp"
+            ],
+            [
+              "Xin Thông báo giấy phép lao động",
+              "Đơn vị sử dụng lao động",
+              "1–4 tuần",
+              "Sơ duyệt 5 ngày làm việc, thẩm tra 10 ngày làm việc; bình quân toàn quốc khoảng 6 ngày làm việc"
+            ],
+            [
+              "Xin thị thực loại Z",
+              "Người nộp đơn",
+              "1–2 tuần",
+              "Phải trong thời hạn 3 tháng của Thông báo và không muộn hơn ngày bắt đầu"
+            ],
+            [
+              "Khai báo lưu trú và khám sức khỏe",
+              "Người nộp đơn",
+              "Trong 3 ngày sau nhập cảnh",
+              "Khai báo trong 24 giờ, kết quả khám dùng cho hồ sơ thẻ cư trú"
+            ],
+            [
+              "Xin giấy phép lao động và thẻ bảo hiểm xã hội điện tử",
+              "Đơn vị, người nộp đơn",
+              "Trong 15 ngày sau nhập cảnh",
+              "Kiểm tra hồ sơ phải nộp bản gốc"
+            ],
+            [
+              "Thẻ cư trú loại lao động",
+              "Người nộp đơn, đơn vị",
+              "Trong 30 ngày sau nhập cảnh",
+              "Cơ quan công an ra quyết định trong 15 ngày"
+            ],
+            [
+              "Tổng cả quá trình",
+              "—",
+              "Nên khởi động trước 2–3 tháng",
+              "Chứng nhận đã nhanh hơn nhiều, bổ sung hồ sơ vẫn là biến số chính"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hau-qua-vi-pham",
+      "title": "VII. HẬU QUẢ CỦA VI PHẠM",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "7.1. Đối với người nước ngoài"
+        },
+        {
+          "type": "paragraph",
+          "text": "Theo Điều 43 Luật Quản lý xuất nhập cảnh, việc làm việc tại Trung Quốc mà không có giấy phép lao động và thẻ cư trú loại lao động, làm việc vượt quá phạm vi giấy phép, hoặc lưu học sinh vi phạm quy định về làm thêm vượt phạm vi hoặc quá thời hạn, đều là làm việc bất hợp pháp. Theo Điều 80, làm việc bất hợp pháp bị phạt từ 5.000 đến 20.000 nhân dân tệ; trường hợp nghiêm trọng bị tạm giữ từ 5 đến 15 ngày và phạt từ 5.000 đến 20.000 nhân dân tệ. Theo Điều 62, người làm việc bất hợp pháp, cư trú bất hợp pháp có thể bị trục xuất, và bị cấm nhập cảnh từ 1 đến 5 năm kể từ ngày bị trục xuất."
+        },
+        {
+          "type": "heading",
+          "text": "7.2. Đối với đơn vị sử dụng lao động"
+        },
+        {
+          "type": "paragraph",
+          "text": "Theo khoản 3 Điều 80, đơn vị tuyển dụng người nước ngoài bất hợp pháp bị phạt 10.000 nhân dân tệ cho mỗi người, tổng mức phạt không quá 100.000 nhân dân tệ, thu nhập bất hợp pháp bị tịch thu; tổ chức, cá nhân giới thiệu người nước ngoài làm việc bất hợp pháp bị phạt 5.000 nhân dân tệ cho mỗi người giới thiệu, cá nhân tổng mức không quá 50.000 nhân dân tệ, đơn vị tổng mức không quá 100.000 nhân dân tệ. Bản gốc chỉ nêu chế tài đối với người nước ngoài, bỏ sót trách nhiệm của đơn vị sử dụng lao động, trong khi trên thực tế xác suất đơn vị bị xử phạt không thấp."
+        }
+      ]
+    },
+    {
+      "slug": "doi-chieu-va-hieu-dinh",
+      "title": "PHỤ LỤC A. ĐỐI CHIẾU LỖI TRONG BẢN GỐC VÀ CÁCH SỬA",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Bảng A.1. Đối chiếu nội dung bản gốc và cách diễn đạt sau khi sửa",
+          "rows": [
+            [
+              "STT",
+              "Nội dung trong bản gốc",
+              "Cách diễn đạt sau khi sửa",
+              "Căn cứ chính"
+            ],
+            [
+              "1",
+              "“Phải được Bộ Ngoại giao Việt Nam chứng nhận + cơ quan đại diện Trung Quốc tại Việt Nam chứng nhận (hợp pháp hóa lãnh sự hai cấp)”",
+              "Công ước Apostille có hiệu lực với Việt Nam từ ngày 11/9/2026, giấy tờ công của Việt Nam chỉ cần chứng nhận Apostille là sử dụng được tại Trung Quốc đại lục, Hồng Kông, Ma Cao, không cần hợp pháp hóa lãnh sự; chỉ giấy tờ đã hợp pháp hóa lãnh sự trước ngày 11/9/2026 tiếp tục có giá trị",
+              "Thông báo của HCCH; thông báo ngày 18/9/2026 của Đại sứ quán Trung Quốc tại Việt Nam; Nghị định 293/2026/NĐ-CP"
+            ],
+            [
+              "2",
+              "“Thông báo giấy phép, thị thực Z, thẻ bảo hiểm xã hội điện tử, thẻ cư trú: bốn thứ không thể thiếu, thiếu một là làm việc bất hợp pháp”",
+              "Thông báo là văn bản phê duyệt để xin thị thực Z và thẻ cư trú, bản thân không phải giấy tờ làm việc; giấy tờ chứng minh việc làm hợp pháp là giấy phép lao động (thẻ bảo hiểm xã hội điện tử) và thẻ cư trú loại lao động; làm việc dưới 90 ngày và lưu trú không quá 30 ngày thì không phải làm thẻ cư trú",
+              "Điều 41 Luật Quản lý xuất nhập cảnh; Thông tư 75/2024"
+            ],
+            [
+              "3",
+              "Trích dẫn “Điều 6 Quy định chi tiết” làm căn cứ cho thị thực Z",
+              "Phải là Điều 7 Quy định về quản lý việc nhập cảnh, xuất cảnh của người nước ngoài (sửa đổi 2025, Nghị định 814); lần sửa đổi 2025 bổ sung thị thực loại K và điều chỉnh số thứ tự các mục, nên trích dẫn số thứ tự cũ đã không còn chính xác",
+              "Nghị định 814; Công báo Quốc vụ viện số 24 năm 2025"
+            ],
+            [
+              "4",
+              "Hồ sơ thị thực Z có “giấy khám sức khỏe (một số cơ quan đại diện yêu cầu)”",
+              "Giấy khám sức khỏe không phải hồ sơ xin thị thực Z; chỉ nộp khi xin thẻ cư trú có hiệu lực từ 1 năm trở lên, và có hiệu lực 6 tháng kể từ ngày cấp",
+              "Điều 16 Quy định về quản lý việc nhập cảnh, xuất cảnh của người nước ngoài"
+            ],
+            [
+              "5",
+              "Loại C chỉ nêu “làm việc tạm thời, ngắn hạn” và “người quản lý theo hạn ngạch”",
+              "Loại C gồm ba nhóm: người đáp ứng quy định hiện hành; người làm việc tạm thời, ngắn hạn (không quá 90 ngày); người quản lý theo hạn ngạch (thanh niên thực tập theo hiệp định liên chính phủ, lưu học sinh và sinh viên tốt nghiệp đại học nước ngoài đáp ứng điều kiện, lao động đánh bắt xa bờ…)",
+              "Tiêu chuẩn phân loại người nước ngoài đến Trung Quốc làm việc"
+            ],
+            [
+              "6",
+              "“Loại A lương tháng ≥ 6 lần, loại B ≥ 4 lần, không đạt thì hệ thống chặn ngay”",
+              "Cách tính là thu nhập bình quân không thấp hơn 6 lần hoặc 4 lần thu nhập bình quân xã hội của địa phương năm trước, tính theo năm; đạt điểm (loại A từ 85 điểm, loại B từ 60 điểm) có thể thay thế ngưỡng tiền lương",
+              "Tiêu chuẩn phân loại người nước ngoài đến Trung Quốc làm việc"
+            ],
+            [
+              "7",
+              "“Từ năm 2026, ngoài loại A, người đến tuổi nghỉ hưu không thể gia hạn”",
+              "Lộ trình thông thường của loại B có điều kiện tuổi; cần xác nhận việc tiếp nhận và gia hạn cho người trên 60 tuổi ở địa phương. Loại A không giới hạn tuổi theo tiêu chuẩn phân loại. Cách làm này là quan điểm địa phương, chưa thấy sửa đổi thống nhất ở cấp nhà nước, phải xác nhận từng nơi",
+              "Tiêu chuẩn phân loại; cách thực hiện của các địa phương năm 2026"
+            ],
+            [
+              "8",
+              "“Kinh nghiệm 10 năm phải khai liên tục theo từng tháng, tháng trống phải ghi thất nghiệp” như yêu cầu pháp lý",
+              "Đây là yêu cầu kiểm tra trục thời gian của hệ thống khai, văn bản pháp luật và hướng dẫn dịch vụ không bắt buộc “theo từng tháng”; cần phân biệt nghĩa vụ pháp lý và yêu cầu của hệ thống",
+              "Hướng dẫn dịch vụ cấp giấy phép lao động; quy tắc kiểm tra của hệ thống"
+            ],
+            [
+              "9",
+              "Thẻ cư trú “hiệu lực 1–5 năm, trùng với thời hạn hợp đồng”",
+              "Chia theo nhóm: người thông thường không quá 1 năm; người tại đơn vị đã đăng ký có uy tín tốt không quá 2 năm; nhân tài cao cấp, chuyên gia khan hiếm cấp thiết và nhà đầu tư không quá 5 năm; gia hạn phải đề nghị chậm nhất 30 ngày trước khi hết hiệu lực",
+              "Điều 30 Luật Quản lý xuất nhập cảnh; hướng dẫn cấp thẻ cư trú"
+            ],
+            [
+              "10",
+              "“Chứng nhận không có án tích có hiệu lực 6 tháng”, không nêu điểm bắt đầu và thời gian chứng nhận",
+              "6 tháng tính từ ngày cấp giấy chứng nhận; công chứng và Apostille tại Việt Nam thường 1–2 tuần, vẫn phải tính ngược từ ngày cấp; giấy khám sức khỏe cũng là 6 tháng",
+              "Hướng dẫn dịch vụ cấp giấy phép lao động; Điều 16 Quy định"
+            ],
+            [
+              "11",
+              "Không đề cập thuận lợi cơ chế cam kết cho loại A",
+              "Nhân tài loại A có thể áp dụng cơ chế cam kết với bằng cấp, chứng minh kinh nghiệm công tác, chứng nhận không có án tích; giấy khám sức khỏe ở giai đoạn xin giấy phép nói chung có thể cam kết và bổ sung sau khi nhập cảnh",
+              "Hướng dẫn dịch vụ cấp giấy phép lao động"
+            ],
+            [
+              "12",
+              "“Thuận lợi mới năm 2026: người đã được duyệt giấy phép nhưng chưa làm thẻ cư trú mà xuất cảnh có thể dùng chức năng ‘xin lại thị thực lao động’ để đẩy lại Thông báo”",
+              "Hệ thống hiện hành xử lý theo hướng đổi mới hoặc tạo lại Thông báo, áp dụng cho trường hợp đã có giấy phép rồi xuất cảnh và nhập cảnh lại; Thông báo chưa sử dụng mà đã hết hạn (3 tháng) thì phải xin lại, không được gia hạn. Tên chức năng và điều kiện áp dụng theo giao diện hệ thống và cách tiếp nhận của cơ quan",
+              "Thời hạn 3 tháng ghi trên mẫu Thông báo giấy phép lao động; quy tắc xử lý của hệ thống"
+            ],
+            [
+              "13",
+              "Hậu quả vi phạm chỉ nêu phạt tiền, tạm giữ và trục xuất đối với người nước ngoài",
+              "Phải nêu đồng thời trách nhiệm của đơn vị: tuyển dụng bất hợp pháp phạt 10.000 nhân dân tệ mỗi người, tổng không quá 100.000; giới thiệu người làm việc bất hợp pháp: cá nhân 5.000 tệ/người, tổng không quá 50.000, đơn vị 5.000 tệ/người, tổng không quá 100.000; bị trục xuất thì cấm nhập cảnh 1–5 năm",
+              "Điều 80, Điều 62 Luật Quản lý xuất nhập cảnh"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ghi chú: bảng này chỉ liệt kê các lỗi thực chất và thiếu sót quan trọng ảnh hưởng đến kết quả làm hồ sơ, không liệt kê các điều chỉnh mang tính trau chuốt câu chữ. Các vấn đề liên quan đến cách thực hiện của địa phương (như mức tuổi 60, thời hạn cam kết thẩm tra) lấy theo trả lời của cơ quan nhân lực và an sinh xã hội (quản lý công tác chuyên gia nước ngoài) và cơ quan quản lý xuất nhập cảnh thuộc cơ quan công an nơi đơn vị đặt trụ sở."
+        }
+      ]
+    }
+  ]
+}

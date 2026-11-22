@@ -10,7 +10,7 @@ export function SiteHeader() {
   const menuRef = useRef<HTMLDetailsElement>(null);
   useEffect(() => { if (menuRef.current) menuRef.current.open = false; }, [pathname]);
   const isVietnamese = pathname.startsWith("/vi");
-  const pairs: Record<string,string> = {'/':'/vi','/about':'/vi/gioi-thieu','/services':'/vi/dich-vu','/team':'/vi/doi-ngu','/insights':'/vi/goc-nhin','/contact':'/vi/lien-he','/professionals/chen-jinlin':'/vi/chuyen-gia/chen-jinlin','/professionals/feng-liu':'/vi/chuyen-gia/feng-liu'};
+  const pairs: Record<string,string> = {'/':'/vi','/about':'/vi/gioi-thieu','/services':'/vi/dich-vu','/team':'/vi/doi-ngu','/insights':'/vi/goc-nhin','/contact':'/vi/lien-he','/credentials':'/vi/thong-tin-phap-ly','/privacy':'/vi/chinh-sach-bao-mat','/terms':'/vi/dieu-khoan-su-dung','/professionals/chen-jinlin':'/vi/chuyen-gia/chen-jinlin','/professionals/feng-liu':'/vi/chuyen-gia/feng-liu'};
   const chinesePath = isVietnamese ? Object.keys(pairs).find(key=>pairs[key]===pathname) || '/' : pathname;
   // Full document navigation lets the server remember an explicit choice, even without JS.
   const languageHref = (href:string) => `${href === '/vi' ? pairs[chinesePath] || '/vi' : chinesePath}?lang=${href === '/vi' ? 'vi' : 'zh'}`;
@@ -37,7 +37,7 @@ export function SiteHeader() {
 
           <nav className="desktop-nav" aria-label={isVietnamese ? "Điều hướng chính" : "主导航"}>
             {navItems.map((item) => (
-              <Link prefetch={false} href={item.href} key={item.href}>
+              <Link prefetch={false} href={item.href} key={item.href} aria-current={pathname === item.href ? "page" : undefined}>
                 {item.label}
               </Link>
             ))}
@@ -63,7 +63,7 @@ export function SiteHeader() {
             </summary>
             <nav aria-label={isVietnamese ? "Điều hướng trên điện thoại" : "移动端导航"}>
               {navItems.map((item) => (
-                <Link prefetch={false} href={item.href} key={item.href}>
+                <Link prefetch={false} href={item.href} key={item.href} aria-current={pathname === item.href ? "page" : undefined}>
                   {item.label}
                 </Link>
               ))}

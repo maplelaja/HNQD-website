@@ -1,0 +1,8 @@
+.practical-guide__toc { background: var(--sand); border-left: 3px solid var(--jade); margin: 32px 0; padding: 20px 24px; }
+.practical-guide__toc h2 { margin-top: 0; }
+.practical-guide__toc li { margin: 10px 0; }
+.practical-guide :where(section[id]) { scroll-margin-top: 150px; }
+.practical-guide a:not(.button) { text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.practical-guide .source-note { font-size: .9375rem; line-height: 1.8; }
+@media (max-width: 600px) { .practical-guide__toc { padding: 18px 16px; } }
+@media print { .site-header, .site-footer, .practical-guide .button { display: none; } .practical-guide__toc { break-inside: avoid; } .practical-guide section { break-inside: auto; } }

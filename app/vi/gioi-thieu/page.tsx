@@ -2,6 +2,7 @@ import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { JsonLd } from "@/components/JsonLd";
+import { FirmIdentity } from "@/components/FirmIdentity";
 
 export const metadata: Metadata = pageMetadata("/vi/gioi-thieu", {
   title: { absolute: "HNQD Việt Nam | Kết nối luật sư Trung Quốc cho khách hàng Việt Nam" },
@@ -14,6 +15,7 @@ export default function VietnameseAboutPage() {
     <div lang="vi">
       <JsonLd data={{'@context':'https://schema.org','@type':'LegalService','@id':'https://vietnamlawyers.ai/#organization',name:'Công ty Luật TNHH Hòa Nghĩa Quan Đạt Việt Nam',memberOf:{'@type':'Organization',name:'WinGlobal Law Firm Alliance'}}} />
       <PageHero eyebrow="GIỚI THIỆU" title="Hiện diện tại Việt Nam, phối hợp luật sư tại Trung Quốc." lead="HNQD Việt Nam hỗ trợ doanh nghiệp và doanh nhân Việt Nam cần dịch vụ pháp lý tại Trung Quốc: xác định vấn đề trong giao dịch, hợp đồng hoặc tranh chấp, trao đổi bằng tiếng Việt và phối hợp luật sư phù hợp với từng địa phương, chuyên môn." />
+      <FirmIdentity vietnamese />
       <section className="content-section">
         <div className="container content-grid">
           <div className="content-grid__aside"><p className="eyebrow">PHƯƠNG PHÁP LÀM VIỆC</p><h2>Từ mục tiêu kinh doanh đến phương án có thể thực hiện.</h2></div>

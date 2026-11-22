@@ -15,7 +15,7 @@ test('specific Chinese services have independent, discoverable task and contact 
   const hub = (await render('/services')).html;
   const sitemap = (await render('/sitemap.xml')).html;
   const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]);
-  assert.equal(urls.length, 137);
+  assert.equal(urls.length, 155);
   assert.equal(new Set(urls).size, urls.length);
   for (const slug of services) {
     const route = `/services/${slug}`, { status, html } = await render(route);

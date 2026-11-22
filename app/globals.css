@@ -206,8 +206,14 @@ select {
 }
 
 .desktop-nav a:hover::after,
+.desktop-nav a[aria-current="page"]::after,
 .desktop-nav a:focus-visible::after {
   transform: scaleX(1);
+}
+
+.mobile-menu a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
 }
 
 .language-nav {

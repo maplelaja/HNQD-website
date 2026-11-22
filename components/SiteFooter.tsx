@@ -31,11 +31,18 @@ export function SiteFooter() {
         <div>
           <p className="footer-title">{isVietnamese ? "Điều hướng" : "网站导航"}</p>
           <div className="footer-links">
+            <Link prefetch={false} href={isVietnamese ? '/vi/thong-tin-phap-ly' : '/credentials'}>{isVietnamese ? 'Thông tin pháp lý & giấy phép' : '律所与律师证照'}</Link>
             {navItems.map((item) => (
               <Link prefetch={false} href={item.href} key={item.href}>
                 {item.label}
               </Link>
             ))}
+            <Link prefetch={false} href={isVietnamese ? "/vi/chinh-sach-bao-mat" : "/privacy"}>
+              {isVietnamese ? "Chính sách bảo mật" : "隐私政策"}
+            </Link>
+            <Link prefetch={false} href={isVietnamese ? "/vi/dieu-khoan-su-dung" : "/terms"}>
+              {isVietnamese ? "Điều khoản sử dụng" : "使用条款"}
+            </Link>
           </div>
         </div>
         <div>

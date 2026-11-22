@@ -1,0 +1,11 @@
+.work-permit-guide .article-body { min-width: 0; }
+.work-permit-guide .article-meta nav { font-size: .9rem; line-height: 1.65; }
+.work-permit-guide .article-meta ol { padding-left: 1.2rem; }
+.work-permit-guide .article-meta li { margin: .8rem 0; }
+.permit-table-scroll { max-width: 100%; overflow-x: auto; margin: 2rem 0; border: 1px solid #b6bcb9; }
+.permit-table-scroll:focus-visible { outline: 3px solid #174b3e; outline-offset: 3px; }
+.permit-table-scroll table { border-collapse: collapse; width: 100%; min-width: 640px; font-size: 1rem; line-height: 1.6; }
+.permit-table-scroll caption { text-align: left; padding: 1rem; font-weight: 700; }
+.permit-table-scroll th, .permit-table-scroll td { padding: .85rem; border: 1px solid #c8cfcb; text-align: left; vertical-align: top; white-space: pre-line; }
+.permit-table-scroll th { background: #eaf0ec; color: #173e32; }
+.permit-pagination { display: grid; gap: 1rem; margin: 2rem 0; }

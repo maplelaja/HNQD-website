@@ -1,6 +1,6 @@
 # vietnamlawyers.ai SEO / GEO 实施记录与可复用流程
 
-更新日期：2026-11-21（Asia/Saigon）  
+更新日期：2026-11-22（Asia/Saigon）  
 正式网站：[vietnamlawyers.ai](https://vietnamlawyers.ai/)  
 用途：汇总截至目前有记录支持的 SEO、GEO、内容发现、双语体验与相关技术优化，供后续维护和提炼技能使用。本文是实施台账与经验材料，尚未创建或安装技能。
 
@@ -380,3 +380,20 @@
 - [MDN：Accept-Language](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Accept-Language)
 
 本文不保存密码、令牌、Cookie值、登录链接或授权密钥。发布版本号和Git提交仅用于定位已记录的源码与生产结果。
+
+
+## 11. 2026-11-22：AdSense预检整改、证照及越南语新连载
+
+执行状态：已实现并通过本地验证，正在发布及正式域名验收。
+
+本轮新增18个页面，站点地图由137增至155页；117个Article均有作者与图片。包括4个政策页、2个证照页、3个企业实务资源页，以及1个越南语工作签证专题目录和8篇连载。原77篇中文连载和27篇越南语中国指南保持完整正文与确认署名。
+
+- [完整实施记录、证照范围、来源和技能经验](docs/SEO执行记录_2026-11-22.md)
+- [新稿转换及编辑差异](docs/work-permit-import-2026-11-22.json)
+- [AdSense预检复核与后台自查](docs/AdSense复检与站长自查_2026-11-21.md)
+
+预览结果：构建和类型检查通过，39/39自动回归测试通过，155页规范网址／语言／独立标题摘要／内部链接检查通过；17个重点页面×4档宽度，无横向溢出、脚本报错或无障碍自动检查违规；目录搜索、主题筛选及关闭JavaScript阅读通过。发布结果待回填。
+
+本批次只配置真实发布商ID对应的ads.txt和所有权meta，没有加载广告脚本，没有声明AdSense账号已验证或批准。隐私说明披露线上已有Cloudflare Web Analytics。GSC/GA4/Windsor的数据接入状态未改变，S-03仍待接入。
+
+个人网站 vietnamlawyer.ai 的越南语入口、USC公开资源与主题调整在其对应仓库 franc-liu-website 的SEO.md另行记录。两个域名分别部署，避免以一个网站的成功替代另一个的发布证据。

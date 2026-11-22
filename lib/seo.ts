@@ -5,6 +5,7 @@ export const SITE_ORIGIN = "https://vietnamlawyers.ai";
 // Only pages about the same entity/content are language alternatives.
 // The two service hubs, insight hubs and contact journeys serve different needs.
 export const equivalentPages: Record<string, string> = {
+  "/credentials": "/vi/thong-tin-phap-ly",
   "/about": "/vi/gioi-thieu",
   "/team": "/vi/doi-ngu",
   "/professionals/chen-jinlin": "/vi/chuyen-gia/chen-jinlin",
