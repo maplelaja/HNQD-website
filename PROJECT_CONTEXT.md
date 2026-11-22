@@ -1,5 +1,9 @@
 # Project Context
 
+## Current audience requirements — 2026-11-22
+
+Read [POSITIONING.md](POSITIONING.md) and [AGENTS.md](AGENTS.md) before every change. The firm serves Chinese entrepreneurs in Vietnam in Chinese, and Vietnamese entrepreneurs needing Chinese lawyers in Vietnamese. The separate personal site serves Western clients in English under “AI enhanced legal counselor for your business in Vietnam”; its Vietnamese audience needs AI-enhanced legal counselor solutions with client control over data. Cross-links to the firm are secondary for that personal Vietnamese journey. Data-control claims must match verified capabilities and agreed solution scope. This update changes documentation only; previous production records below do not verify implementation of this new clarification.
+
 Latest completed release: 2026-11-22. Source `7841c92789a26f56e957b737a5ab03bd59b52baa`; Cloudflare `4fd65a21-afc1-4169-808c-387795c6956f`. 155 sitemap pages, 117 complete Article records; 39 tests and 17 pages × 4 live browser widths passed. Credentials, four policy pages, AdSense verification configuration, Chinese practical resources and an eight-part Vietnamese China work-permit series are live. Full scope, limits and linked personal-site release: `SEO.md` sections 11–12. Earlier entries below are historical.
 
 ## Website
