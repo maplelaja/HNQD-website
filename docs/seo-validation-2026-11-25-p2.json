@@ -1,0 +1,180 @@
+{
+  "site": "firm",
+  "domain": "https://vietnamlawyers.ai",
+  "source": "28ddbb630c29675bbe2309823f509f905352eb30",
+  "deployment": "a28a83a6-9a12-4273-8a33-4cbcbc1be8f5",
+  "tests": 46,
+  "crawl": {
+    "site": "plural",
+    "base": "https://vietnamlawyers.ai",
+    "checkedAt": "2026-11-25T08:37:56.407Z",
+    "pages": 157,
+    "articleCount": 117,
+    "errors": [],
+    "passed": true
+  },
+  "browser": {
+    "phase": "live",
+    "checkedAt": "2026-11-25T08:37:47.897Z",
+    "passed": true,
+    "pages": 11,
+    "layouts": 44,
+    "noScript": true,
+    "records": [
+      {
+        "site": "firm",
+        "route": "/",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "tocChecked": false,
+        "errors": [],
+        "violations": []
+      },
+      {
+        "site": "firm",
+        "route": "/vi",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "tocChecked": false,
+        "errors": [],
+        "violations": []
+      },
+      {
+        "site": "firm",
+        "route": "/insights/vietnam-tax",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "tocChecked": false,
+        "errors": [],
+        "violations": []
+      },
+      {
+        "site": "firm",
+        "route": "/insights/vietnam-tax/chapter-09",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "tocChecked": true,
+        "errors": [],
+        "violations": []
+      },
+      {
+        "site": "firm",
+        "route": "/insights/vietnam-securities/chapter-01",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "tocChecked": true,
+        "errors": [],
+        "violations": []
+      },
+      {
+        "site": "firm",
+        "route": "/vi/cam-nang-trung-quoc/chon-dung-dien-nhap-canh",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "tocChecked": false,
+        "errors": [],
+        "violations": []
+      },
+      {
+        "site": "firm",
+        "route": "/vi/cam-nang-trung-quoc/xac-minh-doi-tac-trung-quoc",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "tocChecked": false,
+        "errors": [],
+        "violations": []
+      },
+      {
+        "site": "firm",
+        "route": "/vi/dich-vu/tranh-chap-voi-cong-ty-trung-quoc",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "tocChecked": false,
+        "errors": [],
+        "violations": []
+      },
+      {
+        "site": "firm",
+        "route": "/vi/dich-vu/thu-hoi-cong-no-tai-trung-quoc",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "tocChecked": false,
+        "errors": [],
+        "violations": []
+      },
+      {
+        "site": "firm",
+        "route": "/vi/dich-vu/hop-dong-voi-doi-tac-trung-quoc",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "tocChecked": false,
+        "errors": [],
+        "violations": []
+      },
+      {
+        "site": "firm",
+        "route": "/vi/dich-vu/tham-tra-cong-ty-trung-quoc",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "tocChecked": false,
+        "errors": [],
+        "violations": []
+      }
+    ]
+  },
+  "date": "2026-11-25",
+  "timezone": "Asia/Saigon",
+  "buildPassed": true,
+  "typecheckPassed": true,
+  "previewPassed": true,
+  "limitations": [
+    "Automated accessibility checks are not full accessibility certification.",
+    "No verified GSC/GA4 report or real-user Core Web Vitals baseline.",
+    "Editorial update date is not a fresh legal-source verification date.",
+    "AdSense account approval remains unresolved."
+  ]
+}
