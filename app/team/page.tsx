@@ -33,7 +33,7 @@ const corePeople = [
     name: "刘锋律师",
     role: "高级合伙人",
     bio: "具有技术、多年企业核心高管（CFO/COO）、Big Four审计、PE/VC及跨境法律背景，侧重英文客户、财务资本、交易、管理层决策和AI治理。",
-    portrait: "/images/liu-mark.svg",
+    portrait: "/images/franc-liu-speaking.webp",
     href: "/professionals/feng-liu",
   },
   {

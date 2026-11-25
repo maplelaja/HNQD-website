@@ -23,7 +23,7 @@ export function secureResponse(response: Response, request: Request): Response {
   if (headers.get("content-type")?.includes("text/html") && !headers.has("Content-Security-Policy")) {
     headers.set("Content-Security-Policy", "base-uri 'self'; object-src 'none'; frame-ancestors 'self'");
     // Observe a broader source policy before enforcing it on streamed React scripts.
-    headers.set("Content-Security-Policy-Report-Only", "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; frame-ancestors 'self'");
+    headers.set("Content-Security-Policy-Report-Only", "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://www.googletagmanager.com https://pagead2.googlesyndication.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; object-src 'none'; base-uri 'self'; frame-ancestors 'self'");
   }
   return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
 }

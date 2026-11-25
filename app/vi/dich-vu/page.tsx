@@ -5,7 +5,7 @@ import { pageMetadata, serviceSchema } from "@/lib/seo";
 import { chinaServices, chinaServiceBoundary } from "@/lib/china-services";
 
 export const metadata = pageMetadata("/vi/dich-vu", {
-  title: { absolute: "Dịch vụ luật sư tại Trung Quốc cho doanh nghiệp Việt Nam | HNQD" },
+  title: { absolute: "Luật sư Trung Quốc và bảo vệ quyền lợi cho doanh nghiệp Việt Nam | HNQD" },
   description: "Dịch vụ pháp lý tại Trung Quốc cho doanh nghiệp Việt Nam: tranh chấp với công ty Trung Quốc, thu hồi công nợ, hợp đồng và thẩm tra đối tác. Trao đổi bằng tiếng Việt.",
 });
 

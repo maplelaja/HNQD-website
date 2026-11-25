@@ -20,6 +20,7 @@ export function pageMetadata(path: string, input: Metadata): Metadata {
   const pair = Object.entries(equivalentPages).find(([zh, vn]) => path === zh || path === vn);
   return {
     ...input,
+    keywords: [...new Set([...(vi ? ['luật sư Trung Quốc', 'bảo vệ quyền lợi tại Trung Quốc', 'bảo vệ quyền và lợi ích hợp pháp tại Trung Quốc'] : ['越南律师']), ...(Array.isArray(input.keywords) ? input.keywords : input.keywords ? [input.keywords] : [])])],
     title: { absolute: title },
     metadataBase: new URL(SITE_ORIGIN),
     alternates: {

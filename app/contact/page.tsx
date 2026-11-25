@@ -5,9 +5,9 @@ import "./contact.css";
 
 export const metadata: Metadata = pageMetadata("/contact", {
  alternates: { canonical: "/contact", languages: { 'zh-CN': '/contact', vi: '/vi/lien-he' }, },
-  title: "联系越南和义观达",
+  title: "联系越南律师团队｜越南事务与AI法律解决方案",
   description:
-    "联系越南和义观达律师事务所河内办公室。首次联系请提供企业、事项类型和关键时间节点，请勿发送机密信息或附件。",
+    "与陈金林、刘锋律师讨论您的越南事务，联系越南律师团队；AI法律解决方案可单独邮件联系刘锋律师。首次联系请勿发送机密信息或附件。",
 });
 
 export default function ContactPage() {
@@ -16,13 +16,20 @@ export default function ContactPage() {
       <section className="contact-intro">
         <div className="container">
           <p className="eyebrow">联系河内办公室</p>
-          <h1>与陈金林律师讨论您的越南事务</h1>
-          <p className="contact-intro__lead">越南投资、企业经营与争议解决法律支持。</p>
-          <nav className="contact-intro__actions" aria-label="联系陈金林律师">
+          <h1>与陈金林、刘锋律师讨论您的越南事务</h1>
+          <p className="contact-intro__lead">为在越南的中国企业家提供越南律师服务对接，以及投资、企业经营与争议解决法律支持。</p>
+          <nav className="contact-intro__actions" aria-label="联系律师团队接洽越南事务">
             <a className="button button--dark" href={`tel:${site.phoneVietnam.replace(/\s/g, "")}`} data-contact-channel="phone">拨打越南电话</a>
             <a className="button contact-intro__email" href={`mailto:${site.email}`} data-contact-channel="email">发送邮件</a>
           </nav>
           <p className="contact-intro__notice">首次联系请简述企业、事项和关键日期，请勿发送机密文件或附件。</p>
+        </div>
+      </section>
+      <section className="content-section" aria-labelledby="ai-legal-contact">
+        <div className="container">
+          <h2 id="ai-legal-contact">与刘锋律师讨论您的AI法律解决方案</h2>
+          <p>围绕法律研究、文档复核与知识管理，讨论适合团队的AI方案及客户自主控制数据的要求。具体功能与交付方式按项目评估和约定。</p>
+          <a className="button button--dark" href="mailto:Franc.f.LIU@Gmail.com" data-contact-channel="email" data-contact-purpose="ai-legal-solutions">发送邮件</a>
         </div>
       </section>
       <section className="content-section content-section--sand">

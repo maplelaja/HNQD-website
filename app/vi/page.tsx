@@ -18,10 +18,10 @@ const businessTasks = [
 
 export const metadata: Metadata = pageMetadata("/vi", {
   title: {
-    absolute: "Luật sư Trung Quốc cho doanh nghiệp Việt Nam | HNQD",
+    absolute: "Luật sư Trung Quốc · Bảo vệ quyền lợi tại Trung Quốc | HNQD",
   },
   description:
-    "Hỗ trợ doanh nghiệp và doanh nhân Việt Nam cần luật sư Trung Quốc: tranh chấp với công ty Trung Quốc, công nợ, hợp đồng và thẩm tra đối tác. Trao đổi bằng tiếng Việt.",
+    "Luật sư Trung Quốc hỗ trợ doanh nghiệp Việt Nam bảo vệ quyền lợi tại Trung Quốc: hợp đồng, công nợ, tranh chấp và thẩm tra đối tác. Trao đổi bằng tiếng Việt.",
   alternates: {
     canonical: "/vi",
     languages: {
@@ -127,7 +127,8 @@ export default function VietnameseHomePage() {
         <p>Trao đổi ban đầu chưa tạo thành quan hệ luật sư – khách hàng. Khả năng tiếp nhận và kết quả phụ thuộc vào vụ việc; không có cam kết thu hồi công nợ hoặc kết quả tranh chấp trước khi đánh giá.</p>
         <Link className="button button--dark" href="/vi/lien-he">Trao đổi bằng tiếng Việt với Luật sư Phong →</Link>
       </div></section>
-      <div className="vi-general-reading"><WorkPermitTeaser /><VietnameseGuideTeaser /></div>
+      <div className="vi-general-reading"><section className="content-section"><div className="container audience-content"><h2>Bảo vệ quyền lợi tại Trung Quốc</h2><p>Doanh nghiệp Việt Nam cần luật sư Trung Quốc có thể trao đổi bằng tiếng Việt về hợp đồng, công nợ và tranh chấp. Việc bảo vệ quyền và lợi ích hợp pháp tại Trung Quốc cần được đánh giá theo hồ sơ, thời hạn và thẩm quyền của luật sư thực hiện.</p><Link href="/vi/dich-vu">Tìm hiểu phạm vi hỗ trợ pháp lý</Link></div></section>
+      <WorkPermitTeaser /><VietnameseGuideTeaser /></div>
     </div>
   );
 }

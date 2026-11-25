@@ -74,15 +74,15 @@ test('Vietnamese contact, Zalo and China network are localized',async()=>{
  for(const path of routes.filter(p=>p.startsWith('/vi'))){const html=await(await render(path)).text();assert.ok(html.includes('Franc.f.LIU@gmail.com'),path);assert.ok(html.includes('tel:+84396317185'),path);assert.ok(html.includes('Luật sư Phong'),path);assert.ok(!html.includes('chenjinlin001@126.com'),path);}
  for(const path of ['/vi/lien-he','/vi/chuyen-gia/feng-liu'])assert.ok((await(await render(path)).text()).includes('/images/franc-liu-zalo.png'));
  for(const path of ['/vi','/vi/gioi-thieu'])assert.ok((await(await render(path)).text()).includes('gần 500 hãng luật hợp tác'));
- const chinese=await(await render('/contact')).text();assert.ok(chinese.includes('chenjinlin001@126.com'));assert.ok(!chinese.includes('Franc.f.LIU@gmail.com'));
+ const chinese=await(await render('/contact')).text();assert.ok(chinese.includes('chenjinlin001@126.com'));assert.ok(chinese.includes('mailto:Franc.f.LIU@Gmail.com'));
  assert.ok(fs.existsSync(new URL('../public/images/franc-liu-zalo.png',import.meta.url)));
 });
 
-test('Vietnamese restoration and alliance wording remain language-specific',async()=>{
+test('Liu photograph is restored in both languages and alliance wording remains correct',async()=>{
  for(const path of ['/vi','/vi/doi-ngu','/vi/chuyen-gia/feng-liu']){const html=await(await render(path)).text();assert.ok(html.includes(imageManifest['/images/franc-liu-speaking.webp'].src));assert.ok(!html.includes('/images/liu-mark.svg'));}
  const profile=await(await render('/vi/chuyen-gia/feng-liu')).text();for(const text of ['15 năm','Đại học Bắc Kinh','University of Southern California','Amazon','Luật sư thành viên cao cấp'])assert.ok(profile.includes(text),text);
  for(const path of ['/vi','/vi/gioi-thieu']){const html=await(await render(path)).text();assert.ok(html.includes('WinGlobal Law Firm Alliance'));assert.ok(html.includes('memberOf'));}
- const chinese=await(await render('/professionals/feng-liu')).text();assert.ok(chinese.includes('/images/liu-mark.svg'));assert.ok(!chinese.includes('/images/franc-liu-speaking.webp'));
+ for(const route of ["/professionals/feng-liu","/team"]){const chinese=await(await render(route)).text();assert.ok(chinese.includes(imageManifest["/images/franc-liu-speaking.webp"].src));assert.ok(!chinese.includes("/images/liu-mark.svg"));}
 });
 
 test('bank service, restored profile and canonical identity are consistent', async()=>{
@@ -90,7 +90,7 @@ test('bank service, restored profile and canonical identity are consistent', asy
  const html=await response.text();
  for(const word of ['谭海东','投标保函','履约保函','预付款保函','质量保修保函','FAQPage','BreadcrumbList','tan-haidong.jpg']) assert.ok(html.includes(word),word);
  assert.doesNotMatch(html,/1359|67亿元|500家|南京|性价比|保.*能如您愿/);
- for(const route of routes){const text=await(await render(route)).text();assert.doesNotMatch(text,/上海瀛东|Shanghai Winglobal Law Firm/);if(!route.startsWith('/vi'))assert.doesNotMatch(text,/franc-liu-speaking/);assert.match(text,/<link[^>]+rel="canonical"/);}
+ for(const route of routes){const text=await(await render(route)).text();assert.doesNotMatch(text,/上海瀛东|Shanghai Winglobal Law Firm/);assert.match(text,/<link[^>]+rel="canonical"/);}
  const map=await(await render('/sitemap.xml')).text();assert.ok(map.includes('/services/international-guarantees'));
  for(const p of ['tan-haidong.jpg','tan-haidong-meeting.jpg','liu-mark.svg'])assert.ok(fs.existsSync(new URL('../public/images/'+p,import.meta.url)));
 });
@@ -222,12 +222,12 @@ test("content pages expose GEO and accessibility basics", async () => {
   }
 
   const person = await (await render("/professionals/feng-liu")).text();
-  assert.match(person, /"name":"刘锋","alternateName":\["Franc Liu"\]/);
+  assert.match(person, /"name":"刘锋"/); assert.match(person, /"alternateName":\["Franc Liu"\]/);
   assert.ok(person.includes('"@id":"https://vietnamlawyers.ai/#organization"'));
   assert.match(person, /高级合伙人/);
   assert.match(person, /查看Amazon图书页面/);
   assert.match(person, /15年/);
-  assert.doesNotMatch(person, /瀛东|Winglobal|franc-liu-speaking/);
+  assert.doesNotMatch(person, /瀛东|Winglobal/);
   assert.doesNotMatch(person, /中文网站不把刘锋律师作为越南在地服务的主要负责人/);
 
   const chen = await (await render("/professionals/chen-jinlin")).text();
@@ -245,7 +245,7 @@ test("content pages expose GEO and accessibility basics", async () => {
   assert.doesNotMatch(team, /张黄娥律师、法学博士|廖晓颖博士|学术支持/);
   assert.doesNotMatch(team, /新增专业力量|张道德律师/);
   assert.ok(team.includes(imageManifest['/images/zhang-jianli-portrait.webp'].src));
-  assert.match(team, /liu-mark\.svg/);
+  assert.ok(team.includes(imageManifest["/images/franc-liu-speaking.webp"].src));
 
   const vietnamese = await (await render("/vi")).text();
   assert.match(vietnamese, /Trần Kim Lâm/);

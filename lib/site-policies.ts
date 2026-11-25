@@ -17,7 +17,7 @@ export type PolicyDocument = {
   sections: PolicySection[];
 };
 
-export const policyUpdatedOn = "2026-11-22";
+export const policyUpdatedOn = "2026-11-25";
 export const policyPaths = {
   privacy: { zh: "/privacy", vi: "/vi/chinh-sach-bao-mat" },
   terms: { zh: "/terms", vi: "/vi/dieu-khoan-su-dung" },
@@ -26,7 +26,7 @@ export const policyPaths = {
 const privacyZh: PolicyDocument = {
   title: "隐私政策与 Cookie 说明",
   description: "了解越南和义观达网站的语言偏好 Cookie、访问技术信息、主动联系资料、第三方服务、数据保留与隐私联系途径。",
-  lead: "说明您浏览网站或主动联系我们时涉及的信息、用途及可作出的选择。网站已加入 Google AdSense 广告代码，尚未启用 Google Analytics；广告展示及审核结果由 Google 决定。",
+  lead: "说明您浏览网站或主动联系我们时涉及的信息、用途及可作出的选择。网站已加入 Google AdSense 广告代码，已接入 Google Tag Manager，GA4 数据采集状态待后台确认；广告展示及审核结果由 Google 决定。",
   sections: [
     {
       id: "scope", title: "1. 适用范围与网站运营方",
@@ -35,7 +35,7 @@ const privacyZh: PolicyDocument = {
     {
       id: "information", title: "2. 浏览网站与主动联系涉及哪些信息",
       paragraphs: ["为将网页传送到您的设备并保障访问安全，网站托管及网络服务会处理 IP 地址、所请求的网址、访问时间、浏览器发送的技术信息及请求状态；排查故障或滥用时也可能涉及相关技术日志。浏览器提供的语言偏好用于选择首页语言。", "当您通过邮件、电话或 Zalo 主动联系时，我们会收到您提供的联系方式、所属单位、事项概况及通信内容。请先只发送判断服务范围所需的信息；在确认接收方式前，请勿发送身份证件、账户密码、完整合同或其他敏感及保密资料。"],
-      bullets: ["公开网站不提供客户注册或付款。员工编辑入口使用必要的登录Cookie，支持上传已获授权的活动稿件和照片；登录会话最长8小时，草稿及图片存入Cloudflare数据库，发布后对公众可见。登录失败会作短期安全限流记录。", "网站加载 Google AdSense，Google及合作伙伴可能处理设备、IP、Cookie和广告互动信息，用于投放、衡量和防止欺诈；网站未启用 Google Analytics。", "网站不请求您的精确位置、相机或麦克风权限。"],
+      bullets: ["公开网站不提供客户注册或付款。员工编辑入口使用必要的登录Cookie，支持上传已获授权的活动稿件和照片；登录会话最长8小时，草稿及图片存入Cloudflare数据库，发布后对公众可见。登录失败会作短期安全限流记录。", "网站加载 Google AdSense，Google及合作伙伴可能处理设备、IP、Cookie和广告互动信息，用于投放、衡量和防止欺诈；网站已接入 Google Tag Manager（GTM-K68X9HM3）；是否启用GA4及其数据采集状态，以容器已发布的配置和后台核验为准。", "网站不请求您的精确位置、相机或麦克风权限。"],
     },
     {
       id: "purposes", title: "3. 信息用于什么目的",
@@ -52,7 +52,7 @@ const privacyZh: PolicyDocument = {
     },
     {
       id: "advertising", title: "6. Google AdSense 广告与您的选择",
-      paragraphs: ["网站已加入 Google AdSense 代码（发布商 ca-pub-6597747524430001）。代码接入不代表 Google 已批准网站或一定展示广告。网站未接入 Google Analytics。", "Google及实际广告合作伙伴可能使用Cookie或类似标识，处理IP、设备、页面访问和广告互动信息，用于投放、衡量、个性化及防止欺诈；相关处理可能发生在境外。您可在Google广告设置中管理个性化偏好，也可通过浏览器限制Cookie。", "涉及欧洲经济区、英国及瑞士的广告，应按Google适用要求配置经认证的同意管理平台；本隐私说明并不代替同意工具。账号中的地区投放及同意设置需由管理员确认。"],
+      paragraphs: ["网站已加入 Google AdSense 代码（发布商 ca-pub-6597747524430001）。代码接入不代表 Google 已批准网站或一定展示广告。网站同时加载 Google Tag Manager（GTM-K68X9HM3），用于管理统计标签；接入容器不等于已确认GA4采集成功。标签可能处理页面地址、设备、访问及交互信息；具体用途与Cookie取决于后台实际启用的标签，启用或变更时应同步告知和适用的同意设置。", "Google及实际广告合作伙伴可能使用Cookie或类似标识，处理IP、设备、页面访问和广告互动信息，用于投放、衡量、个性化及防止欺诈；相关处理可能发生在境外。您可在Google广告设置中管理个性化偏好，也可通过浏览器限制Cookie。", "涉及欧洲经济区、英国及瑞士的广告，应按Google适用要求配置经认证的同意管理平台；本隐私说明并不代替同意工具。账号中的地区投放及同意设置需由管理员确认。"],
       links: [
         { href: "https://adssettings.google.com/", label: "Google 广告设置" },
         { href: "https://policies.google.com/technologies/partner-sites?hl=zh-CN", label: "Google 如何使用合作网站提供的信息" },
@@ -76,7 +76,7 @@ const privacyZh: PolicyDocument = {
 const privacyVi: PolicyDocument = {
   title: "Chính sách bảo mật và Cookie",
   description: "Cách HNQD xử lý dữ liệu truy cập, Cookie ngôn ngữ, thông tin liên hệ, dịch vụ bên thứ ba và yêu cầu về quyền riêng tư trên website.",
-  lead: "Thông tin được xử lý khi bạn đọc website hoặc chủ động liên hệ, mục đích sử dụng và các lựa chọn của bạn. Website đã tích hợp mã Google AdSense; việc xét duyệt và hiển thị quảng cáo do Google quyết định. Google Analytics chưa được bật.",
+  lead: "Thông tin được xử lý khi bạn đọc website hoặc chủ động liên hệ, mục đích sử dụng và các lựa chọn của bạn. Website đã tích hợp mã Google AdSense; việc xét duyệt và hiển thị quảng cáo do Google quyết định. Website đã tích hợp Google Tag Manager (GTM-K68X9HM3); trạng thái thu thập dữ liệu GA4 cần được xác nhận trong cấu hình và báo cáo.",
   sections: [
     {
       id: "scope", title: "1. Phạm vi và đơn vị cung cấp website",
@@ -85,7 +85,7 @@ const privacyVi: PolicyDocument = {
     {
       id: "information", title: "2. Dữ liệu khi truy cập và khi liên hệ",
       paragraphs: ["Để chuyển trang đến thiết bị và bảo vệ việc truy cập, dịch vụ lưu trữ và mạng xử lý địa chỉ IP, địa chỉ trang được yêu cầu, thời điểm truy cập, thông tin kỹ thuật do trình duyệt gửi và trạng thái yêu cầu. Nhật ký kỹ thuật liên quan cũng có thể được xử lý khi kiểm tra lỗi hoặc hành vi lạm dụng. Ngôn ngữ do trình duyệt cung cấp được dùng để chọn ngôn ngữ trang chủ.", "Khi bạn chủ động gửi email, gọi điện hoặc liên hệ qua Zalo, chúng tôi nhận thông tin liên lạc, đơn vị của bạn, mô tả vụ việc và nội dung trao đổi mà bạn cung cấp. Ban đầu, chỉ nên gửi thông tin cần thiết để xác định phạm vi hỗ trợ. Chưa gửi giấy tờ định danh, mật khẩu, hợp đồng đầy đủ hoặc tài liệu nhạy cảm, bí mật trước khi thống nhất cách tiếp nhận."],
-      bullets: ["Website không cung cấp tài khoản khách hàng hoặc thanh toán. Cổng nhân viên dùng Cookie đăng nhập cần thiết, phiên tối đa 8 giờ; bản nháp và ảnh hoạt động được phép sử dụng được lưu trong cơ sở dữ liệu Cloudflare, công khai sau khi xuất bản. Lần đăng nhập thất bại được ghi nhận ngắn hạn để hạn chế lạm dụng.", "Website tải mã Google AdSense; Google Analytics chưa được bật.", "Website không yêu cầu quyền truy cập vị trí chính xác, camera hoặc micro."],
+      bullets: ["Website không cung cấp tài khoản khách hàng hoặc thanh toán. Cổng nhân viên dùng Cookie đăng nhập cần thiết, phiên tối đa 8 giờ; bản nháp và ảnh hoạt động được phép sử dụng được lưu trong cơ sở dữ liệu Cloudflare, công khai sau khi xuất bản. Lần đăng nhập thất bại được ghi nhận ngắn hạn để hạn chế lạm dụng.", "Website tải mã Google AdSense; Website đã tích hợp Google Tag Manager (GTM-K68X9HM3); trạng thái thu thập dữ liệu GA4 cần được xác nhận trong cấu hình và báo cáo.", "Website không yêu cầu quyền truy cập vị trí chính xác, camera hoặc micro."],
     },
     {
       id: "purposes", title: "3. Mục đích xử lý",
@@ -102,7 +102,7 @@ const privacyVi: PolicyDocument = {
     },
     {
       id: "advertising", title: "6. Google AdSense và lựa chọn của bạn",
-      paragraphs: ["Website đã tích hợp mã Google AdSense (ca-pub-6597747524430001). Tích hợp mã không có nghĩa là Google đã phê duyệt website hoặc quảng cáo chắc chắn được hiển thị. Google Analytics chưa được tích hợp.", "Google và đối tác quảng cáo có thể dùng Cookie hoặc mã định danh tương tự, xử lý IP, thiết bị, lượt truy cập và tương tác quảng cáo để phân phối, đo lường, cá nhân hóa và chống gian lận. Việc xử lý có thể diễn ra ngoài quốc gia của bạn. Bạn có thể quản lý tùy chọn cá nhân hóa trong cài đặt Google và hạn chế Cookie trong trình duyệt.", "Quảng cáo cho người dùng EEA, Vương quốc Anh và Thụy Sĩ cần cấu hình nền tảng quản lý đồng ý được Google chứng nhận theo yêu cầu áp dụng. Chính sách này không thay thế công cụ đồng ý; quản trị viên cần xác nhận cài đặt khu vực và đồng ý trong tài khoản."],
+      paragraphs: ["Website đã tích hợp mã Google AdSense (ca-pub-6597747524430001). Tích hợp mã không có nghĩa là Google đã phê duyệt website hoặc quảng cáo chắc chắn được hiển thị. Website tải Google Tag Manager (GTM-K68X9HM3) để quản lý thẻ thống kê. Tích hợp vùng chứa không chứng minh GA4 đã thu thập dữ liệu. Thẻ có thể xử lý địa chỉ trang, thiết bị, lượt truy cập và tương tác; mục đích và Cookie phụ thuộc vào thẻ thực tế được bật. Cần cập nhật thông báo và cài đặt đồng ý phù hợp khi thay đổi.", "Google và đối tác quảng cáo có thể dùng Cookie hoặc mã định danh tương tự, xử lý IP, thiết bị, lượt truy cập và tương tác quảng cáo để phân phối, đo lường, cá nhân hóa và chống gian lận. Việc xử lý có thể diễn ra ngoài quốc gia của bạn. Bạn có thể quản lý tùy chọn cá nhân hóa trong cài đặt Google và hạn chế Cookie trong trình duyệt.", "Quảng cáo cho người dùng EEA, Vương quốc Anh và Thụy Sĩ cần cấu hình nền tảng quản lý đồng ý được Google chứng nhận theo yêu cầu áp dụng. Chính sách này không thay thế công cụ đồng ý; quản trị viên cần xác nhận cài đặt khu vực và đồng ý trong tài khoản."],
       links: [
         { href: "https://adssettings.google.com/", label: "Cài đặt quảng cáo Google" },
         { href: "https://policies.google.com/technologies/partner-sites?hl=vi", label: "Cách Google dùng thông tin từ website đối tác" },

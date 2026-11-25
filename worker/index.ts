@@ -4,6 +4,7 @@ import handler from "vinext/server/app-router-entry";
 import { canonicalRedirect, secureResponse } from "./security";
 import { languageRedirect, languageResponse } from "./language";
 import { editorRoutes, appendNewsSitemap, type EditorEnv } from "./editor";
+import { withGoogleTag } from "./google-tag";
 
 interface Env extends EditorEnv {
   ASSETS: Fetcher;
@@ -33,7 +34,7 @@ const worker = {
     const redirect = canonicalRedirect(request);
     if (redirect) return secureResponse(redirect, request);
     const editorial = await editorRoutes(request, env);
-    if (editorial) return secureResponse(editorial, request);
+    if (editorial) return secureResponse(await withGoogleTag(editorial, request), request);
     const localeRedirect = languageRedirect(request);
     if (localeRedirect) return secureResponse(localeRedirect, request);
 
@@ -65,7 +66,7 @@ const worker = {
     localeHeaders.set("x-site-language", /^\/vi(?:\/|\.rsc$|$)/.test(url.pathname) ? "vi" : "zh-CN");
     let response = await handler.fetch(new Request(request, { headers: localeHeaders }), env, ctx);
     if (url.pathname === '/sitemap.xml') response = await appendNewsSitemap(response, env);
-    return secureResponse(languageResponse(response, request), request);
+    return secureResponse(await withGoogleTag(languageResponse(response, request), request), request);
   },
 };
 

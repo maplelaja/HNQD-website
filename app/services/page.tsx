@@ -8,9 +8,9 @@ import { vietnamServices, vietnamServicePath } from "@/lib/vietnam-services";
 
 export const metadata: Metadata = pageMetadata("/services", {
  alternates: { canonical: "/services", languages: { 'zh-CN': '/services', vi: '/vi/dich-vu' }, },
-  title: "在越中国企业法律服务｜合同、用工、合规与争议",
+  title: "越南律师服务｜在越中国企业合同、用工与争议",
   description:
-    "面向在越南的中国公司和中国企业家，提供投资设立、合同交易、劳动用工、数据合规、融资担保、退出及跨境争议法律服务。",
+    "面向在越南的中国公司和中国企业家，协同中方律师与越南律师，提供投资设立、合同交易、劳动用工、数据合规、融资担保、退出及跨境争议法律服务。",
 });
 
 const services = [

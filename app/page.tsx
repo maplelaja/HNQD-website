@@ -7,9 +7,9 @@ import { serviceStages, site } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata("/", {
  alternates: { canonical: "/", languages: { 'zh-CN': '/', vi: '/vi' }, },
-  title: "在越南的中国企业法律顾问｜投资经营与争议解决",
+  title: "越南律师服务｜在越中国企业投资经营与争议解决",
   description:
-    "越南和义观达律师事务所立足河内，为在越南的中国公司和中国企业家提供投资、合同、劳动用工、合规、融资与争议解决法律支持，协同中越律师处理经营中的具体问题。",
+    "寻找越南律师支持企业经营？越南和义观达律师事务所立足河内，为在越南的中国公司和中国企业家提供投资、合同、劳动用工、合规、融资与争议解决法律支持，协同中越律师处理经营中的具体问题。",
 });
 
 const proofPoints = [

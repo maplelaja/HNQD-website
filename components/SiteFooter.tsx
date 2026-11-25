@@ -24,8 +24,8 @@ export function SiteFooter() {
           </Link>
           <p className="footer-intro">
             {isVietnamese
-              ? "Hỗ trợ doanh nghiệp và doanh nhân Việt Nam cần luật sư Trung Quốc về hợp đồng, công nợ, thẩm tra đối tác và tranh chấp. Trao đổi bằng tiếng Việt, phối hợp theo từng vụ việc."
-              : "扎根河内，为在越南的中国公司和中国企业家提供合同、用工、合规、投融资及争议解决法律支持。"}
+              ? "Hỗ trợ doanh nghiệp và doanh nhân Việt Nam cần luật sư Trung Quốc để bảo vệ quyền lợi tại Trung Quốc về hợp đồng, công nợ và tranh chấp. Trao đổi bằng tiếng Việt, phối hợp theo từng vụ việc."
+              : "扎根河内，协同中方律师与越南律师，为在越南的中国企业家提供合同、用工、合规、投融资及争议解决法律支持。"}
           </p>
         </div>
         <div>

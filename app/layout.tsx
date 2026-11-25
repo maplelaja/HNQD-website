@@ -8,11 +8,13 @@ import { SiteHeader } from "@/components/SiteHeader";
 
 export async function generateMetadata(): Promise<Metadata> {
   const origin = "https://vietnamlawyers.ai";
+  const vi = (await headers()).get("x-site-language") === "vi";
   const description =
     "越南和义观达律师事务所是企业家的越南拓展顾问，立足河内，为在越南的中国企业家及其企业连接投资、交易、治理、经营与本地执行资源。";
 
   return {
     metadataBase: new URL(origin),
+    keywords: vi ? ["luật sư Trung Quốc", "bảo vệ quyền lợi tại Trung Quốc"] : ["越南律师"],
     other: { "google-adsense-account": "ca-pub-6597747524430001" },
     title: {
       default: "越南和义观达律师事务所｜企业家的越南拓展顾问",

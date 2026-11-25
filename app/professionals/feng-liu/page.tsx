@@ -25,6 +25,7 @@ export default function FengLiuPage() {
       "@type": "Person",
       "@id": "/professionals/feng-liu/#person",
       name: "刘锋",
+      image: "https://vietnamlawyers.ai/images/franc-liu-speaking.webp",
       alternateName: ["Franc Liu"],
       jobTitle: "Senior Partner",
       description:
@@ -57,7 +58,7 @@ export default function FengLiuPage() {
       <JsonLd data={personSchema} />
       <section className="profile-hero">
         <div className="container profile-hero__grid">
-          <SiteImage loading="eager" fetchPriority="high" src="/images/liu-mark.svg" alt="刘锋律师姓氏标识：刘" />
+          <SiteImage loading="eager" fetchPriority="high" src="/images/franc-liu-speaking.webp" alt="刘锋律师在专业交流活动中发言" />
           <div>
             <p className="eyebrow eyebrow--light">FRANC LIU · 刘锋</p>
             <h1>
