@@ -1,0 +1,216 @@
+{
+  "checkedAt": "2026-11-25T03:17:55.669Z",
+  "clientDate": "2026-11-25",
+  "site": "https://vietnamlawyers.ai",
+  "publisher": "pub-6597747524430001",
+  "reportedRejection": "Check account information: The account details you entered are inaccurate or incomplete.",
+  "accountStatus": "Not approved per user screenshot; exact incorrect field not available.",
+  "scope": "Live public checks only. User-agent requests are simulated, not proof of Google crawl or account authorization.",
+  "ads": [
+    {
+      "userAgent": "Mozilla/5.0",
+      "method": "GET",
+      "chain": [
+        {
+          "url": "http://vietnamlawyers.ai/ads.txt",
+          "status": 308,
+          "location": "https://vietnamlawyers.ai/ads.txt"
+        },
+        {
+          "url": "https://vietnamlawyers.ai/ads.txt",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "status": 200,
+      "type": "text/plain",
+      "body": "google.com, pub-6597747524430001, DIRECT, f08c47fec0942fa0\n",
+      "passed": true
+    },
+    {
+      "userAgent": "Mozilla/5.0",
+      "method": "GET",
+      "chain": [
+        {
+          "url": "https://vietnamlawyers.ai/ads.txt",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "status": 200,
+      "type": "text/plain",
+      "body": "google.com, pub-6597747524430001, DIRECT, f08c47fec0942fa0\n",
+      "passed": true
+    },
+    {
+      "userAgent": "Mozilla/5.0",
+      "method": "GET",
+      "chain": [
+        {
+          "url": "http://www.vietnamlawyers.ai/ads.txt",
+          "status": 308,
+          "location": "https://vietnamlawyers.ai/ads.txt"
+        },
+        {
+          "url": "https://vietnamlawyers.ai/ads.txt",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "status": 200,
+      "type": "text/plain",
+      "body": "google.com, pub-6597747524430001, DIRECT, f08c47fec0942fa0\n",
+      "passed": true
+    },
+    {
+      "userAgent": "Mozilla/5.0",
+      "method": "GET",
+      "chain": [
+        {
+          "url": "https://www.vietnamlawyers.ai/ads.txt",
+          "status": 308,
+          "location": "https://vietnamlawyers.ai/ads.txt"
+        },
+        {
+          "url": "https://vietnamlawyers.ai/ads.txt",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "status": 200,
+      "type": "text/plain",
+      "body": "google.com, pub-6597747524430001, DIRECT, f08c47fec0942fa0\n",
+      "passed": true
+    },
+    {
+      "userAgent": "Mediapartners-Google",
+      "method": "GET",
+      "chain": [
+        {
+          "url": "https://vietnamlawyers.ai/ads.txt",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "status": 200,
+      "type": "text/plain",
+      "body": "google.com, pub-6597747524430001, DIRECT, f08c47fec0942fa0\n",
+      "passed": true
+    },
+    {
+      "userAgent": "Googlebot",
+      "method": "GET",
+      "chain": [
+        {
+          "url": "https://vietnamlawyers.ai/ads.txt",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "status": 200,
+      "type": "text/plain",
+      "body": "google.com, pub-6597747524430001, DIRECT, f08c47fec0942fa0\n",
+      "passed": true
+    },
+    {
+      "userAgent": "AdsBot-Google",
+      "method": "GET",
+      "chain": [
+        {
+          "url": "https://vietnamlawyers.ai/ads.txt",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "status": 200,
+      "type": "text/plain",
+      "body": "google.com, pub-6597747524430001, DIRECT, f08c47fec0942fa0\n",
+      "passed": true
+    },
+    {
+      "userAgent": "Mediapartners-Google",
+      "method": "HEAD",
+      "chain": [
+        {
+          "url": "https://vietnamlawyers.ai/ads.txt",
+          "status": 200,
+          "location": null
+        }
+      ],
+      "status": 200,
+      "type": "text/plain",
+      "body": "",
+      "passed": true
+    }
+  ],
+  "robots": {
+    "userAgent": "Mediapartners-Google",
+    "method": "GET",
+    "chain": [
+      {
+        "url": "https://vietnamlawyers.ai/robots.txt",
+        "status": 200,
+        "location": null
+      }
+    ],
+    "status": 200,
+    "type": "text/plain",
+    "body": "User-Agent: *\nAllow: /\nDisallow: /api/\n\nUser-Agent: OAI-SearchBot\nAllow: /\n\nSitemap: https://vietnamlawyers.ai/sitemap.xml\n"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "scripts": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001"
+      ],
+      "accountMeta": "<meta name=\"google-adsense-account\" content=\"ca-pub-6597747524430001\"/>",
+      "passed": true
+    },
+    {
+      "path": "/vi",
+      "status": 200,
+      "scripts": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001"
+      ],
+      "accountMeta": "<meta name=\"google-adsense-account\" content=\"ca-pub-6597747524430001\"/>",
+      "passed": true
+    },
+    {
+      "path": "/contact",
+      "status": 200,
+      "scripts": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001"
+      ],
+      "accountMeta": "<meta name=\"google-adsense-account\" content=\"ca-pub-6597747524430001\"/>",
+      "passed": true
+    },
+    {
+      "path": "/news",
+      "status": 200,
+      "scripts": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001"
+      ],
+      "accountMeta": null,
+      "passed": true
+    },
+    {
+      "path": "/vi/tin-tuc",
+      "status": 200,
+      "scripts": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001"
+      ],
+      "accountMeta": null,
+      "passed": true
+    },
+    {
+      "path": "/editor",
+      "status": 200,
+      "scripts": [],
+      "accountMeta": null,
+      "passed": true
+    }
+  ],
+  "publicChecksPassed": true,
+  "websiteChangesRequired": false
+}
