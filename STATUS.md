@@ -1,5 +1,7 @@
 # Status
 
+Latest release: 2026-11-25, source 435125dc0e7b163f1cd823ef70f1fe3fd69a7838; Cloudflare 4b59242c-3f35-49f9-8cd4-f635f2288ec7. GTM, language keywords, contact changes and Liu photograph restoration verified live. 46 tests, 157 pages, 36 layout checks passed. GA4 account/report verification remains pending. Earlier entries are historical.
+
 Latest release, 2026-11-22 evening: staff editor at /editor, public news at /news and /vi/tin-tuc; source 20820f981cd6dceca60392c4dea8698872925c25, Cloudflare 8646cb60-c569-4a26-b8be-1b40dcd5f60c. AdSense script verified in 157 public page heads; private editor and previews excluded. 43 regression tests passed; credentials stored only as a salted hash in Cloudflare secrets. Personal site audience implementation is also live (Sites version 6). See the latest SEO.md section and docs/员工动态发布指南.md. Entries below describe earlier releases.
 
 

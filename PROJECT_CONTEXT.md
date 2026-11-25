@@ -1,5 +1,7 @@
 # Project Context
 
+Latest release 2026-11-25: source 435125dc0e7b163f1cd823ef70f1fe3fd69a7838; Cloudflare 4b59242c-3f35-49f9-8cd4-f635f2288ec7. Google tag GTM-K68X9HM3 in all public page heads; Chinese/Vietnamese lawyer keywords, contact headline naming Chen and Liu, email-only AI solutions section and Chinese Liu photograph restoration are live. Build/types, 46 regression tests, 157 live pages and 36 live layout checks passed. See SEO.md latest section. Older releases below retain their historical scope.
+
 Latest release, 2026-11-22 evening: staff editor at /editor, public news at /news and /vi/tin-tuc; source 20820f981cd6dceca60392c4dea8698872925c25, Cloudflare 8646cb60-c569-4a26-b8be-1b40dcd5f60c. AdSense script verified in 157 public page heads; private editor and previews excluded. 43 regression tests passed; credentials stored only as a salted hash in Cloudflare secrets. Personal site audience implementation is also live (Sites version 6). See the latest SEO.md section and docs/员工动态发布指南.md. Entries below describe earlier releases.
 
 
@@ -26,13 +28,13 @@ Latest completed release: 2026-11-22. Source `7841c92789a26f56e957b737a5ab03bd59
 - Vietnamese contact (2026-11-15): display “Luật sư Phong”, email `Franc.f.LIU@gmail.com`, international telephone `+84396317185` (local `0396 317 185`); preserve Franc Liu as the professional identity. Use the user-supplied unmodified Zalo QR image on contact/profile pages. Chinese contact details remain unchanged.
 - China network copy: describe nearly 500 cooperating law firms, not 500 owned branches; large/medium-city coverage and service coordination for Vietnamese clients. Public corroboration: https://www.yinghelawyer.com/institution/277.html (checked 2026-11-15). The figure is approximate and may change.
 
-- Latest language-specific instruction: restore Franc Liu's photo on the Vietnamese homepage, team and profile, with fuller professional biography; Chinese pages retain the surname mark. Vietnamese firm copy uses “thành viên của WinGlobal Law Firm Alliance” (user-authorized membership description). This alliance name is not the Shanghai practice-firm name; do not conflate them.
+- Latest language-specific instruction: restore Franc Liu's photo on the Vietnamese homepage, team and profile, with fuller professional biography; As of 2026-11-25, Chinese team/profile pages also use the restored photograph. Vietnamese firm copy uses “thành viên của WinGlobal Law Firm Alliance” (user-authorized membership description). This alliance name is not the Shanghai practice-firm name; do not conflate them.
 - The service-page asset `tan-haidong-meeting.jpg` now contains user-selected `bank/谭总2.jpg`, replacing the former group photo. Original bank source files are retained.
 
 - Team-page headline approved wording: “理解中国企业，也理解在越南如何真正运行。” Tan Haidong must appear as a full professional card with photo, expert/adviser title and international-guarantee business introduction, not only as a text link. Do not label him a lawyer.
 
 - International project guarantees: `/services/international-guarantees`, nested under the existing credit/financing/IPO module, not an eighth core module. Tan Haidong is presented as a guarantee expert/financing adviser, not a lawyer or bank issuer. Source: user-provided `bank` material. No named client cases, transaction totals, bank endorsements, pricing or success guarantees are published.
-- Public Liu Feng profile: Senior Partner; English name Franc Liu. Chinese pages use the surname mark; Vietnamese pages use his restored photograph. Do not publish Shanghai practice relationships. The approved biography describes English legal-services leadership and 15 years of CFO/COO experience. Internal research and GEO rationale are not customer-facing content.
+- Public Liu Feng profile: Senior Partner; English name Franc Liu. Chinese and Vietnamese pages use his restored photograph, per the 2026-11-25 owner instruction. Do not publish Shanghai practice relationships. The approved biography describes English legal-services leadership and 15 years of CFO/COO experience. Internal research and GEO rationale are not customer-facing content.
 
 - Chinese legal series: `/insights/vietnam-securities` and `/insights/vietnam-tax`. Import only reader-facing articles; omit internal editorial files. Explicitly unfinished sources remain on hold. Preserve source legal dates and references rather than presenting upload date as a legal verification date.
 

@@ -1,0 +1,207 @@
+{
+  "date": "2026-11-25",
+  "source": "435125dc0e7b163f1cd823ef70f1fe3fd69a7838",
+  "cloudflareVersion": "4b59242c-3f35-49f9-8cd4-f635f2288ec7",
+  "tests": 46,
+  "coverage": {
+    "checkedAt": "2026-11-25T03:10:35.253Z",
+    "checked": 157,
+    "errors": [],
+    "passed": true,
+    "editorExcluded": true
+  },
+  "browser": {
+    "checkedAt": "2026-11-25T03:10:22.792Z",
+    "phase": "live",
+    "passed": true,
+    "records": [
+      {
+        "route": "/",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "errors": [],
+        "violations": [],
+        "gtmResponses": [
+          200
+        ],
+        "analyticsResponses": [
+          {
+            "url": "https://www.google-analytics.com",
+            "status": 204
+          }
+        ]
+      },
+      {
+        "route": "/vi",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "errors": [],
+        "violations": [],
+        "gtmResponses": [
+          200
+        ],
+        "analyticsResponses": [
+          {
+            "url": "https://www.google-analytics.com",
+            "status": 204
+          }
+        ]
+      },
+      {
+        "route": "/contact",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "errors": [],
+        "violations": [],
+        "gtmResponses": [
+          200
+        ],
+        "analyticsResponses": [
+          {
+            "url": "https://www.google-analytics.com",
+            "status": 204
+          }
+        ]
+      },
+      {
+        "route": "/team",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "errors": [],
+        "violations": [],
+        "gtmResponses": [
+          200
+        ],
+        "analyticsResponses": [
+          {
+            "url": "https://www.google-analytics.com",
+            "status": 204
+          }
+        ]
+      },
+      {
+        "route": "/professionals/feng-liu",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "errors": [],
+        "violations": [],
+        "gtmResponses": [
+          200
+        ],
+        "analyticsResponses": [
+          {
+            "url": "https://www.google-analytics.com",
+            "status": 204
+          }
+        ]
+      },
+      {
+        "route": "/vi/chuyen-gia/feng-liu",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "errors": [],
+        "violations": [],
+        "gtmResponses": [
+          200
+        ],
+        "analyticsResponses": [
+          {
+            "url": "https://www.google-analytics.com",
+            "status": 204
+          }
+        ]
+      },
+      {
+        "route": "/news",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "errors": [],
+        "violations": [],
+        "gtmResponses": [
+          200
+        ],
+        "analyticsResponses": [
+          {
+            "url": "https://www.google-analytics.com",
+            "status": 204
+          }
+        ]
+      },
+      {
+        "route": "/vi/tin-tuc",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "errors": [],
+        "violations": [],
+        "gtmResponses": [
+          200
+        ],
+        "analyticsResponses": [
+          {
+            "url": "https://www.google-analytics.com",
+            "status": 204
+          }
+        ]
+      },
+      {
+        "route": "/editor",
+        "widths": [
+          1440,
+          768,
+          390,
+          320
+        ],
+        "errors": [],
+        "violations": [],
+        "gtmResponses": [],
+        "analyticsResponses": []
+      }
+    ]
+  },
+  "crawl": {
+    "site": "plural",
+    "base": "https://vietnamlawyers.ai",
+    "checkedAt": "2026-11-25T03:10:33.203Z",
+    "pages": 157,
+    "articleCount": 117,
+    "errors": [],
+    "passed": true
+  },
+  "limitations": [
+    "GA4 browser requests are observable, but property ownership, report attribution and conversions have not been verified in the account.",
+    "No ranking, indexing or lead-growth claim.",
+    "Private editor and previews remain outside tracking."
+  ]
+}
