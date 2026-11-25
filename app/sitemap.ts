@@ -53,6 +53,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return routes.map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified: new Date(
+      route.startsWith('/insights/vietnam-tax') || route.startsWith('/insights/vietnam-securities') || route.startsWith(guide.basePath + '/') || chinaServices.some(service => route === `/vi/dich-vu/${service.slug}`) || ['', '/vi', '/contact', '/team', '/professionals/feng-liu', '/privacy', '/vi/chinh-sach-bao-mat'].includes(route) ? '2026-11-25' :
       ["/privacy", "/terms", "/vi/chinh-sach-bao-mat", "/vi/dieu-khoan-su-dung", "/resources", "/resources/vietnam-employment-document-checklist", "/resources/vietnam-contract-dispute-evidence", "/insights", "/insights/vietnam-tax", "/insights/vietnam-securities", "/vi", "/vi/goc-nhin", "/about", "/vi/gioi-thieu", "/credentials", "/vi/thong-tin-phap-ly", "/professionals/chen-jinlin", "/professionals/feng-liu", "/vi/chuyen-gia/chen-jinlin", "/vi/chuyen-gia/feng-liu"].includes(route) || route.startsWith(workPermitGuide.basePath) ? "2026-11-22" :
       ["/about", "/vi/gioi-thieu", "/privacy", "/terms", "/vi/chinh-sach-bao-mat", "/vi/dieu-khoan-su-dung", "/insights/vietnam-securities", "/insights/vietnam-tax"].includes(route) || route.startsWith("/resources") ||
       route === "/contact" || route === "/vi/lien-he" || route === "/vi/doi-ngu" || route === "/services" ||

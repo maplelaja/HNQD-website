@@ -62,8 +62,17 @@ test('series attribution follows confirmed authors while preserving the complete
     assert.match(html, /页面更新日期不等于法律核验日期/);
     assert.ok(article.image.startsWith('https://vietnamlawyers.ai/'));
     assert.equal(article.datePublished, '2026-11-10');
-    assert.equal(article.dateModified, '2026-11-21');
-    assert.ok(html.includes(original.html), original.slug);
+    assert.equal(article.dateModified, '2026-11-25');
+    const undecorated = html.replace(/ id="reading-section-\d+"/g, '').replace(/ tabindex="-1"/g, '');
+    assert.ok(undecorated.includes(original.html), original.slug);
+    assert.match(article.headline, /越南/);
+    const toc = html.match(/<details class="series-toc">([\s\S]*?)<\/details>/)?.[1];
+    if ((original.html.match(/<h2\b/g) || []).length > 1) {
+      assert.ok(toc, original.slug);
+      const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
+      assert.equal(new Set(ids).size, ids.length, original.slug + ': duplicate anchors');
+      for (const match of toc.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(match[1]), original.slug + ': broken section link');
+    }
   }
 });
 

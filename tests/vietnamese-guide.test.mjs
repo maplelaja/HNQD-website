@@ -39,8 +39,10 @@ test('all 27 Vietnamese articles render complete reader text, truthful metadata 
   assert.deepEqual(schema.citation,a.citations);assert.equal(schema.datePublished,'2026-11-16');
   assert.equal(schema.publisher.name,'Công ty Luật TNHH Hòa Nghĩa Quan Đạt Việt Nam');
   assert.deepEqual(schema.author.map(a=>a.url),['https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu','https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin']);
-  assert.equal(schema.dateModified,'2026-11-21');
+  assert.equal(schema.dateModified,'2026-11-25');
   assert.ok(html.includes('Mốc đối chiếu tài liệu: 16/11/2026'));
+  if (!a.services.length) assert.match(html, /không có nghĩa công ty luật nhận mọi hồ sơ/);
+  else assert.match(html, /Trao đổi nhu cầu pháp lý của doanh nghiệp/);
   assert.ok(schemas.some(s=>s['@type']==='BreadcrumbList'));
   assert.ok(sitemap.includes(path));assert.ok(html.includes('tel:+84396317185'));assert.ok(html.includes('Franc.f.LIU@gmail.com'));
   for(const m of body.matchAll(/href="(\/vi\/[^"#]*)(#[^"]*)?"/g)){

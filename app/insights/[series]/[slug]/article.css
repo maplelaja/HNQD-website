@@ -2,3 +2,9 @@
 
 .series-attribution { font-size: .9375rem; color: var(--ink-soft); }
 .series-attribution a { text-decoration: underline; text-underline-offset: .2em; }
+.series-original-title,.series-reader{font-size:1rem;line-height:1.7;color:var(--ink-soft)}
+.series-toc{margin:24px 0;padding:18px 22px;border:1px solid #bdc9c7;border-radius:8px;background:#f3f6f5}
+.series-toc summary{cursor:pointer;font-weight:650;font-size:1.05rem;padding:6px 0}
+.series-toc ol{padding-left:1.5em;margin-bottom:0}.series-toc li{margin:10px 0;line-height:1.65}
+.series-toc a{text-decoration:underline;text-underline-offset:.2em;color:#245650}
+.series-body h2[id]{scroll-margin-top:120px}.series-body h2:target{outline:2px solid #326c68;outline-offset:6px}
