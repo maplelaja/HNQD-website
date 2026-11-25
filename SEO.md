@@ -550,3 +550,11 @@ SEO skill准备：固定采用“域名—语言—客户—需求—价值主�
 - 先读取拒批界面的具体类别和文字，再选择排查路径；将“账户审核”“网站审核”“ads.txt授权”“广告展示”分别记录，不能互相替代。
 - ads.txt排查保存实际HTTP状态、内容类型、精确发布商ID、重定向链及robots内容；网站文件正确不等于Google已抓取或已批准。
 - 对账户资料类拒批，网站代码无法代替真实收款资料修正。缺少账户字段时明确待办，不以无关SEO修改或重新部署宣称解决。
+
+### 同日补充：政策链接与登录／收款主体区分
+
+- 用户确认错误链接跳转至[Dishonest declarations政策](https://support.google.com/publisherpolicies/answer/11037245)。该页同时列举不准确或不完整的个人／收款信息、ads.txt及广告请求信息，是通用政策说明，不是具体错误字段清单，也不能仅凭链接认定故意欺骗或ads.txt有误。
+- 用户回忆申请可能被要求选择机构账户；实际AdSense Account type尚未核实。Google登录账号的个人姓名／Gmail与AdSense收款资料属于不同层次，不能据个人登录资料推断AdSense必然是个人账户。[开户说明](https://support.google.com/adsense/answer/7402253?hl=en)要求Google账号，[收款说明](https://support.google.com/adsense/answer/47333?hl=en)另行区分个人和机构。已查官方说明未给出“仅因网站内容是律所就自动强制机构账户”的规则。
+- 下一步核对实际广告经营／收款主体、Account type及Organization name／Name字段是否对应：机构账户填写真实登记机构名称与联系人，个人账户填写个人完整姓名。个人姓名出现在机构联系人字段本身并非错误。不能把“机构账户混填个人收款信息”的可能性写成已证实根因。
+- 可访问时在Payments → Payments info → Manage settings → Payments profile查看Account type；若菜单仍灰色，向帮助入口说明无法查看／修正账户资料，并请求明确字段。需要用户确认真实收款主体及可见账户类型后才能选择具体修正方案。
+- [账户类型说明](https://support.google.com/adsense/answer/10163?hl=en)指出激活后不能直接变更类型，需按其关闭旧账户及新建流程处理；本账户尚未批准且状态细节不全，本次没有执行关闭、新建、主体变更或重新提交。网站仍维持已验证配置。
