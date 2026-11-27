@@ -671,3 +671,10 @@ SEO skill准备：固定采用“域名—语言—客户—需求—价值主�
 本次验证：重新构建、TypeScript及46项回归全部通过；140份归档的SHA-256及59份Markdown中的203个本地链接检查通过。详见[本轮交付检查](docs/repository-sync-2026-11-27/validation.json)。
 
 同步结果（2026-11-27）：完整交付提交54e169894e96cb601907538d4aa1af815b2a80fa已正常推送GitHub与Gitee main，两端均通过git ls-remote核对一致。Gitee前两次认证失败，用户在系统凭据窗口重新认证后第三次推送成功；未记录密码或令牌，未强制覆盖历史。本条属于随后记录同步结果的文档提交，网站运行版本未变。
+
+## 2026-11-27：个人网站仓库检查与GitHub／Gitee同步
+
+- 个人网站vietnamlawyer.ai的完整源码与相关文档已同步[GitHub](https://github.com/maplelaja/franc-liu-website)和用户指定的[Gitee](https://gitee.com/SynergyConsulting/AI_lawfirm_website)，两端main交付提交均为`6ccb387dfc469cdb45cf40d9164841c71d6df7f5`，已通过git ls-remote核对。Gitee此前为空仓库，正常初始化主分支并保留完整历史，没有强制覆盖。
+- 更新个人站README、SEO.md和英越两份执行参照；npm test覆盖全部测试文件；纳入28份历史验收材料及SHA-256清单，修正文档对仓库外工作区的依赖。
+- 个人站重新构建、TypeScript和14项回归通过；28份归档哈希与7份Markdown中41个本地链接检查通过。两份POSITIONING.md保持一致。详见[个人站本轮检查](https://github.com/maplelaja/franc-liu-website/blob/main/docs/repository-sync-2026-11-27/validation.json)。
+- 本轮没有重新部署两个网站；个人站仍运行2026-11-26 Sites第8版。没有新GSC／GA4数据，也未更改Ops可用范围或YouTube频道状态。本条同步到工作区SEO.md阅读副本。
