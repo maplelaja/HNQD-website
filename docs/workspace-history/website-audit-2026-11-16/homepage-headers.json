@@ -1,0 +1,43 @@
+{
+  "Date": [
+    "Mon, 16 Nov 2026 03:34:21 GMT"
+  ],
+  "Transfer-Encoding": [
+    "chunked"
+  ],
+  "Connection": [
+    "keep-alive"
+  ],
+  "Server-Timing": [
+    "cfEdge;dur=111,cfOrigin;dur=0,cfWorker;dur=36"
+  ],
+  "Vary": [
+    "RSC",
+    "Accept",
+    "Next-Router-State-Tree",
+    "Next-Router-Prefetch",
+    "Next-Router-Segment-Prefetch",
+    "Next-Url",
+    "X-Vinext-Interception-Context",
+    "X-Vinext-Mounted-Slots",
+    "X-Vinext-Rsc-Render-Mode"
+  ],
+  "Report-To": [
+    "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=AtY88g2Eb3Uh8u0bGa%2BZXNJzfT336GQWmtpCcEZluebwXCIfF9YWl7nyLPdjOGZiQEubB8Qq3XEGJPztC%2FFpCNQdFQJcPvT7rGIZxRVoirKs7yVwP3OLDQucOS4nx5RHhV3Htw%3D%3D\"}]}"
+  ],
+  "Nel": [
+    "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+  ],
+  "Server": [
+    "cloudflare"
+  ],
+  "CF-RAY": [
+    "a5b3707cca99dd51-HKG"
+  ],
+  "Alt-Svc": [
+    "h3=\":443\""
+  ],
+  "Content-Type": [
+    "text/html; charset=utf-8"
+  ]
+}

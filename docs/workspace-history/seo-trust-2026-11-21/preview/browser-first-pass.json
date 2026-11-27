@@ -1,0 +1,1490 @@
+{
+  "phase": "preview",
+  "checkedAt": "2026-11-22T00:14:45.343Z",
+  "pages": [
+    {
+      "site": "plural",
+      "route": "/vi",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/credentials",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [
+        {
+          "id": "landmark-complementary-is-top-level",
+          "impact": "moderate",
+          "nodes": [
+            {
+              "target": [
+                "aside"
+              ],
+              "summary": "Fix any of the following:\n  The null landmark is contained in another landmark."
+            }
+          ]
+        }
+      ],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/thong-tin-phap-ly",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [
+        {
+          "id": "landmark-complementary-is-top-level",
+          "impact": "moderate",
+          "nodes": [
+            {
+              "target": [
+                "aside"
+              ],
+              "summary": "Fix any of the following:\n  The null landmark is contained in another landmark."
+            }
+          ]
+        }
+      ],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/privacy",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [
+        {
+          "id": "landmark-complementary-is-top-level",
+          "impact": "moderate",
+          "nodes": [
+            {
+              "target": [
+                "aside"
+              ],
+              "summary": "Fix any of the following:\n  The null landmark is contained in another landmark."
+            }
+          ]
+        }
+      ],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/chinh-sach-bao-mat",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [
+        {
+          "id": "landmark-complementary-is-top-level",
+          "impact": "moderate",
+          "nodes": [
+            {
+              "target": [
+                "aside"
+              ],
+              "summary": "Fix any of the following:\n  The null landmark is contained in another landmark."
+            }
+          ]
+        }
+      ],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/terms",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [
+        {
+          "id": "landmark-complementary-is-top-level",
+          "impact": "moderate",
+          "nodes": [
+            {
+              "target": [
+                "aside"
+              ],
+              "summary": "Fix any of the following:\n  The null landmark is contained in another landmark."
+            }
+          ]
+        }
+      ],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/dieu-khoan-su-dung",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [
+        {
+          "id": "landmark-complementary-is-top-level",
+          "impact": "moderate",
+          "nodes": [
+            {
+              "target": [
+                "aside"
+              ],
+              "summary": "Fix any of the following:\n  The null landmark is contained in another landmark."
+            }
+          ]
+        }
+      ],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/resources",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/resources/vietnam-employment-document-checklist",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/resources/vietnam-contract-dispute-evidence",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/insights/vietnam-tax",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/insights/vietnam-securities",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/goc-nhin",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/thi-thuc-lao-dong-trung-quoc",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [
+        {
+          "id": "landmark-complementary-is-top-level",
+          "impact": "moderate",
+          "nodes": [
+            {
+              "target": [
+                "aside"
+              ],
+              "summary": "Fix any of the following:\n  The null landmark is contained in another landmark."
+            }
+          ]
+        }
+      ],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/thi-thuc-lao-dong-trung-quoc/giay-to-va-lo-trinh",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [
+        {
+          "id": "landmark-complementary-is-top-level",
+          "impact": "moderate",
+          "nodes": [
+            {
+              "target": [
+                "aside"
+              ],
+              "summary": "Fix any of the following:\n  The null landmark is contained in another landmark."
+            }
+          ]
+        }
+      ],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/thi-thuc-lao-dong-trung-quoc/quy-trinh-va-ho-so",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [
+        {
+          "id": "landmark-complementary-is-top-level",
+          "impact": "moderate",
+          "nodes": [
+            {
+              "target": [
+                "aside"
+              ],
+              "summary": "Fix any of the following:\n  The null landmark is contained in another landmark."
+            }
+          ]
+        }
+      ],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/thi-thuc-lao-dong-trung-quoc/doi-chieu-va-hieu-dinh",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [
+        {
+          "id": "landmark-complementary-is-top-level",
+          "impact": "moderate",
+          "nodes": [
+            {
+              "target": [
+                "aside"
+              ],
+              "summary": "Fix any of the following:\n  The null landmark is contained in another landmark."
+            }
+          ]
+        }
+      ],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "singular",
+      "route": "/",
+      "status": 200,
+      "errors": [],
+      "bad": [
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-001175b1.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-98bbbccb.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/manrope-76eca2803f7f/manrope-2ee76fc7.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/manrope-76eca2803f7f/manrope-f00cccc4.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/framework-2ZPrwJP5.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/app-elements-CC52zLg-.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/css/index.BM29cTli.css",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/hash--VKRiVMK.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/app-rsc-render-mode-DQxA4aXs.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/headers-CeAbe3am.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/protocol-headers-URL33uU5.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/navigation-errors-CPGjtuXJ.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/layout-segment-context-Suf737-y.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/site-pages-NJS9n__r.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/query-DEGGcKkl.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/index-Bnqs6HCs.js",
+          "status": 404
+        }
+      ],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 1288
+        },
+        {
+          "width": 390,
+          "scrollWidth": 1288
+        },
+        {
+          "width": 320,
+          "scrollWidth": 1288
+        }
+      ],
+      "violations": [
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "a[href=\"/\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (276.3px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                "nav[aria-label=\"Primary navigation\"] > a[href$=\"about-franc-liu\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (40px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                "nav[aria-label=\"Primary navigation\"] > a[href$=\"vietnam-expansion\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (125.7px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                "nav[aria-label=\"Primary navigation\"] > a[href$=\"finance-ma-investment\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (109.3px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                ".linkedin-link"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (74.4px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                ".language"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (67.1px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            }
+          ]
+        }
+      ],
+      "thirdParty": []
+    },
+    {
+      "site": "singular",
+      "route": "/vi",
+      "status": 200,
+      "errors": [],
+      "bad": [
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-001175b1.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-98bbbccb.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/manrope-76eca2803f7f/manrope-2ee76fc7.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/manrope-76eca2803f7f/manrope-f00cccc4.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/framework-2ZPrwJP5.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/css/index.BM29cTli.css",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/app-elements-CC52zLg-.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/hash--VKRiVMK.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/app-rsc-render-mode-DQxA4aXs.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/headers-CeAbe3am.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/protocol-headers-URL33uU5.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/navigation-errors-CPGjtuXJ.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/layout-segment-context-Suf737-y.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/site-pages-NJS9n__r.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/query-DEGGcKkl.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/index-Bnqs6HCs.js",
+          "status": 404
+        }
+      ],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 1288
+        },
+        {
+          "width": 390,
+          "scrollWidth": 1288
+        },
+        {
+          "width": 320,
+          "scrollWidth": 1288
+        }
+      ],
+      "violations": [
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "a[href=\"/vi\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (276.3px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 12px instead of at least 24px."
+            },
+            {
+              "target": [
+                "nav[aria-label=\"Primary navigation\"] > a[href$=\"gioi-thieu-franc-liu\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (64.9px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                "nav[aria-label=\"Primary navigation\"] > a[href$=\"phat-trien-tai-viet-nam\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (147.2px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 12px instead of at least 24px."
+            },
+            {
+              "target": [
+                "nav[aria-label=\"Primary navigation\"] > a[href$=\"tai-chinh-ma-dau-tu\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (119.5px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                ".linkedin-link"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (74.4px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                ".language"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (48.9px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            }
+          ]
+        }
+      ],
+      "thirdParty": []
+    },
+    {
+      "site": "singular",
+      "route": "/usc-alumni-vietnam",
+      "status": 200,
+      "errors": [],
+      "bad": [
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-001175b1.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-98bbbccb.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/manrope-76eca2803f7f/manrope-2ee76fc7.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/framework-2ZPrwJP5.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/manrope-76eca2803f7f/manrope-f00cccc4.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/app-elements-CC52zLg-.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/css/index.BM29cTli.css",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/hash--VKRiVMK.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/app-rsc-render-mode-DQxA4aXs.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/headers-CeAbe3am.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/protocol-headers-URL33uU5.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/navigation-errors-CPGjtuXJ.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/layout-segment-context-Suf737-y.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/site-pages-NJS9n__r.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/query-DEGGcKkl.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/index-Bnqs6HCs.js",
+          "status": 404
+        }
+      ],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "a[href=\"/\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (276.3px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                "nav[aria-label=\"Primary navigation\"] > a[href$=\"about-franc-liu\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (40px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                "nav[aria-label=\"Primary navigation\"] > a[href$=\"vietnam-expansion\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (125.7px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                "nav[aria-label=\"Primary navigation\"] > a[href$=\"finance-ma-investment\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (109.3px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                ".linkedin-link"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (74.4px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                ".language"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (67.1px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            }
+          ]
+        }
+      ],
+      "thirdParty": []
+    },
+    {
+      "site": "singular",
+      "route": "/vi/cuu-sinh-vien-usc-viet-nam",
+      "status": 200,
+      "errors": [],
+      "bad": [
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-001175b1.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-98bbbccb.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/manrope-76eca2803f7f/manrope-2ee76fc7.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/manrope-76eca2803f7f/manrope-f00cccc4.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/framework-2ZPrwJP5.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/app-elements-CC52zLg-.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/css/index.BM29cTli.css",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/hash--VKRiVMK.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/app-rsc-render-mode-DQxA4aXs.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/headers-CeAbe3am.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/protocol-headers-URL33uU5.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/navigation-errors-CPGjtuXJ.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/layout-segment-context-Suf737-y.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/site-pages-NJS9n__r.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/query-DEGGcKkl.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/index-Bnqs6HCs.js",
+          "status": 404
+        }
+      ],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "a[href=\"/vi\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (276.3px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 12px instead of at least 24px."
+            },
+            {
+              "target": [
+                "nav[aria-label=\"Primary navigation\"] > a[href$=\"gioi-thieu-franc-liu\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (64.9px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                "nav[aria-label=\"Primary navigation\"] > a[href$=\"phat-trien-tai-viet-nam\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (147.2px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 12px instead of at least 24px."
+            },
+            {
+              "target": [
+                "nav[aria-label=\"Primary navigation\"] > a[href$=\"tai-chinh-ma-dau-tu\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (119.5px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                ".linkedin-link"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (74.4px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                ".language"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (48.9px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            }
+          ]
+        }
+      ],
+      "thirdParty": []
+    },
+    {
+      "site": "singular",
+      "route": "/legal-fde",
+      "status": 200,
+      "errors": [],
+      "bad": [
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-001175b1.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-98bbbccb.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/manrope-76eca2803f7f/manrope-2ee76fc7.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/manrope-76eca2803f7f/manrope-f00cccc4.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/framework-2ZPrwJP5.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/app-elements-CC52zLg-.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/css/index.BM29cTli.css",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/hash--VKRiVMK.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/app-rsc-render-mode-DQxA4aXs.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/headers-CeAbe3am.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/protocol-headers-URL33uU5.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/navigation-errors-CPGjtuXJ.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/layout-segment-context-Suf737-y.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/site-pages-NJS9n__r.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/query-DEGGcKkl.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/index-Bnqs6HCs.js",
+          "status": 404
+        }
+      ],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "a[href=\"/\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (276.3px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                "nav[aria-label=\"Primary navigation\"] > a[href$=\"about-franc-liu\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (40px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                "nav[aria-label=\"Primary navigation\"] > a[href$=\"vietnam-expansion\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (125.7px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                "nav[aria-label=\"Primary navigation\"] > a[href$=\"finance-ma-investment\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (109.3px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                ".linkedin-link"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (74.4px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                ".language"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (67.1px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            }
+          ]
+        }
+      ],
+      "thirdParty": []
+    },
+    {
+      "site": "singular",
+      "route": "/vi/legal-fde",
+      "status": 200,
+      "errors": [],
+      "bad": [
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-001175b1.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/geist-8ac0455e797f/geist-98bbbccb.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/manrope-76eca2803f7f/manrope-2ee76fc7.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/framework-2ZPrwJP5.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/_vinext_fonts/manrope-76eca2803f7f/manrope-f00cccc4.woff2",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/css/index.BM29cTli.css",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/rolldown-runtime-C60lm6uB.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/app-elements-CC52zLg-.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/hash--VKRiVMK.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/app-rsc-render-mode-DQxA4aXs.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/headers-CeAbe3am.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/protocol-headers-URL33uU5.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/navigation-errors-CPGjtuXJ.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/layout-segment-context-Suf737-y.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/site-pages-NJS9n__r.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/query-DEGGcKkl.js",
+          "status": 404
+        },
+        {
+          "url": "http://127.0.0.1:3007/_next/static/chunks/index-Bnqs6HCs.js",
+          "status": 404
+        }
+      ],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "a[href=\"/vi\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (276.3px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 12px instead of at least 24px."
+            },
+            {
+              "target": [
+                "nav[aria-label=\"Primary navigation\"] > a[href$=\"gioi-thieu-franc-liu\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (64.9px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                "nav[aria-label=\"Primary navigation\"] > a[href$=\"phat-trien-tai-viet-nam\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (147.2px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 12px instead of at least 24px."
+            },
+            {
+              "target": [
+                "nav[aria-label=\"Primary navigation\"] > a[href$=\"tai-chinh-ma-dau-tu\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (119.5px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                ".linkedin-link"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (74.4px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            },
+            {
+              "target": [
+                ".language"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (48.9px by 17px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 19px instead of at least 24px."
+            }
+          ]
+        }
+      ],
+      "thirdParty": []
+    }
+  ],
+  "interactions": [
+    {
+      "site": "plural",
+      "filterPass": true
+    },
+    {
+      "site": "plural",
+      "nojsRoute": "/insights/vietnam-tax",
+      "h1": 1,
+      "links": 44,
+      "tables": 0
+    },
+    {
+      "site": "plural",
+      "nojsRoute": "/vi/thi-thuc-lao-dong-trung-quoc/quy-trinh-va-ho-so",
+      "h1": 1,
+      "links": 19,
+      "tables": 3
+    },
+    {
+      "site": "plural",
+      "nojsRoute": "/vi",
+      "h1": 1,
+      "links": 16,
+      "tables": 0
+    }
+  ]
+}

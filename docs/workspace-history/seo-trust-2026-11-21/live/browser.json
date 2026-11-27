@@ -1,0 +1,527 @@
+{
+  "phase": "live",
+  "checkedAt": "2026-11-22T06:37:02.608Z",
+  "pages": [
+    {
+      "site": "plural",
+      "route": "/vi",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/credentials",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/thong-tin-phap-ly",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/privacy",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/chinh-sach-bao-mat",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/terms",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/dieu-khoan-su-dung",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/resources",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/resources/vietnam-employment-document-checklist",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/resources/vietnam-contract-dispute-evidence",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/insights/vietnam-tax",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/insights/vietnam-securities",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/goc-nhin",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/thi-thuc-lao-dong-trung-quoc",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/thi-thuc-lao-dong-trung-quoc/giay-to-va-lo-trinh",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/thi-thuc-lao-dong-trung-quoc/quy-trinh-va-ho-so",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/thi-thuc-lao-dong-trung-quoc/doi-chieu-va-hieu-dinh",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "site": "plural",
+      "filterPass": true
+    },
+    {
+      "site": "plural",
+      "nojsRoute": "/insights/vietnam-tax",
+      "h1": 1,
+      "links": 44,
+      "tables": 0
+    },
+    {
+      "site": "plural",
+      "nojsRoute": "/vi/thi-thuc-lao-dong-trung-quoc/quy-trinh-va-ho-so",
+      "h1": 1,
+      "links": 19,
+      "tables": 3
+    },
+    {
+      "site": "plural",
+      "nojsRoute": "/vi",
+      "h1": 1,
+      "links": 16,
+      "tables": 0
+    }
+  ],
+  "passed": true
+}

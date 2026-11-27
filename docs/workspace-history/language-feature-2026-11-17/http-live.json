@@ -1,0 +1,159 @@
+{
+  "checkedAt": "2026-11-17T05:06:46.999Z",
+  "results": [
+    {
+      "path": "/",
+      "language": "vi-VN,vi;q=0.9",
+      "cookie": "",
+      "status": 302,
+      "location": "/vi",
+      "cache": "private, no-store",
+      "vary": "Accept-Language, Cookie",
+      "cfCache": null
+    },
+    {
+      "path": "/",
+      "language": "zh-CN,zh;q=0.9",
+      "cookie": "",
+      "status": 200,
+      "location": null,
+      "cache": "private, no-store",
+      "vary": "RSC, Accept, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Next-Url, X-Vinext-Interception-Context, X-Vinext-Mounted-Slots, X-Vinext-Rsc-Render-Mode, Accept-Language, Cookie",
+      "cfCache": null
+    },
+    {
+      "path": "/",
+      "language": "zh-TW",
+      "cookie": "",
+      "status": 200,
+      "location": null,
+      "cache": "private, no-store",
+      "vary": "RSC, Accept, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Next-Url, X-Vinext-Interception-Context, X-Vinext-Mounted-Slots, X-Vinext-Rsc-Render-Mode, Accept-Language, Cookie",
+      "cfCache": null
+    },
+    {
+      "path": "/",
+      "language": "en-US",
+      "cookie": "",
+      "status": 200,
+      "location": null,
+      "cache": "private, no-store",
+      "vary": "RSC, Accept, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Next-Url, X-Vinext-Interception-Context, X-Vinext-Mounted-Slots, X-Vinext-Rsc-Render-Mode, Accept-Language, Cookie",
+      "cfCache": null
+    },
+    {
+      "path": "/",
+      "language": "",
+      "cookie": "",
+      "status": 200,
+      "location": null,
+      "cache": "private, no-store",
+      "vary": "RSC, Accept, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Next-Url, X-Vinext-Interception-Context, X-Vinext-Mounted-Slots, X-Vinext-Rsc-Render-Mode, Accept-Language, Cookie",
+      "cfCache": null
+    },
+    {
+      "path": "/",
+      "language": "vi",
+      "cookie": "site_language=zh",
+      "status": 200,
+      "location": null,
+      "cache": "private, no-store",
+      "vary": "RSC, Accept, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Next-Url, X-Vinext-Interception-Context, X-Vinext-Mounted-Slots, X-Vinext-Rsc-Render-Mode, Accept-Language, Cookie",
+      "cfCache": null
+    },
+    {
+      "path": "/",
+      "language": "zh",
+      "cookie": "site_language=vi",
+      "status": 302,
+      "location": "/vi",
+      "cache": "private, no-store",
+      "vary": "Accept-Language, Cookie",
+      "cfCache": null
+    },
+    {
+      "path": "/",
+      "language": "zh;q=0.5,vi;q=0.9",
+      "cookie": "",
+      "status": 302,
+      "location": "/vi",
+      "cache": "private, no-store",
+      "vary": "Accept-Language, Cookie",
+      "cfCache": null
+    },
+    {
+      "path": "/",
+      "language": "vi;q=0,zh;q=0.9",
+      "cookie": "",
+      "status": 200,
+      "location": null,
+      "cache": "private, no-store",
+      "vary": "RSC, Accept, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Next-Url, X-Vinext-Interception-Context, X-Vinext-Mounted-Slots, X-Vinext-Rsc-Render-Mode, Accept-Language, Cookie",
+      "cfCache": null
+    },
+    {
+      "path": "/?lang=zh",
+      "language": "vi",
+      "cookie": "",
+      "status": 200,
+      "location": null,
+      "cache": "private, no-store",
+      "vary": "RSC, Accept, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Next-Url, X-Vinext-Interception-Context, X-Vinext-Mounted-Slots, X-Vinext-Rsc-Render-Mode, Accept-Language, Cookie",
+      "cfCache": null
+    },
+    {
+      "path": "/vi?lang=vi",
+      "language": "zh",
+      "cookie": "",
+      "status": 200,
+      "location": null,
+      "cache": "private, no-store",
+      "vary": "RSC, Accept, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Next-Url, X-Vinext-Interception-Context, X-Vinext-Mounted-Slots, X-Vinext-Rsc-Render-Mode, Accept-Language, Cookie",
+      "cfCache": null
+    },
+    {
+      "path": "/vi",
+      "language": "zh",
+      "cookie": "site_language=zh",
+      "status": 200,
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "vary": "RSC, Accept, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Next-Url, X-Vinext-Interception-Context, X-Vinext-Mounted-Slots, X-Vinext-Rsc-Render-Mode",
+      "cfCache": null
+    },
+    {
+      "path": "/services",
+      "language": "vi",
+      "cookie": "site_language=vi",
+      "status": 200,
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "vary": "RSC, Accept, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Next-Url, X-Vinext-Interception-Context, X-Vinext-Mounted-Slots, X-Vinext-Rsc-Render-Mode",
+      "cfCache": null
+    },
+    {
+      "path": "/vi/dich-vu",
+      "language": "zh",
+      "cookie": "",
+      "status": 200,
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "vary": "RSC, Accept, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Next-Url, X-Vinext-Interception-Context, X-Vinext-Mounted-Slots, X-Vinext-Rsc-Render-Mode",
+      "cfCache": null
+    },
+    {
+      "path": "/?utm_source=language%20test",
+      "language": "vi",
+      "cookie": "",
+      "status": 302,
+      "location": "/vi?utm_source=language%20test",
+      "cache": "private, no-store",
+      "vary": "Accept-Language, Cookie",
+      "cfCache": null
+    },
+    {
+      "canonicalWww": "pass",
+      "status": 308
+    }
+  ]
+}

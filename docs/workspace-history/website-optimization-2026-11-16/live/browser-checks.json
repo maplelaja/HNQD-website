@@ -1,0 +1,2173 @@
+{
+  "base": "https://vietnamlawyers.ai",
+  "phase": "live",
+  "checkedAt": "2026-11-17T04:44:30.739Z",
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "metrics": {
+        "title": "在越南的中国企业法律顾问｜投资经营与争议解决｜越南和义观达律师事务所",
+        "lang": "zh-CN",
+        "lcp": [
+          {
+            "time": 1744,
+            "tag": "H2"
+          }
+        ],
+        "shifts": [],
+        "policies": [],
+        "ttfb": 1195.9000000059605,
+        "resources": [
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-BgPi2g5U.css",
+            "bytes": 10712
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/layout-segment-context-1iXhO8RU.js",
+            "bytes": 519
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-XKyaHtl9.js",
+            "bytes": 741
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-DYxv0_Zk.js",
+            "bytes": 23736
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/readonly-url-search-params-sH8E28RI.js",
+            "bytes": 3483
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/framework-CT7kA8TQ.js",
+            "bytes": 61072
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/url-utils-DKJVPoJ9.js",
+            "bytes": 821
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/LanguageContext-nl58qKmv.js",
+            "bytes": 684
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/navigation-8s_hMgPr.js",
+            "bytes": 1705
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteHeader-DZS6UpTV.js",
+            "bytes": 1760
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/link-XEtHOOlz.js",
+            "bytes": 4248
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/site-BLxHPMrU.js",
+            "bytes": 1032
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteFooter-BPtp_caG.js",
+            "bytes": 1862
+          },
+          {
+            "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "bytes": 0
+          },
+          {
+            "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+            "bytes": 300
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 1633
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 300
+          },
+          {
+            "url": "https://vietnamlawyers.ai/contact.rsc?_rsc=KsQaSH2L7Z4e6Q5N",
+            "bytes": 2768
+          },
+          {
+            "url": "https://vietnamlawyers.ai/services.rsc?_rsc=KsQaSH2L7Z4e6Q5N",
+            "bytes": 5262
+          },
+          {
+            "url": "https://vietnamlawyers.ai/services/international-guarantees.rsc?_rsc=KsQaSH2L7Z4e6Q5N",
+            "bytes": 4683
+          }
+        ],
+        "images": [
+          {
+            "src": "",
+            "loading": "lazy",
+            "width": 373,
+            "height": 373,
+            "complete": false
+          },
+          {
+            "src": "",
+            "loading": "lazy",
+            "width": 685,
+            "height": 473,
+            "complete": false
+          },
+          {
+            "src": "",
+            "loading": "lazy",
+            "width": 473,
+            "height": 354,
+            "complete": false
+          }
+        ],
+        "preloadImages": 0
+      },
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 15
+          }
+        ]
+      }
+    },
+    {
+      "route": "/vi",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "metrics": {
+        "title": "Luật sư Trung Quốc cho doanh nghiệp Việt Nam | HNQD",
+        "lang": "vi",
+        "lcp": [
+          {
+            "time": 1692,
+            "tag": "H1"
+          }
+        ],
+        "shifts": [],
+        "policies": [],
+        "ttfb": 1356.0999999940395,
+        "resources": [
+          {
+            "url": "https://vietnamlawyers.ai/images/optimized/chen-jinlin-portrait-320-b2553fe55940.webp",
+            "bytes": 17398
+          },
+          {
+            "url": "https://vietnamlawyers.ai/images/optimized/franc-liu-speaking-320-d1fee99c0ea8.webp",
+            "bytes": 14168
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-BgPi2g5U.css",
+            "bytes": 10720
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/layout-segment-context-1iXhO8RU.js",
+            "bytes": 519
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-DYxv0_Zk.js",
+            "bytes": 23745
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-XKyaHtl9.js",
+            "bytes": 741
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/readonly-url-search-params-sH8E28RI.js",
+            "bytes": 3483
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/framework-CT7kA8TQ.js",
+            "bytes": 61036
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/LanguageContext-nl58qKmv.js",
+            "bytes": 684
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/url-utils-DKJVPoJ9.js",
+            "bytes": 821
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/navigation-8s_hMgPr.js",
+            "bytes": 1705
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteHeader-DZS6UpTV.js",
+            "bytes": 1760
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/site-BLxHPMrU.js",
+            "bytes": 1032
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteFooter-BPtp_caG.js",
+            "bytes": 1862
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/link-XEtHOOlz.js",
+            "bytes": 4324
+          },
+          {
+            "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "bytes": 0
+          },
+          {
+            "url": "https://vietnamlawyers.ai/vi/lien-he.rsc?_rsc=5erSwghk5HuB1WsA",
+            "bytes": 2928
+          },
+          {
+            "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin.rsc?_rsc=5erSwghk5HuB1WsA",
+            "bytes": 3724
+          },
+          {
+            "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu.rsc?_rsc=5erSwghk5HuB1WsA",
+            "bytes": 4209
+          },
+          {
+            "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+            "bytes": 300
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 1633
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 300
+          }
+        ],
+        "images": [
+          {
+            "src": "https://vietnamlawyers.ai/images/optimized/chen-jinlin-portrait-320-b2553fe55940.webp",
+            "loading": "eager",
+            "width": 164,
+            "height": 164,
+            "complete": true
+          },
+          {
+            "src": "https://vietnamlawyers.ai/images/optimized/franc-liu-speaking-320-d1fee99c0ea8.webp",
+            "loading": "eager",
+            "width": 164,
+            "height": 164,
+            "complete": true
+          }
+        ],
+        "preloadImages": 2
+      },
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "link-in-text-block",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "metrics": {
+        "title": "联系越南和义观达｜越南和义观达律师事务所",
+        "lang": "zh-CN",
+        "lcp": [
+          {
+            "time": 488,
+            "tag": "H1"
+          }
+        ],
+        "shifts": [],
+        "policies": [],
+        "ttfb": 216.30000001192093,
+        "resources": [
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-BgPi2g5U.css",
+            "bytes": 10712
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/layout-segment-context-1iXhO8RU.js",
+            "bytes": 519
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-XKyaHtl9.js",
+            "bytes": 741
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-DYxv0_Zk.js",
+            "bytes": 23813
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/readonly-url-search-params-sH8E28RI.js",
+            "bytes": 3483
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/url-utils-DKJVPoJ9.js",
+            "bytes": 821
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/LanguageContext-nl58qKmv.js",
+            "bytes": 684
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/framework-CT7kA8TQ.js",
+            "bytes": 61036
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteHeader-DZS6UpTV.js",
+            "bytes": 1760
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/link-XEtHOOlz.js",
+            "bytes": 4248
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/navigation-8s_hMgPr.js",
+            "bytes": 1705
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/site-BLxHPMrU.js",
+            "bytes": 1032
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteFooter-BPtp_caG.js",
+            "bytes": 1862
+          },
+          {
+            "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "bytes": 0
+          },
+          {
+            "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+            "bytes": 300
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 1633
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 300
+          }
+        ],
+        "images": [],
+        "preloadImages": 0
+      },
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 3
+          }
+        ]
+      }
+    },
+    {
+      "route": "/vi/lien-he",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "metrics": {
+        "title": "Liên hệ luật sư về giao dịch và tranh chấp tại Trung Quốc | HNQD",
+        "lang": "vi",
+        "lcp": [
+          {
+            "time": 576,
+            "tag": "H1"
+          }
+        ],
+        "shifts": [],
+        "policies": [],
+        "ttfb": 323.29999999701977,
+        "resources": [
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-BgPi2g5U.css",
+            "bytes": 10712
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/layout-segment-context-1iXhO8RU.js",
+            "bytes": 519
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-XKyaHtl9.js",
+            "bytes": 741
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-DYxv0_Zk.js",
+            "bytes": 23736
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/readonly-url-search-params-sH8E28RI.js",
+            "bytes": 3483
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/framework-CT7kA8TQ.js",
+            "bytes": 61036
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/url-utils-DKJVPoJ9.js",
+            "bytes": 821
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/LanguageContext-nl58qKmv.js",
+            "bytes": 684
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteHeader-DZS6UpTV.js",
+            "bytes": 1760
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/link-XEtHOOlz.js",
+            "bytes": 4248
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/navigation-8s_hMgPr.js",
+            "bytes": 1705
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteFooter-BPtp_caG.js",
+            "bytes": 1862
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/site-BLxHPMrU.js",
+            "bytes": 1032
+          },
+          {
+            "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "bytes": 0
+          },
+          {
+            "url": "https://vietnamlawyers.ai/images/franc-liu-zalo.png",
+            "bytes": 210099
+          },
+          {
+            "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+            "bytes": 300
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 1633
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 300
+          }
+        ],
+        "images": [
+          {
+            "src": "https://vietnamlawyers.ai/images/franc-liu-zalo.png",
+            "loading": "lazy",
+            "width": 360,
+            "height": 439,
+            "complete": true
+          }
+        ],
+        "preloadImages": 0
+      },
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 3
+          },
+          {
+            "id": "link-in-text-block",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "metrics": {
+        "title": "关于我们｜越南和义观达律师事务所",
+        "lang": "zh-CN",
+        "lcp": [
+          {
+            "time": 604,
+            "tag": "H1"
+          }
+        ],
+        "shifts": [],
+        "policies": [],
+        "ttfb": 269.59999999403954,
+        "resources": [
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-BgPi2g5U.css",
+            "bytes": 10712
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/layout-segment-context-1iXhO8RU.js",
+            "bytes": 519
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-DYxv0_Zk.js",
+            "bytes": 23736
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/readonly-url-search-params-sH8E28RI.js",
+            "bytes": 3483
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-XKyaHtl9.js",
+            "bytes": 741
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/url-utils-DKJVPoJ9.js",
+            "bytes": 821
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/framework-CT7kA8TQ.js",
+            "bytes": 61036
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/LanguageContext-nl58qKmv.js",
+            "bytes": 684
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteHeader-DZS6UpTV.js",
+            "bytes": 1760
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/navigation-8s_hMgPr.js",
+            "bytes": 1705
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/site-BLxHPMrU.js",
+            "bytes": 1032
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/link-XEtHOOlz.js",
+            "bytes": 4248
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteFooter-BPtp_caG.js",
+            "bytes": 1862
+          },
+          {
+            "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "bytes": 0
+          },
+          {
+            "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+            "bytes": 300
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 1633
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 300
+          }
+        ],
+        "images": [
+          {
+            "src": "",
+            "loading": "lazy",
+            "width": 378,
+            "height": 284,
+            "complete": false
+          },
+          {
+            "src": "",
+            "loading": "lazy",
+            "width": 378,
+            "height": 284,
+            "complete": false
+          },
+          {
+            "src": "",
+            "loading": "lazy",
+            "width": 378,
+            "height": 284,
+            "complete": false
+          }
+        ],
+        "preloadImages": 0
+      },
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "route": "/services",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "metrics": {
+        "title": "在越中国企业法律服务｜合同、用工、合规与争议｜越南和义观达律师事务所",
+        "lang": "zh-CN",
+        "lcp": [
+          {
+            "time": 400,
+            "tag": "H1"
+          }
+        ],
+        "shifts": [],
+        "policies": [],
+        "ttfb": 136.70000000298023,
+        "resources": [
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-BgPi2g5U.css",
+            "bytes": 10712
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/layout-segment-context-1iXhO8RU.js",
+            "bytes": 519
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-XKyaHtl9.js",
+            "bytes": 741
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-DYxv0_Zk.js",
+            "bytes": 23736
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/readonly-url-search-params-sH8E28RI.js",
+            "bytes": 3483
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/LanguageContext-nl58qKmv.js",
+            "bytes": 684
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/url-utils-DKJVPoJ9.js",
+            "bytes": 821
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/framework-CT7kA8TQ.js",
+            "bytes": 61036
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/navigation-8s_hMgPr.js",
+            "bytes": 1705
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteHeader-DZS6UpTV.js",
+            "bytes": 1760
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/link-XEtHOOlz.js",
+            "bytes": 4248
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/site-BLxHPMrU.js",
+            "bytes": 1032
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteFooter-BPtp_caG.js",
+            "bytes": 1862
+          },
+          {
+            "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "bytes": 0
+          },
+          {
+            "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+            "bytes": 300
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 1633
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 300
+          }
+        ],
+        "images": [],
+        "preloadImages": 0
+      },
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 3
+          }
+        ]
+      }
+    },
+    {
+      "route": "/vi/dich-vu",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "metrics": {
+        "title": "Dịch vụ luật sư tại Trung Quốc cho doanh nghiệp Việt Nam | HNQD",
+        "lang": "vi",
+        "lcp": [
+          {
+            "time": 360,
+            "tag": "H1"
+          }
+        ],
+        "shifts": [],
+        "policies": [],
+        "ttfb": 149.90000000596046,
+        "resources": [
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-BgPi2g5U.css",
+            "bytes": 10712
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/layout-segment-context-1iXhO8RU.js",
+            "bytes": 519
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-DYxv0_Zk.js",
+            "bytes": 23736
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/readonly-url-search-params-sH8E28RI.js",
+            "bytes": 3483
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-XKyaHtl9.js",
+            "bytes": 741
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/framework-CT7kA8TQ.js",
+            "bytes": 61072
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/navigation-8s_hMgPr.js",
+            "bytes": 1705
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/url-utils-DKJVPoJ9.js",
+            "bytes": 821
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteHeader-DZS6UpTV.js",
+            "bytes": 1760
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/LanguageContext-nl58qKmv.js",
+            "bytes": 684
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/site-BLxHPMrU.js",
+            "bytes": 1032
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/link-XEtHOOlz.js",
+            "bytes": 4248
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteFooter-BPtp_caG.js",
+            "bytes": 1862
+          },
+          {
+            "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "bytes": 0
+          },
+          {
+            "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+            "bytes": 300
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 1633
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 300
+          }
+        ],
+        "images": [],
+        "preloadImages": 0
+      },
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 3
+          },
+          {
+            "id": "link-in-text-block",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "route": "/team",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "metrics": {
+        "title": "专业团队｜越南和义观达律师事务所",
+        "lang": "zh-CN",
+        "lcp": [
+          {
+            "time": 1504,
+            "tag": "H1"
+          }
+        ],
+        "shifts": [],
+        "policies": [],
+        "ttfb": 1200,
+        "resources": [
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-BgPi2g5U.css",
+            "bytes": 10712
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/layout-segment-context-1iXhO8RU.js",
+            "bytes": 519
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-XKyaHtl9.js",
+            "bytes": 741
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-DYxv0_Zk.js",
+            "bytes": 23736
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/readonly-url-search-params-sH8E28RI.js",
+            "bytes": 3483
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/framework-CT7kA8TQ.js",
+            "bytes": 61036
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/url-utils-DKJVPoJ9.js",
+            "bytes": 821
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/LanguageContext-nl58qKmv.js",
+            "bytes": 684
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteHeader-DZS6UpTV.js",
+            "bytes": 1760
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/navigation-8s_hMgPr.js",
+            "bytes": 1705
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/link-XEtHOOlz.js",
+            "bytes": 4248
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/site-BLxHPMrU.js",
+            "bytes": 1032
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteFooter-BPtp_caG.js",
+            "bytes": 1862
+          },
+          {
+            "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "bytes": 0
+          },
+          {
+            "url": "https://vietnamlawyers.ai/images/optimized/chen-jinlin-portrait-640-549d5293e79f.webp",
+            "bytes": 44082
+          },
+          {
+            "url": "https://vietnamlawyers.ai/images/optimized/zhang-jianli-portrait-640-a2a7fe64b716.webp",
+            "bytes": 8074
+          },
+          {
+            "url": "https://vietnamlawyers.ai/images/liu-mark.svg",
+            "bytes": 532
+          },
+          {
+            "url": "https://vietnamlawyers.ai/images/optimized/tan-haidong-640-369f5405c04a.webp",
+            "bytes": 33492
+          },
+          {
+            "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+            "bytes": 300
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 1633
+          },
+          {
+            "url": "https://vietnamlawyers.ai/professionals/chen-jinlin.rsc?_rsc=cDOlUQvP34zmwlHz",
+            "bytes": 5340
+          },
+          {
+            "url": "https://vietnamlawyers.ai/professionals/zhang-jianli.rsc?_rsc=cDOlUQvP34zmwlHz",
+            "bytes": 3677
+          },
+          {
+            "url": "https://vietnamlawyers.ai/professionals/feng-liu.rsc?_rsc=cDOlUQvP34zmwlHz",
+            "bytes": 4378
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 300
+          }
+        ],
+        "images": [
+          {
+            "src": "https://vietnamlawyers.ai/images/optimized/chen-jinlin-portrait-640-549d5293e79f.webp",
+            "loading": "lazy",
+            "width": 86,
+            "height": 86,
+            "complete": true
+          },
+          {
+            "src": "https://vietnamlawyers.ai/images/optimized/zhang-jianli-portrait-640-a2a7fe64b716.webp",
+            "loading": "lazy",
+            "width": 86,
+            "height": 86,
+            "complete": true
+          },
+          {
+            "src": "https://vietnamlawyers.ai/images/liu-mark.svg",
+            "loading": "lazy",
+            "width": 86,
+            "height": 86,
+            "complete": true
+          },
+          {
+            "src": "https://vietnamlawyers.ai/images/optimized/tan-haidong-640-369f5405c04a.webp",
+            "loading": "lazy",
+            "width": 86,
+            "height": 86,
+            "complete": true
+          }
+        ],
+        "preloadImages": 0
+      },
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 3
+          }
+        ]
+      }
+    },
+    {
+      "route": "/professionals/chen-jinlin",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "metrics": {
+        "title": "陈金林律师｜越南投资、劳动与争议解决｜越南和义观达律师事务所",
+        "lang": "zh-CN",
+        "lcp": [
+          {
+            "time": 1744,
+            "tag": "IMG"
+          }
+        ],
+        "shifts": [],
+        "policies": [],
+        "ttfb": 1417.2999999970198,
+        "resources": [
+          {
+            "url": "https://vietnamlawyers.ai/images/optimized/chen-jinlin-portrait-640-549d5293e79f.webp",
+            "bytes": 44082
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/layout-segment-context-1iXhO8RU.js",
+            "bytes": 519
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-BgPi2g5U.css",
+            "bytes": 10712
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-DYxv0_Zk.js",
+            "bytes": 23736
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-XKyaHtl9.js",
+            "bytes": 741
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/framework-CT7kA8TQ.js",
+            "bytes": 61036
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/readonly-url-search-params-sH8E28RI.js",
+            "bytes": 3483
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/LanguageContext-nl58qKmv.js",
+            "bytes": 684
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/url-utils-DKJVPoJ9.js",
+            "bytes": 821
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/navigation-8s_hMgPr.js",
+            "bytes": 1705
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteHeader-DZS6UpTV.js",
+            "bytes": 1760
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/link-XEtHOOlz.js",
+            "bytes": 4248
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/site-BLxHPMrU.js",
+            "bytes": 1032
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteFooter-BPtp_caG.js",
+            "bytes": 1862
+          },
+          {
+            "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "bytes": 0
+          },
+          {
+            "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+            "bytes": 300
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 1633
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 300
+          }
+        ],
+        "images": [
+          {
+            "src": "https://vietnamlawyers.ai/images/optimized/chen-jinlin-portrait-640-549d5293e79f.webp",
+            "loading": "eager",
+            "width": 369,
+            "height": 369,
+            "complete": true
+          },
+          {
+            "src": "",
+            "loading": "lazy",
+            "width": 556,
+            "height": 348,
+            "complete": false
+          }
+        ],
+        "preloadImages": 1
+      },
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": [],
+        "incomplete": []
+      }
+    },
+    {
+      "route": "/vi/chuyen-gia/feng-liu",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "metrics": {
+        "title": "Luật sư Franc Liu | Pháp lý, tài chính và quản trị xuyên biên giới",
+        "lang": "vi",
+        "lcp": [
+          {
+            "time": 392,
+            "tag": "IMG"
+          }
+        ],
+        "shifts": [],
+        "policies": [],
+        "ttfb": 173.79999999701977,
+        "resources": [
+          {
+            "url": "https://vietnamlawyers.ai/images/optimized/franc-liu-speaking-640-eddb3a2fda09.webp",
+            "bytes": 31066
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-BgPi2g5U.css",
+            "bytes": 10720
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/layout-segment-context-1iXhO8RU.js",
+            "bytes": 519
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-DYxv0_Zk.js",
+            "bytes": 23736
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/readonly-url-search-params-sH8E28RI.js",
+            "bytes": 3483
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-XKyaHtl9.js",
+            "bytes": 741
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/url-utils-DKJVPoJ9.js",
+            "bytes": 821
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/framework-CT7kA8TQ.js",
+            "bytes": 61036
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/LanguageContext-nl58qKmv.js",
+            "bytes": 684
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteHeader-DZS6UpTV.js",
+            "bytes": 1760
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/navigation-8s_hMgPr.js",
+            "bytes": 1705
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/site-BLxHPMrU.js",
+            "bytes": 1032
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/link-XEtHOOlz.js",
+            "bytes": 4324
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteFooter-BPtp_caG.js",
+            "bytes": 1862
+          },
+          {
+            "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "bytes": 0
+          },
+          {
+            "url": "https://vietnamlawyers.ai/images/franc-liu-zalo.png",
+            "bytes": 210099
+          },
+          {
+            "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+            "bytes": 300
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 1633
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 300
+          }
+        ],
+        "images": [
+          {
+            "src": "https://vietnamlawyers.ai/images/optimized/franc-liu-speaking-640-eddb3a2fda09.webp",
+            "loading": "eager",
+            "width": 369,
+            "height": 369,
+            "complete": true
+          },
+          {
+            "src": "https://vietnamlawyers.ai/images/franc-liu-zalo.png",
+            "loading": "lazy",
+            "width": 360,
+            "height": 439,
+            "complete": true
+          }
+        ],
+        "preloadImages": 1
+      },
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "link-in-text-block",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "route": "/services/international-guarantees",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "metrics": {
+        "title": "国际工程保函｜投标、履约、预付款与质量保修｜越南和义观达律师事务所",
+        "lang": "zh-CN",
+        "lcp": [
+          {
+            "time": 512,
+            "tag": "H1"
+          }
+        ],
+        "shifts": [],
+        "policies": [],
+        "ttfb": 226.5,
+        "resources": [
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-BgPi2g5U.css",
+            "bytes": 10712
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-XKyaHtl9.js",
+            "bytes": 741
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/layout-segment-context-1iXhO8RU.js",
+            "bytes": 519
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/readonly-url-search-params-sH8E28RI.js",
+            "bytes": 3483
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-DYxv0_Zk.js",
+            "bytes": 23736
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/framework-CT7kA8TQ.js",
+            "bytes": 61036
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/url-utils-DKJVPoJ9.js",
+            "bytes": 821
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/LanguageContext-nl58qKmv.js",
+            "bytes": 684
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/navigation-8s_hMgPr.js",
+            "bytes": 1705
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/link-XEtHOOlz.js",
+            "bytes": 4248
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/site-BLxHPMrU.js",
+            "bytes": 1032
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteHeader-DZS6UpTV.js",
+            "bytes": 1760
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteFooter-BPtp_caG.js",
+            "bytes": 1862
+          },
+          {
+            "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "bytes": 0
+          },
+          {
+            "url": "https://vietnamlawyers.ai/images/optimized/tan-haidong-640-369f5405c04a.webp",
+            "bytes": 33492
+          },
+          {
+            "url": "https://vietnamlawyers.ai/images/optimized/tan-haidong-meeting-640-ceec936021b9.webp",
+            "bytes": 22964
+          },
+          {
+            "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+            "bytes": 300
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 1633
+          },
+          {
+            "url": "https://vietnamlawyers.ai/services.rsc?_rsc=olcfrqLDsnuyT1ji",
+            "bytes": 5298
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 300
+          }
+        ],
+        "images": [
+          {
+            "src": "https://vietnamlawyers.ai/images/optimized/tan-haidong-640-369f5405c04a.webp",
+            "loading": "lazy",
+            "width": 329,
+            "height": 219,
+            "complete": true
+          },
+          {
+            "src": "https://vietnamlawyers.ai/images/optimized/tan-haidong-meeting-640-ceec936021b9.webp",
+            "loading": "lazy",
+            "width": 767,
+            "height": 575,
+            "complete": true
+          }
+        ],
+        "preloadImages": 0
+      },
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 3
+          }
+        ]
+      }
+    },
+    {
+      "route": "/insights/vietnam-market-entry-decision-sequence",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "metrics": {
+        "title": "进入越南前，管理层应先回答的七个问题｜越南和义观达律师事务所",
+        "lang": "zh-CN",
+        "lcp": [
+          {
+            "time": 572,
+            "tag": "H1"
+          }
+        ],
+        "shifts": [],
+        "policies": [],
+        "ttfb": 158.59999999403954,
+        "resources": [
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-BgPi2g5U.css",
+            "bytes": 10712
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/layout-segment-context-1iXhO8RU.js",
+            "bytes": 519
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/readonly-url-search-params-sH8E28RI.js",
+            "bytes": 3483
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-XKyaHtl9.js",
+            "bytes": 741
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/framework-CT7kA8TQ.js",
+            "bytes": 61036
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-DYxv0_Zk.js",
+            "bytes": 23736
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/url-utils-DKJVPoJ9.js",
+            "bytes": 821
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/LanguageContext-nl58qKmv.js",
+            "bytes": 684
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/navigation-8s_hMgPr.js",
+            "bytes": 1705
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/link-XEtHOOlz.js",
+            "bytes": 4248
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteHeader-DZS6UpTV.js",
+            "bytes": 1760
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteFooter-BPtp_caG.js",
+            "bytes": 1862
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/site-BLxHPMrU.js",
+            "bytes": 1032
+          },
+          {
+            "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "bytes": 0
+          },
+          {
+            "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+            "bytes": 300
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 1633
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 300
+          }
+        ],
+        "images": [],
+        "preloadImages": 0
+      },
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "route": "/insights/vietnam-securities/chapter-01",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "metrics": {
+        "title": "第一章 希望的起点：越南金融可控科技实验与外籍金融法官｜越南和义观达律师事务所",
+        "lang": "zh-CN",
+        "lcp": [
+          {
+            "time": 1908,
+            "tag": "H1"
+          }
+        ],
+        "shifts": [],
+        "policies": [],
+        "ttfb": 1539,
+        "resources": [
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-BgPi2g5U.css",
+            "bytes": 10712
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/layout-segment-context-1iXhO8RU.js",
+            "bytes": 519
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-DYxv0_Zk.js",
+            "bytes": 23736
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-XKyaHtl9.js",
+            "bytes": 741
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/readonly-url-search-params-sH8E28RI.js",
+            "bytes": 3483
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/framework-CT7kA8TQ.js",
+            "bytes": 61077
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/url-utils-DKJVPoJ9.js",
+            "bytes": 821
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/LanguageContext-nl58qKmv.js",
+            "bytes": 684
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/link-XEtHOOlz.js",
+            "bytes": 4248
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteHeader-DZS6UpTV.js",
+            "bytes": 1760
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/navigation-8s_hMgPr.js",
+            "bytes": 1705
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/site-BLxHPMrU.js",
+            "bytes": 1032
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteFooter-BPtp_caG.js",
+            "bytes": 1862
+          },
+          {
+            "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "bytes": 0
+          },
+          {
+            "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+            "bytes": 300
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 1633
+          },
+          {
+            "url": "https://vietnamlawyers.ai/insights.rsc?_rsc=D7MU_Pu6sppfqU2N",
+            "bytes": 3389
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 300
+          }
+        ],
+        "images": [],
+        "preloadImages": 0
+      },
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": [],
+        "incomplete": []
+      }
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "metrics": {
+        "title": "Cẩm nang Trung Quốc cho người Việt: đời sống và kinh doanh | HNQD",
+        "lang": "vi",
+        "lcp": [
+          {
+            "time": 572,
+            "tag": "H1"
+          }
+        ],
+        "shifts": [],
+        "policies": [],
+        "ttfb": 301.29999999701977,
+        "resources": [
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-BgPi2g5U.css",
+            "bytes": 10712
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/layout-segment-context-1iXhO8RU.js",
+            "bytes": 519
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-XKyaHtl9.js",
+            "bytes": 741
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-DYxv0_Zk.js",
+            "bytes": 23817
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/readonly-url-search-params-sH8E28RI.js",
+            "bytes": 3499
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/framework-CT7kA8TQ.js",
+            "bytes": 61035
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/navigation-8s_hMgPr.js",
+            "bytes": 1705
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/LanguageContext-nl58qKmv.js",
+            "bytes": 684
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/url-utils-DKJVPoJ9.js",
+            "bytes": 821
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteHeader-DZS6UpTV.js",
+            "bytes": 1760
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/site-BLxHPMrU.js",
+            "bytes": 1032
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteFooter-BPtp_caG.js",
+            "bytes": 1862
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/link-XEtHOOlz.js",
+            "bytes": 4248
+          },
+          {
+            "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "bytes": 0
+          },
+          {
+            "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+            "bytes": 300
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 1633
+          },
+          {
+            "url": "https://vietnamlawyers.ai/vi.rsc?_rsc=JzPykmGlCrTldWH9",
+            "bytes": 4745
+          },
+          {
+            "url": "https://vietnamlawyers.ai/vi/goc-nhin.rsc?_rsc=JzPykmGlCrTldWH9",
+            "bytes": 3587
+          },
+          {
+            "url": "https://vietnamlawyers.ai/vi/dich-vu.rsc?_rsc=JzPykmGlCrTldWH9",
+            "bytes": 3435
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 300
+          }
+        ],
+        "images": [],
+        "preloadImages": 0
+      },
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 3
+          },
+          {
+            "id": "link-in-text-block",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/loi-mo-dau",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "metrics": {
+        "title": "Để mỗi chuyến đi thêm an tâm | HNQD",
+        "lang": "vi",
+        "lcp": [
+          {
+            "time": 452,
+            "tag": "P"
+          }
+        ],
+        "shifts": [],
+        "policies": [],
+        "ttfb": 134.79999999701977,
+        "resources": [
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-BgPi2g5U.css",
+            "bytes": 10712
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/layout-segment-context-1iXhO8RU.js",
+            "bytes": 519
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-XKyaHtl9.js",
+            "bytes": 741
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-DYxv0_Zk.js",
+            "bytes": 23736
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/readonly-url-search-params-sH8E28RI.js",
+            "bytes": 3483
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/url-utils-DKJVPoJ9.js",
+            "bytes": 821
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/LanguageContext-nl58qKmv.js",
+            "bytes": 684
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/framework-CT7kA8TQ.js",
+            "bytes": 61036
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteHeader-DZS6UpTV.js",
+            "bytes": 1760
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/navigation-8s_hMgPr.js",
+            "bytes": 1705
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/link-XEtHOOlz.js",
+            "bytes": 4248
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteFooter-BPtp_caG.js",
+            "bytes": 1862
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/site-BLxHPMrU.js",
+            "bytes": 1032
+          },
+          {
+            "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "bytes": 0
+          },
+          {
+            "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+            "bytes": 300
+          },
+          {
+            "url": "https://vietnamlawyers.ai/vi.rsc?_rsc=GF1i50Tz6aajzTRP",
+            "bytes": 4745
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 1633
+          },
+          {
+            "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc.rsc?_rsc=GF1i50Tz6aajzTRP",
+            "bytes": 8028
+          },
+          {
+            "url": "https://vietnamlawyers.ai/vi/gioi-thieu.rsc?_rsc=GF1i50Tz6aajzTRP",
+            "bytes": 3504
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 300
+          }
+        ],
+        "images": [],
+        "preloadImages": 0
+      },
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "link-in-text-block",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "route": "/vi/dich-vu/tranh-chap-voi-cong-ty-trung-quoc",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "metrics": {
+        "title": "Luật sư giải quyết tranh chấp với công ty Trung Quốc | HNQD",
+        "lang": "vi",
+        "lcp": [
+          {
+            "time": 1368,
+            "tag": "H1"
+          }
+        ],
+        "shifts": [],
+        "policies": [],
+        "ttfb": 1109.199999988079,
+        "resources": [
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-BgPi2g5U.css",
+            "bytes": 10705
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-XKyaHtl9.js",
+            "bytes": 741
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/layout-segment-context-1iXhO8RU.js",
+            "bytes": 519
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/readonly-url-search-params-sH8E28RI.js",
+            "bytes": 3499
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/index-DYxv0_Zk.js",
+            "bytes": 23736
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/framework-CT7kA8TQ.js",
+            "bytes": 61036
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/url-utils-DKJVPoJ9.js",
+            "bytes": 821
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/LanguageContext-nl58qKmv.js",
+            "bytes": 684
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/navigation-8s_hMgPr.js",
+            "bytes": 1705
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteHeader-DZS6UpTV.js",
+            "bytes": 1760
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/link-XEtHOOlz.js",
+            "bytes": 4248
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/SiteFooter-BPtp_caG.js",
+            "bytes": 1862
+          },
+          {
+            "url": "https://vietnamlawyers.ai/assets/site-BLxHPMrU.js",
+            "bytes": 1032
+          },
+          {
+            "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+            "bytes": 0
+          },
+          {
+            "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+            "bytes": 300
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 1633
+          },
+          {
+            "url": "https://vietnamlawyers.ai/vi.rsc?_rsc=mfOgpBsWsyBYsxQk",
+            "bytes": 4745
+          },
+          {
+            "url": "https://vietnamlawyers.ai/vi/dich-vu.rsc?_rsc=mfOgpBsWsyBYsxQk",
+            "bytes": 3508
+          },
+          {
+            "url": "https://vietnamlawyers.ai/favicon.png",
+            "bytes": 300
+          }
+        ],
+        "images": [],
+        "preloadImages": 0
+      },
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 3
+          },
+          {
+            "id": "link-in-text-block",
+            "count": 1
+          }
+        ]
+      }
+    }
+  ],
+  "escapeFocus": true,
+  "menuClosed": true,
+  "languageSwitch": "zh-CN",
+  "noJavaScript": {
+    "lang": "vi",
+    "h1": "Để mỗi chuyến đi thêm an tâm"
+  }
+}

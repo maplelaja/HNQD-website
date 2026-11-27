@@ -1,5 +1,12 @@
 # Status
 
+## 当前交付状态 — 2026-11-27
+
+律所最后发布源码为28ddbb6，Cloudflare版本a28a83a6-9a12-4273-8a33-4cbcbc1be8f5（2026-11-25）；77篇中文连载标题／目录、27篇越南语指南分流、4个服务页交付边界已上线，46项回归、157页SEO及11页×4宽度验收见[SEO.md](SEO.md)。2026-11-26更新的是个人站发布基线和两站定位文档；2026-11-27补齐律所仓库文档、历史验证脚本与内容输入，不重新部署律所网站。
+
+当前规则以[AGENTS.md](AGENTS.md)与[POSITIONING.md](POSITIONING.md)为准。GitHub为maplelaja/HNQD-website，Gitee为SynergyConsulting/hnqd-website。以下记录按历史批次保留，旧的页面数、个人站定位或同步失败提示不代表本次最终状态；远端提交以本次推送后核验为准。
+
+
 Latest release: 2026-11-25, source 435125dc0e7b163f1cd823ef70f1fe3fd69a7838; Cloudflare 4b59242c-3f35-49f9-8cd4-f635f2288ec7. GTM, language keywords, contact changes and Liu photograph restoration verified live. 46 tests, 157 pages, 36 layout checks passed. GA4 account/report verification remains pending. Earlier entries are historical.
 
 Latest release, 2026-11-22 evening: staff editor at /editor, public news at /news and /vi/tin-tuc; source 20820f981cd6dceca60392c4dea8698872925c25, Cloudflare 8646cb60-c569-4a26-b8be-1b40dcd5f60c. AdSense script verified in 157 public page heads; private editor and previews excluded. 43 regression tests passed; credentials stored only as a salted hash in Cloudflare secrets. Personal site audience implementation is also live (Sites version 6). See the latest SEO.md section and docs/员工动态发布指南.md. Entries below describe earlier releases.

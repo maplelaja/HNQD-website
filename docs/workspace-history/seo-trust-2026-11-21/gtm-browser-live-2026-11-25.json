@@ -1,0 +1,180 @@
+{
+  "checkedAt": "2026-11-25T03:10:22.792Z",
+  "phase": "live",
+  "passed": true,
+  "records": [
+    {
+      "route": "/",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "errors": [],
+      "violations": [],
+      "gtmResponses": [
+        200
+      ],
+      "analyticsResponses": [
+        {
+          "url": "https://www.google-analytics.com",
+          "status": 204
+        }
+      ]
+    },
+    {
+      "route": "/vi",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "errors": [],
+      "violations": [],
+      "gtmResponses": [
+        200
+      ],
+      "analyticsResponses": [
+        {
+          "url": "https://www.google-analytics.com",
+          "status": 204
+        }
+      ]
+    },
+    {
+      "route": "/contact",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "errors": [],
+      "violations": [],
+      "gtmResponses": [
+        200
+      ],
+      "analyticsResponses": [
+        {
+          "url": "https://www.google-analytics.com",
+          "status": 204
+        }
+      ]
+    },
+    {
+      "route": "/team",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "errors": [],
+      "violations": [],
+      "gtmResponses": [
+        200
+      ],
+      "analyticsResponses": [
+        {
+          "url": "https://www.google-analytics.com",
+          "status": 204
+        }
+      ]
+    },
+    {
+      "route": "/professionals/feng-liu",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "errors": [],
+      "violations": [],
+      "gtmResponses": [
+        200
+      ],
+      "analyticsResponses": [
+        {
+          "url": "https://www.google-analytics.com",
+          "status": 204
+        }
+      ]
+    },
+    {
+      "route": "/vi/chuyen-gia/feng-liu",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "errors": [],
+      "violations": [],
+      "gtmResponses": [
+        200
+      ],
+      "analyticsResponses": [
+        {
+          "url": "https://www.google-analytics.com",
+          "status": 204
+        }
+      ]
+    },
+    {
+      "route": "/news",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "errors": [],
+      "violations": [],
+      "gtmResponses": [
+        200
+      ],
+      "analyticsResponses": [
+        {
+          "url": "https://www.google-analytics.com",
+          "status": 204
+        }
+      ]
+    },
+    {
+      "route": "/vi/tin-tuc",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "errors": [],
+      "violations": [],
+      "gtmResponses": [
+        200
+      ],
+      "analyticsResponses": [
+        {
+          "url": "https://www.google-analytics.com",
+          "status": 204
+        }
+      ]
+    },
+    {
+      "route": "/editor",
+      "widths": [
+        1440,
+        768,
+        390,
+        320
+      ],
+      "errors": [],
+      "violations": [],
+      "gtmResponses": [],
+      "analyticsResponses": []
+    }
+  ]
+}

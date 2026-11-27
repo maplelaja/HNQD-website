@@ -1,0 +1,212 @@
+{
+  "sitemap": 137,
+  "html": 138,
+  "langs": {
+    "zh-CN": 98,
+    "vi": 40
+  },
+  "failed": [
+    {
+      "url": "https://vietnamlawyers.ai/seo-nonexistent-20261121",
+      "status": 404
+    }
+  ],
+  "missing": [],
+  "duplicateTitles": [
+    {
+      "value": "在越南的中国企业法律顾问｜投资经营与争议解决｜越南和义观达律师事务所",
+      "urls": [
+        "https://vietnamlawyers.ai/",
+        "https://vietnamlawyers.ai"
+      ]
+    }
+  ],
+  "duplicateDescriptions": [
+    {
+      "value": "越南和义观达律师事务所立足河内，为在越南的中国公司和中国企业家提供投资、合同、劳动用工、合规、融资与争议解决法律支持，协同中越律师处理经营中的具体问题。",
+      "urls": [
+        "https://vietnamlawyers.ai/",
+        "https://vietnamlawyers.ai"
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "url": "https://vietnamlawyers.ai/",
+      "finalUrl": "https://vietnamlawyers.ai/",
+      "status": 302,
+      "ms": 40,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "private, no-store",
+        "cf-ray": "a5dd8a43ce59dd36-HKG",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Sat, 21 Nov 2026 06:11:58 GMT",
+        "location": "https://vietnamlawyers.ai/vi",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=R5V1vdp%2BtCaHEWaGJqiBkcdLG1kQwZEKZ7YQNWzZym35RZmE%2Bpz%2BPs7LMHK8xITHaYhh1R6SNtDwn%2FenBzqtQmvDaOawLPCYwaPEFpFPqLAh2ca5NsWryOkYaxjqfR1GZW%2FvBw%3D%3D\"}]}",
+        "server": "cloudflare",
+        "strict-transport-security": "max-age=86400",
+        "vary": "Accept-Language, Cookie",
+        "x-content-type-options": "nosniff"
+      },
+      "bytes": 0
+    },
+    {
+      "url": "https://vietnamlawyers.ai/",
+      "finalUrl": "https://vietnamlawyers.ai/",
+      "status": 200,
+      "ms": 57,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "private, no-store",
+        "cf-ray": "a5dd8a440fe604f4-HKG",
+        "connection": "keep-alive",
+        "content-encoding": "br",
+        "content-security-policy": "base-uri 'self'; object-src 'none'; frame-ancestors 'self'",
+        "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; frame-ancestors 'self'",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Sat, 21 Nov 2026 06:11:58 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=qCAjrsyHu%2B9Tjjj8Z8C5LpRqy%2Flc9hri%2ByBoAn81BYgCcp3nZ5MVhUoseEXVshML1OENZdCS8ssXCNtQNbM7MExXUcYJwEtu0%2BYgXbbiXtQLDuBUaJ4UEIWLEF2oGwMXLPn5CQ%3D%3D\"}]}",
+        "server": "cloudflare",
+        "strict-transport-security": "max-age=86400",
+        "transfer-encoding": "chunked",
+        "vary": "RSC, Accept, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Next-Url, X-Vinext-Interception-Context, X-Vinext-Mounted-Slots, X-Vinext-Rsc-Render-Mode, Accept-Language, Cookie",
+        "x-content-type-options": "nosniff"
+      },
+      "bytes": 45096
+    },
+    {
+      "url": "https://vietnamlawyers.ai/services",
+      "finalUrl": "https://vietnamlawyers.ai/services",
+      "status": 200,
+      "ms": 51,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "no-store, must-revalidate",
+        "cf-ray": "a5dd8a445fe9dd36-HKG",
+        "connection": "keep-alive",
+        "content-encoding": "br",
+        "content-security-policy": "base-uri 'self'; object-src 'none'; frame-ancestors 'self'",
+        "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; frame-ancestors 'self'",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Sat, 21 Nov 2026 06:11:58 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=WQqyYst85ZEGBUMKKbNy0bOzsf8Sp4uORj6NYpqVMGg8WStuFKKF0I%2BZExjF%2BFobuCh8gbC%2BILl4HxEYek82cQ%2BDJcZ6LgG5%2F0o8FQDKWcobNOW9SZZCcok7JJsat8sQ3i1yuQ%3D%3D\"}]}",
+        "server": "cloudflare",
+        "strict-transport-security": "max-age=86400",
+        "transfer-encoding": "chunked",
+        "vary": "RSC, Accept, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Next-Url, X-Vinext-Interception-Context, X-Vinext-Mounted-Slots, X-Vinext-Rsc-Render-Mode",
+        "x-content-type-options": "nosniff"
+      },
+      "bytes": 31576
+    },
+    {
+      "url": "https://vietnamlawyers.ai/?lang=zh",
+      "finalUrl": "https://vietnamlawyers.ai/?lang=zh",
+      "status": 200,
+      "ms": 51,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "private, no-store",
+        "cf-ray": "a5dd8a44b8b6dd36-HKG",
+        "connection": "keep-alive",
+        "content-encoding": "br",
+        "content-security-policy": "base-uri 'self'; object-src 'none'; frame-ancestors 'self'",
+        "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; frame-ancestors 'self'",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Sat, 21 Nov 2026 06:11:58 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=aKMg3c98%2BNgA5UGN300658L71v2HOokGMuLlddNbDpJZLjJRBFNSdF5l2pxvly79100KecDEIVhgbJ4fGSx0E2lsNohDGtXP0JRO2XUwzNQZpIZbx6RN4yFRVestGKrNT8gYag%3D%3D\"}]}",
+        "server": "cloudflare",
+        "set-cookie": "site_language=zh; Path=/; Max-Age=31536000; HttpOnly; SameSite=Lax; Secure",
+        "strict-transport-security": "max-age=86400",
+        "transfer-encoding": "chunked",
+        "vary": "RSC, Accept, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Next-Url, X-Vinext-Interception-Context, X-Vinext-Mounted-Slots, X-Vinext-Rsc-Render-Mode, Accept-Language, Cookie",
+        "x-content-type-options": "nosniff"
+      },
+      "bytes": 45109
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi?lang=vi",
+      "finalUrl": "https://vietnamlawyers.ai/vi?lang=vi",
+      "status": 200,
+      "ms": 47,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "private, no-store",
+        "cf-ray": "a5dd8a45099ddd36-HKG",
+        "connection": "keep-alive",
+        "content-encoding": "br",
+        "content-security-policy": "base-uri 'self'; object-src 'none'; frame-ancestors 'self'",
+        "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; frame-ancestors 'self'",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Sat, 21 Nov 2026 06:11:58 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2FAutC7N2s748q6lpBsHrq7csTM26vPCZgmy23IwWHpAhcjX0zN3BH8Ji8dDhrs%2B1Wetlh3%2B9HgRUH%2FfpL%2B%2B4DvvwY%2FHYW7lGD9FNxCZ%2BlpqgSPchdE%2F%2FWfooF3%2BYRwOdrpNWiw%3D%3D\"}]}",
+        "server": "cloudflare",
+        "set-cookie": "site_language=vi; Path=/; Max-Age=31536000; HttpOnly; SameSite=Lax; Secure",
+        "strict-transport-security": "max-age=86400",
+        "transfer-encoding": "chunked",
+        "vary": "RSC, Accept, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Next-Url, X-Vinext-Interception-Context, X-Vinext-Mounted-Slots, X-Vinext-Rsc-Render-Mode, Accept-Language, Cookie",
+        "x-content-type-options": "nosniff"
+      },
+      "bytes": 31034
+    },
+    {
+      "url": "http://vietnamlawyers.ai/services",
+      "finalUrl": "http://vietnamlawyers.ai/services",
+      "status": 308,
+      "ms": 94,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-ray": "a5dd8a45895509d8-HKG",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Sat, 21 Nov 2026 06:11:58 GMT",
+        "location": "https://vietnamlawyers.ai/services",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=CUxPsAyBu4pEiBVAgiP1iJ8w6mSQCQWOgHX%2FFQKCl19k21LV8oZXJXeh2ZVCkqFxsmBHK8qzwpngZF0WdrduQd4IhG4SQo1IsB54QG%2BgAI3q89nvCNu5RsAXxKbErTqjh06xjQ%3D%3D\"}]}",
+        "server": "cloudflare",
+        "x-content-type-options": "nosniff"
+      },
+      "bytes": 0
+    },
+    {
+      "url": "https://www.vietnamlawyers.ai/vi",
+      "finalUrl": "https://www.vietnamlawyers.ai/vi",
+      "status": 308,
+      "ms": 321,
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-ray": "a5dd8a478f664679-HKG",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Sat, 21 Nov 2026 06:11:59 GMT",
+        "location": "https://vietnamlawyers.ai/vi",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=WCHt1UmDQMhWTFfI7p1QAWiJXoCoqsa1Zi0YI6H4La36L6ZEItefuXQiqn%2FhVIyS4tHGuLhVs3lFit5ms8DQnPSOI3MQDL8CQwZq692UDBayAoDBW8GPHHKytW%2B0%2FvWkdUm8g5tw8E0%3D\"}]}",
+        "server": "cloudflare",
+        "strict-transport-security": "max-age=86400",
+        "x-content-type-options": "nosniff"
+      },
+      "bytes": 0
+    }
+  ]
+}

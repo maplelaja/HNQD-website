@@ -1,0 +1,44 @@
+✔ legacy Drizzle TypeScript transformer works with the patched esbuild dependency (59.9715ms)
+✔ updated ESLint TypeScript parser and rules still inspect source files (4521.61ms)
+✔ public sharing uses a valid static image and excludes the unsupported dynamic OG runtime (71.8974ms)
+✔ Satori compression dependency retains ZIP and deflate functionality (13.0799ms)
+✔ malformed ZIP64 input is rejected without hanging the process (67.5029ms)
+✔ entry homepage negotiates supported languages, regional variants and weighted order (287.8782ms)
+✔ saved manual language takes precedence over browser settings (26.1002ms)
+✔ manual selection works immediately without cookies and stores only a bounded language preference (46.7375ms)
+✔ deep links retain their requested language despite a conflicting preference (62.6607ms)
+✔ temporary homepage redirect preserves campaigns and has a stable destination (12.2068ms)
+✔ prefetch and RSC requests never change preferences or negotiate a page redirect (122.2594ms)
+✔ static assets and invalid choices do not store preferences; HEAD also negotiates (20.3777ms)
+✔ both navigation menus expose explicit language links without requiring JavaScript (15.0408ms)
+✔ audience-specific service pages are discoverable, indexable and accurately described (286.9575ms)
+✔ different service intents do not claim to be translations; entity profiles keep reciprocal alternates (131.6695ms)
+✔ Vietnamese contact, Zalo and China network are localized (142.7586ms)
+✔ Vietnamese restoration and alliance wording remain language-specific (66.054ms)
+✔ bank service, restored profile and canonical identity are consistent (208.1883ms)
+✔ legal series render complete articles, navigation and sitemap entries (527.4846ms)
+✔ renders every public HTML route (104.3472ms)
+✔ homepage contains the finished brand, navigation, and social metadata (5.8986ms)
+✔ services follow the seven-module framework (4.6938ms)
+✔ content pages expose GEO and accessibility basics (175.5993ms)
+✔ robots and sitemap routes are available (1.8891ms)
+✔ English firm routes remain deferred (0.735ms)
+✔ temporarily hidden academic profiles are not publicly accessible (0.8336ms)
+✔ production entry points redirect once and preserve path and query (0.8266ms)
+✔ security policy covers pages, errors and static assets without merging HTML and RSC caches (12.8148ms)
+✔ homepage defers offscreen photos while profile hero photos remain eager (10.0198ms)
+✔ specific Chinese services have independent, discoverable task and contact journeys (187.847ms)
+✔ Chinese method article is represented once and short articles offer sources and next steps (81.5797ms)
+✔ series attribution follows confirmed authors while preserving the complete imported text (666.6049ms)
+✔ Vietnamese titles specify China and a Chinese-only profile is labelled before navigation (36.2076ms)
+✔ contact actions precede office details and remain native links without requiring scripts (19.1851ms)
+✔ all 27 Vietnamese articles render complete reader text, truthful metadata and navigable sources (542.3134ms)
+✔ guide hub and existing customer journeys make articles discoverable and services reciprocal (64.5828ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 36
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5870.7685

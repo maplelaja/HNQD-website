@@ -1,0 +1,3 @@
+# Keep the archived evidence byte-for-byte so its SHA-256 manifest is portable.
+docs/workspace-history/** -text -whitespace
+*.docx binary

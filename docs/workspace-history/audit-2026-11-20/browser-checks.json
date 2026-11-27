@@ -1,0 +1,377 @@
+{
+  "checkedAt": "2026-11-20T06:43:19.577Z",
+  "results": [
+    {
+      "route": "/",
+      "status": 200,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [],
+      "lang": "zh-CN",
+      "pageErrors": []
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [],
+      "lang": "zh-CN",
+      "pageErrors": []
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [],
+      "lang": "zh-CN",
+      "pageErrors": []
+    },
+    {
+      "route": "/vi",
+      "status": 200,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [],
+      "lang": "vi",
+      "pageErrors": []
+    },
+    {
+      "route": "/vi",
+      "status": 200,
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [],
+      "lang": "vi",
+      "pageErrors": []
+    },
+    {
+      "route": "/vi",
+      "status": 200,
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [],
+      "lang": "vi",
+      "pageErrors": []
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [
+        {
+          "href": "mailto:chenjinlin001@126.com",
+          "y": 883.5625
+        },
+        {
+          "href": "tel:+84978764010",
+          "y": 933.3125
+        },
+        {
+          "href": "tel:+8613567495747",
+          "y": 983.0625
+        }
+      ],
+      "lang": "zh-CN",
+      "pageErrors": []
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [
+        {
+          "href": "mailto:chenjinlin001@126.com",
+          "y": 882.375
+        },
+        {
+          "href": "tel:+84978764010",
+          "y": 932.125
+        },
+        {
+          "href": "tel:+8613567495747",
+          "y": 981.875
+        }
+      ],
+      "lang": "zh-CN",
+      "pageErrors": []
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [
+        {
+          "href": "mailto:chenjinlin001@126.com",
+          "y": 995.3125
+        },
+        {
+          "href": "tel:+84978764010",
+          "y": 1067.8125
+        },
+        {
+          "href": "tel:+8613567495747",
+          "y": 1117.5625
+        }
+      ],
+      "lang": "zh-CN",
+      "pageErrors": []
+    },
+    {
+      "route": "/vi/lien-he",
+      "status": 200,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [
+        {
+          "href": "mailto:Franc.f.LIU@gmail.com",
+          "y": 746.953125
+        },
+        {
+          "href": "tel:+84396317185",
+          "y": 774.953125
+        }
+      ],
+      "lang": "vi",
+      "pageErrors": []
+    },
+    {
+      "route": "/vi/lien-he",
+      "status": 200,
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [
+        {
+          "href": "mailto:Franc.f.LIU@gmail.com",
+          "y": 1080.140625
+        },
+        {
+          "href": "tel:+84396317185",
+          "y": 1108.140625
+        }
+      ],
+      "lang": "vi",
+      "pageErrors": []
+    },
+    {
+      "route": "/vi/lien-he",
+      "status": 200,
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [
+        {
+          "href": "mailto:Franc.f.LIU@gmail.com",
+          "y": 1191.984375
+        },
+        {
+          "href": "tel:+84396317185",
+          "y": 1219.984375
+        }
+      ],
+      "lang": "vi",
+      "pageErrors": []
+    },
+    {
+      "route": "/services",
+      "status": 200,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [],
+      "lang": "zh-CN",
+      "pageErrors": []
+    },
+    {
+      "route": "/services",
+      "status": 200,
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [],
+      "lang": "zh-CN",
+      "pageErrors": []
+    },
+    {
+      "route": "/services",
+      "status": 200,
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [],
+      "lang": "zh-CN",
+      "pageErrors": []
+    },
+    {
+      "route": "/vi/dich-vu/tranh-chap-voi-cong-ty-trung-quoc",
+      "status": 200,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [],
+      "lang": "vi",
+      "pageErrors": []
+    },
+    {
+      "route": "/vi/dich-vu/tranh-chap-voi-cong-ty-trung-quoc",
+      "status": 200,
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [],
+      "lang": "vi",
+      "pageErrors": []
+    },
+    {
+      "route": "/vi/dich-vu/tranh-chap-voi-cong-ty-trung-quoc",
+      "status": 200,
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [],
+      "lang": "vi",
+      "pageErrors": []
+    },
+    {
+      "route": "/insights/vietnam-tax/chapter-09",
+      "status": 200,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [],
+      "lang": "zh-CN",
+      "pageErrors": []
+    },
+    {
+      "route": "/insights/vietnam-tax/chapter-09",
+      "status": 200,
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [],
+      "lang": "zh-CN",
+      "pageErrors": []
+    },
+    {
+      "route": "/insights/vietnam-tax/chapter-09",
+      "status": 200,
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [],
+      "lang": "zh-CN",
+      "pageErrors": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/chon-dung-dien-nhap-canh",
+      "status": 200,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [],
+      "lang": "vi",
+      "pageErrors": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/chon-dung-dien-nhap-canh",
+      "status": 200,
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [],
+      "lang": "vi",
+      "pageErrors": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/chon-dung-dien-nhap-canh",
+      "status": 200,
+      "width": 320,
+      "scrollWidth": 320,
+      "overflow": false,
+      "brokenImages": [],
+      "contactLinks": [],
+      "lang": "vi",
+      "pageErrors": []
+    }
+  ],
+  "interactions": [
+    {
+      "javaScriptEnabled": true,
+      "initial": {
+        "url": "https://vietnamlawyers.ai/vi",
+        "lang": "vi"
+      },
+      "switched": {
+        "url": "https://vietnamlawyers.ai/?lang=zh",
+        "lang": "zh-CN"
+      },
+      "remembered": {
+        "url": "https://vietnamlawyers.ai/",
+        "lang": "zh-CN"
+      },
+      "deepLink": {
+        "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/chon-dung-dien-nhap-canh",
+        "lang": "vi",
+        "mainChars": 4805
+      }
+    },
+    {
+      "javaScriptEnabled": false,
+      "initial": {
+        "url": "https://vietnamlawyers.ai/vi",
+        "lang": "vi"
+      },
+      "switched": {
+        "url": "https://vietnamlawyers.ai/?lang=zh",
+        "lang": "zh-CN"
+      },
+      "remembered": {
+        "url": "https://vietnamlawyers.ai/",
+        "lang": "zh-CN"
+      },
+      "deepLink": {
+        "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/chon-dung-dien-nhap-canh",
+        "lang": "vi",
+        "mainChars": 4805
+      }
+    }
+  ]
+}

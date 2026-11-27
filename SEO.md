@@ -1,18 +1,18 @@
 # vietnamlawyers.ai 与 vietnamlawyer.ai：SEO / GEO 实施记录与可复用流程
 
-更新日期：2026-11-26（Asia/Saigon）
+更新日期：2026-11-27（Asia/Saigon）
 正式网站：[vietnamlawyers.ai](https://vietnamlawyers.ai/)  
 用途：汇总截至目前有记录支持的 SEO、GEO、内容发现、双语体验与相关技术优化，供后续维护和提炼技能使用。本文是实施台账与经验材料，尚未创建或安装技能。
 
 ## 1. 使用方式与状态口径
 
-**最新状态：个人站第一阶段已于2026-11-26正式发布。** 2026-11-26（Asia/Saigon）：用户审核认可并明确授权后，英语版和越南语版已正式发布。Sites第8版，发布源码提交`bb5bb140612c1507bd06e77e8702757a74f8b440`，部署`appgdep_6b0721b0e7b88191a60d84385337bb8d`成功。正式域名34页均返回200，标题和摘要各34个且唯一，语言、canonical、内链及锚点检查通过；12个重点页面×4种宽度共48组布局、手机自动可访问性及脚本检查通过。英越桌面各6个导航逐项点击、双向语言切换、手机联系入口、菜单键盘操作、首页主按钮至对应联系锚点、三类邮件收件人／主题／正文以及无JavaScript读取检查通过。未真实发送邮件。 发布源码已同步[个人GitHub提交](https://github.com/maplelaja/franc-liu-website/commit/bb5bb140612c1507bd06e77e8702757a74f8b440)，英越两份执行参照已改为发布基线。详见[个人正式验收](../../vietnamlawyer-site/.sites-checkout/docs/phase-one-production-2026-11-26.json)。本仓库仅同步定位、SEO与维护记录，不发布律所页面或更改其业务功能。以下同日预览描述保留为历史过程。
+**最新状态：个人站第一阶段已于2026-11-26正式发布。** 2026-11-26（Asia/Saigon）：用户审核认可并明确授权后，英语版和越南语版已正式发布。Sites第8版，发布源码提交`bb5bb140612c1507bd06e77e8702757a74f8b440`，部署`appgdep_6b0721b0e7b88191a60d84385337bb8d`成功。正式域名34页均返回200，标题和摘要各34个且唯一，语言、canonical、内链及锚点检查通过；12个重点页面×4种宽度共48组布局、手机自动可访问性及脚本检查通过。英越桌面各6个导航逐项点击、双向语言切换、手机联系入口、菜单键盘操作、首页主按钮至对应联系锚点、三类邮件收件人／主题／正文以及无JavaScript读取检查通过。未真实发送邮件。 发布源码已同步[个人GitHub提交](https://github.com/maplelaja/franc-liu-website/commit/bb5bb140612c1507bd06e77e8702757a74f8b440)，英越两份执行参照已改为发布基线。详见[个人正式验收](https://github.com/maplelaja/franc-liu-website/blob/main/docs/phase-one-production-2026-11-26.json)。本仓库仅同步定位、SEO与维护记录，不发布律所页面或更改其业务功能。以下同日预览描述保留为历史过程。
 
-2026-11-26定位维护：用户确认ops.vietnamlawyer.ai当天上线，个人站增加向越南律所提供运营AI Agent、向欧美客户提供AI支持的高效且降低成本的越南法律服务两条业务线。两份POSITIONING.md已同步；个人越南语以越南律所为主要受众，保留企业法务等方案路径和数据控制要求。本轮只形成重构审核建议及维护定位文档；未修改或发布两个网站页面，律所中越文受众不变。公开ops仅核实Cloudflare Access登录页，未验证登录后功能、销售状态或安全能力。详见[个人站SEO记录](../../vietnamlawyer-site/.sites-checkout/SEO.md)。本轮没有GSC／GA4或搜索效果新证据，未提交或推送GitHub；已有未提交修改保留。
+2026-11-26定位维护：用户确认ops.vietnamlawyer.ai当天上线，个人站增加向越南律所提供运营AI Agent、向欧美客户提供AI支持的高效且降低成本的越南法律服务两条业务线。两份POSITIONING.md已同步；个人越南语以越南律所为主要受众，保留企业法务等方案路径和数据控制要求。本轮只形成重构审核建议及维护定位文档；未修改或发布两个网站页面，律所中越文受众不变。公开ops仅核实Cloudflare Access登录页，未验证登录后功能、销售状态或安全能力。详见[个人站SEO记录](https://github.com/maplelaja/franc-liu-website/blob/main/SEO.md)。本轮没有GSC／GA4或搜索效果新证据，未提交或推送GitHub；已有未提交修改保留。
 
 同轮补充（用户明确）：ops初期仅律所内部使用，验证无误后作为展示品向其他律所推广；目前由律师与法律咨询客户沟通并初步分析后录入Agent系统，由律师与LLM协作形成最终方案。客户直接在网站提问、自动进入系统为后续规划。本轮方案据此区分内部上线、对外展示与未来接入，不以对外销售或开放试用作当前承诺。
 
-随后第一阶段实施（2026-11-26）：用户认可方案并要求先预览审核，特别强调面向越南律所的deployment服务。个人站英越首页、导航、联系分流和服务落点已本地实现，新增4页后共34页；部署服务明确评估、设计、配置和培训，与Ops内部验证及后续展示分开。构建、类型与14项回归通过，34页SEO／内链检查通过，12页×4宽度48组布局及手机自动可访问性检查通过。已提供本机及离线预览，以及独立的[英语执行参照](../../vietnamlawyer-site/.sites-checkout/docs/restructure-2026-11-26/English-Phase1-Reference.md)和[越南语执行参照](../../vietnamlawyer-site/.sites-checkout/docs/restructure-2026-11-26/Vietnamese-Phase1-Reference.md)。两份定位文件一致。此轮未修改律所网站页面，未部署两个网站，未同步Sites新版本或GitHub；此前同日的“仅方案”状态保留为历史。具体验收见[个人站记录](../../vietnamlawyer-site/.sites-checkout/docs/phase-one-validation-2026-11-26.json)。
+随后第一阶段实施（2026-11-26）：用户认可方案并要求先预览审核，特别强调面向越南律所的deployment服务。个人站英越首页、导航、联系分流和服务落点已本地实现，新增4页后共34页；部署服务明确评估、设计、配置和培训，与Ops内部验证及后续展示分开。构建、类型与14项回归通过，34页SEO／内链检查通过，12页×4宽度48组布局及手机自动可访问性检查通过。已提供本机及离线预览，以及独立的[英语执行参照](https://github.com/maplelaja/franc-liu-website/blob/main/docs/restructure-2026-11-26/English-Phase1-Reference.md)和[越南语执行参照](https://github.com/maplelaja/franc-liu-website/blob/main/docs/restructure-2026-11-26/Vietnamese-Phase1-Reference.md)。两份定位文件一致。此轮未修改律所网站页面，未部署两个网站，未同步Sites新版本或GitHub；此前同日的“仅方案”状态保留为历史。具体验收见[个人站记录](https://github.com/maplelaja/franc-liu-website/blob/main/docs/phase-one-validation-2026-11-26.json)。
 
 后续补充（2026-11-26）：用户确认Ops已在越南本土律所实施，可按律所及其客户要求定制流程、接入知名LLM并提供Ops本地部署。个人站越南语预览与两份Markdown已补入这些服务选项，明确应用本地部署不等于所有LLM离线；英语预览加入有官方来源的Lawhive、Norm Law独立行业案例。两种语言分别规划YouTube频道，讲述越南本土律师使用Ops改善效率及逐步提升质量；URL未提供前只显示即将推出。已同步定位及维护要求；本轮未修改律所网站页面，仍未发布生产或推送GitHub。
 
@@ -218,17 +218,17 @@
 | --- | --- |
 | 发布源码提交 | `4293e0d5c66b86b04addc3ea40a9fe1e7f6b0251`，已推送GitHub `main` |
 | 部署时间 | 2026-11-21 13:11:27.588（Asia/Saigon，UTC+7）；部署历史原始UTC为2026-11-21T06:11:27.588Z，版本创建时间略早于部署时间 |
-| 构建、类型、回归检查 | 构建、TypeScript检查与36/36项自动测试通过，无失败、跳过或待办用例；见[构建日志](../../seo-p1-2026-11-20/build.log)和[测试日志](../../seo-p1-2026-11-20/tests.log) |
-| 本地浏览器范围、截图与可访问性 | 19个代表页×1440／768／390／320宽度，共76组布局检查通过；19页axe未发现自动规则违规；菜单Escape焦点、关闭和切语言通过；4个无JavaScript页面通过；见[预览浏览器记录](../../seo-p1-2026-11-20/preview/browser-checks.json) |
-| 正式Cloudflare版本与可回退版本 | 当前 `1dd87b49-f44b-4c9f-be94-46be1f3c7d5c`；前一可回退版本 `1ef3c241-b52a-47bd-a6a2-a23e45119fe8`。见[部署日志](../../seo-p1-2026-11-20/deploy.log)及[部署历史](../../seo-p1-2026-11-20/deployment-history.log)；未实际执行回退 |
-| 正式域名HTTP／语言／布局复核 | 全137个页面200；正式再次完成19页×4宽度＝76组布局、19页axe、菜单／语言及4页无脚本检查。320×568视口中两版联系按钮均位于首屏。见[正式浏览器记录](../../seo-p1-2026-11-20/live/browser-checks.json) |
-| 内链、元数据与Article | 未发现重复title／description、失效内链、无效片段锚点、hreflang问题或孤页候选；109个Article的author和image缺失均为0。见[正式链接与元数据分析](../../seo-p1-2026-11-20/live/link-metadata-analysis.json)；不等于所有推荐schema字段或法律依据均已完善 |
-| 连载、资源与隐藏页面回归 | 184项检查通过，覆盖77篇中文连载、92张文章图片及相关入口／资源／隐藏页面；隐藏页面维持预期404。见[正式连载回归日志](../../seo-p1-2026-11-20/series-live.log) |
+| 构建、类型、回归检查 | 构建、TypeScript检查与36/36项自动测试通过，无失败、跳过或待办用例；见[构建日志](docs/workspace-history/seo-p1-2026-11-20/build.log)和[测试日志](docs/workspace-history/seo-p1-2026-11-20/tests.log) |
+| 本地浏览器范围、截图与可访问性 | 19个代表页×1440／768／390／320宽度，共76组布局检查通过；19页axe未发现自动规则违规；菜单Escape焦点、关闭和切语言通过；4个无JavaScript页面通过；见[预览浏览器记录](docs/workspace-history/seo-p1-2026-11-20/preview/browser-checks.json) |
+| 正式Cloudflare版本与可回退版本 | 当前 `1dd87b49-f44b-4c9f-be94-46be1f3c7d5c`；前一可回退版本 `1ef3c241-b52a-47bd-a6a2-a23e45119fe8`。见[部署日志](docs/workspace-history/seo-p1-2026-11-20/deploy.log)及[部署历史](docs/workspace-history/seo-p1-2026-11-20/deployment-history.log)；未实际执行回退 |
+| 正式域名HTTP／语言／布局复核 | 全137个页面200；正式再次完成19页×4宽度＝76组布局、19页axe、菜单／语言及4页无脚本检查。320×568视口中两版联系按钮均位于首屏。见[正式浏览器记录](docs/workspace-history/seo-p1-2026-11-20/live/browser-checks.json) |
+| 内链、元数据与Article | 未发现重复title／description、失效内链、无效片段锚点、hreflang问题或孤页候选；109个Article的author和image缺失均为0。见[正式链接与元数据分析](docs/workspace-history/seo-p1-2026-11-20/live/link-metadata-analysis.json)；不等于所有推荐schema字段或法律依据均已完善 |
+| 连载、资源与隐藏页面回归 | 184项检查通过，覆盖77篇中文连载、92张文章图片及相关入口／资源／隐藏页面；隐藏页面维持预期404。见[正式连载回归日志](docs/workspace-history/seo-p1-2026-11-20/series-live.log) |
 | 本轮最终页面数量 | 构建与正式sitemap均为137个唯一URL：97个中文、40个越南语 |
 | GitHub同步状态 | 发布源码已同步GitHub `main`；最终验收文档单独归档提交，部署源码仍以本表所列实现提交为准 |
 | 无法完成或仍需事实／账号的事项 | S-03待接入：无GSC／GA4，Windsor登录未完成。P2／P3未整体实施；没有新的排名、曝光、实际AI引用或有效咨询增长结论 |
 
-可版本化的结果汇总见[本轮验收摘要](docs/SEO-P1-verification_2026-11-21.json)，详细逐篇核对见[正式抓取验证摘要](../../seo-p1-2026-11-20/live/verified-summary.json)：77篇中文连载的作者与原HTML正文、27篇越南语指南的作者与日期全部通过。320×568视口下，中文电话按钮顶部／底部为357.75／411.75像素，越南语为333.53／384.03像素。109个Article仍有82个未设置`citation`字段；该字段与可见法源覆盖不是同一指标，不将本轮署名修复写成全部法律依据已补齐。
+可版本化的结果汇总见[本轮验收摘要](docs/SEO-P1-verification_2026-11-21.json)，详细逐篇核对见[正式抓取验证摘要](docs/workspace-history/seo-p1-2026-11-20/live/verified-summary.json)：77篇中文连载的作者与原HTML正文、27篇越南语指南的作者与日期全部通过。320×568视口下，中文电话按钮顶部／底部为357.75／411.75像素，越南语为333.53／384.03像素。109个Article仍有82个未设置`citation`字段；该字段与可见法源覆盖不是同一指标，不将本轮署名修复写成全部法律依据已补齐。
 
 ### 6.3 本轮实现与验收覆盖说明
 
@@ -361,9 +361,9 @@
 
 下列资料位于本仓库上两级的任务工作区，未因本文自动复制进网站发布目录：
 
-- [2026-11-16审计建议与状态清单](../../website-audit-2026-11-16_审计建议与行动清单.md)。
-- [2026-11-20中越文审查与20项改进清单](../../vietnamlawyers.ai_中越文SEO审查与改进清单_2026-11-20.md)。
-- [飞书框架与官方原则对照](../../audit-2026-11-20/reference-findings.md)。
+- [2026-11-16审计建议与状态清单](docs/workspace-history/website-audit-2026-11-16_审计建议与行动清单.md)。
+- [2026-11-20中越文审查与20项改进清单](docs/workspace-history/vietnamlawyers.ai_中越文SEO审查与改进清单_2026-11-20.md)。
+- [飞书框架与官方原则对照](docs/workspace-history/audit-2026-11-20/reference-findings.md)。
 - `website-audit-2026-11-16/`：早期原始审计快照、图片与JSON。
 - `seo-geo-verification-2026-11-16/`、`seo-geo-live-verification-2026-11-16/`：客户分流的预览与线上检查。
 - `guide-publication-verification-2026-11-16/`：指南发布前后验证。
@@ -658,3 +658,14 @@ SEO skill准备：固定采用“域名—语言—客户—需求—价值主�
 4. 服务页明确拟交付内容、边界和费用影响因素；没有真实授权案例时只使用明确标注的假设情景。普法个人指南与企业业务咨询分流。
 5. AI数据控制逐项区分客户要求、项目可选方案和已验证功能；导航、元数据及联系页必须使用同一定位。
 6. 分别保存实现提交、构建测试、生产版本、正式域名验收与GitHub同步记录。自动检查通过不等于排名提升、账户获批或全面无障碍认证。
+
+## 2026-11-27：律所网站完整仓库交付与双平台同步
+
+- 用户要求把vietnamlawyers.ai建设涉及的文档和源码更新到GitHub，并同步Gitee。确认对应地址为[GitHub](https://github.com/maplelaja/HNQD-website)与[Gitee](https://gitee.com/SynergyConsulting/hnqd-website)。同步前GitHub main为a5a89dc04a7736fbc26673101b8624f57f026cf2，Gitee main为353a18043c1ea4e40e3d6f4ca74a1e6ed7b541ad；已确认Gitee提交为当前历史祖先，可正常快进推送，无需强制覆盖。
+- 保留全部已有应用、组件、Worker、导入内容、公开图片、数据库迁移、锁文件和测试源码。补齐[工作区历史归档](docs/workspace-history/README.md)及[内容输入材料](docs/content-sources/README.md)，将构建说明、维护入口及旧状态摘要更新为当前交付口径。个人站跨仓库证据改用GitHub链接，避免独立克隆后引用失效。
+- 本轮是仓库整理与移交，不重新发布网站、不修改生产数据库或广告账户。网站当前运行版本仍为2026-11-25 P2版本；历史原稿不等于最新法律核验，个人站2026-11-26定位不改变律所两类受众。
+- 依赖缓存、构建目录、云端密钥、.dev.vars、员工密码／会话、生产数据库内容、原始证照与内部复核稿不进入Git。公开页面使用的已授权图片及公开资质说明继续包含在源码中。
+- AdSense最新用户补充：仅勾选声明并重新提交，未修改机构名称、联系人或地址；随后首页显示资料已收到、广告设置确认，但网站连接仍Required，Let's go点击无响应。该事实更新此前“尚未确认重新提交”的记录；仅有用户确认与截图，没有资料修正、Google重新审核受理或获批证据，仍待定位具体字段和后台操作故障。
+- 完成本轮检查后以两端main的实际提交一致性验收；仅提交文档不等于生产重新部署或AdSense问题已解决。
+
+本次验证：重新构建、TypeScript及46项回归全部通过；140份归档的SHA-256及59份Markdown中的203个本地链接检查通过。详见[本轮交付检查](docs/repository-sync-2026-11-27/validation.json)。

@@ -1,0 +1,1207 @@
+{
+  "checkedAt": "2026-11-17T04:45:22.726Z",
+  "sitemapURLs": 134,
+  "checks": [
+    {
+      "url": "http://vietnamlawyers.ai/vi?audit=one%20two",
+      "status": 308,
+      "failures": [],
+      "location": "https://vietnamlawyers.ai/vi?audit=one%20two",
+      "cache": null,
+      "type": null
+    },
+    {
+      "url": "http://vietnamlawyers.ai/images/chen-jinlin-portrait.webp?audit=1",
+      "status": 308,
+      "failures": [],
+      "location": "https://vietnamlawyers.ai/images/chen-jinlin-portrait.webp?audit=1",
+      "cache": null,
+      "type": null
+    },
+    {
+      "url": "http://www.vietnamlawyers.ai/vi?audit=one%20two",
+      "status": 308,
+      "failures": [],
+      "location": "https://vietnamlawyers.ai/vi?audit=one%20two",
+      "cache": null,
+      "type": null
+    },
+    {
+      "url": "http://www.vietnamlawyers.ai/images/chen-jinlin-portrait.webp?audit=1",
+      "status": 308,
+      "failures": [],
+      "location": "https://vietnamlawyers.ai/images/chen-jinlin-portrait.webp?audit=1",
+      "cache": null,
+      "type": null
+    },
+    {
+      "url": "https://www.vietnamlawyers.ai/vi?audit=one%20two",
+      "status": 308,
+      "failures": [],
+      "location": "https://vietnamlawyers.ai/vi?audit=one%20two",
+      "cache": null,
+      "type": null
+    },
+    {
+      "url": "https://www.vietnamlawyers.ai/images/chen-jinlin-portrait.webp?audit=1",
+      "status": 308,
+      "failures": [],
+      "location": "https://vietnamlawyers.ai/images/chen-jinlin-portrait.webp?audit=1",
+      "cache": null,
+      "type": null
+    },
+    {
+      "url": "https://vietnamlawyers.ai/sitemap.xml",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "public, max-age=0, must-revalidate",
+      "type": "application/xml"
+    },
+    {
+      "url": "https://vietnamlawyers.ai",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/team",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/services",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/professionals/zhang-jianli",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/about",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/services/international-guarantees",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/professionals/chen-jinlin",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/gioi-thieu",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/professionals/feng-liu",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/dich-vu",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/dich-vu/tranh-chap-voi-cong-ty-trung-quoc",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/doi-ngu",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/dich-vu/thu-hoi-cong-no-tai-trung-quoc",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/dich-vu/tham-tra-cong-ty-trung-quoc",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/dich-vu/hop-dong-voi-doi-tac-trung-quoc",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/loi-mo-dau",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/goc-nhin",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/doc-ngay-han-thi-thuc",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/cong-tac-va-cong-viec-ngan-han",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/chuan-bi-giay-to-tai-viet-nam",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/viec-can-lam-sau-nhap-canh",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/truoc-khi-nhan-viec",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/luong-hop-dong-va-bao-hiem",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/doi-viec-va-nghi-viec",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/hop-dong-va-tham-quyen-ky",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/chon-dung-dien-nhap-canh",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/xac-minh-doi-tac-trung-quoc",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/giao-nhan-va-nghiem-thu",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/kiem-tra-tai-khoan-truoc-chuyen-tien",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/co-can-lap-cong-ty-tai-trung-quoc",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/thuong-hieu-va-hop-tac-ky-thuat",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/von-va-trach-nhiem-khi-lap-cong-ty",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/quan-ly-con-dau-va-tai-khoan",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/loi-nhuan-chuyen-tien-va-rut-von",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/y-te-bao-hiem-va-an-toan",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/dien-thoai-thanh-toan-va-di-lai",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/du-lich-va-quyen-nguoi-tieu-dung",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/hoc-tap-thuc-tap-va-sau-tot-nghiep",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/hon-nhan-va-doan-tu-gia-dinh",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/con-cai-va-cu-tru-lau-dai",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/thue-nha-va-mua-nha",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/lien-he",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/chuan-bi-ho-so-khi-co-tranh-chap",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/mat-ho-chieu-qua-han-va-bi-tu-choi-nhap-canh",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-market-entry-decision-sequence",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-data-compliance",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-foreign-investment-establishment",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/contact",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-foreign-employee-permit-residency",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-internal-labor-regulations",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-00",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-01",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-03",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-06",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-04",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-05",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-08",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-10",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-11",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-07",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-14",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-12",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-13",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-15",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-16",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-17",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-18",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-20",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-19",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-21",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-23",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-22",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-27",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-25",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-26",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-24",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-30",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-28",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-29",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-31",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-32",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-33",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-34",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-38",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-37",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-36",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-35",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/topic-20615f35",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/topic-729bd7db",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/appendix-01",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/appendix-03",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/epilogue",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-00",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/appendix-02",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-02",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-01",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-03",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-04",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-06",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-05",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-07",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-09",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-08",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-12",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-10",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-11",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-14",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-13",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-15",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-16",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-19",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-17",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-18",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-20",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-21",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-25",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-22",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-23",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-24",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-28",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-26",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/appendix-02",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/appendix-01",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-27",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/appendix-03",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/appendix-04",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/epilogue",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "no-store, must-revalidate",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/professionals/liao-xiaoying",
+      "status": 404,
+      "failures": [],
+      "location": null,
+      "cache": null,
+      "type": "text/plain;charset=UTF-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/professionals/zhang-huange",
+      "status": 404,
+      "failures": [],
+      "location": null,
+      "cache": null,
+      "type": "text/plain;charset=UTF-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/chuyen-gia/liao-xiaoying",
+      "status": 404,
+      "failures": [],
+      "location": null,
+      "cache": null,
+      "type": "text/plain;charset=UTF-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/chuyen-gia/zhang-huange",
+      "status": 404,
+      "failures": [],
+      "location": null,
+      "cache": null,
+      "type": "text/plain;charset=UTF-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/dich-vu/not-a-service",
+      "status": 404,
+      "failures": [],
+      "location": null,
+      "cache": null,
+      "type": "text/plain;charset=UTF-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/not-a-guide",
+      "status": 404,
+      "failures": [],
+      "location": null,
+      "cache": null,
+      "type": "text/plain;charset=UTF-8"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/robots.txt",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "public, max-age=0, must-revalidate",
+      "type": "text/plain"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/llms.txt",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "public, max-age=0, must-revalidate",
+      "type": "text/plain"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "status": 200,
+      "failures": [],
+      "location": null,
+      "cache": "public, max-age=31536000, immutable",
+      "type": "image/jpeg"
+    }
+  ],
+  "failures": []
+}

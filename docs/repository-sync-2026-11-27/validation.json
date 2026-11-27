@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-27",
+  "sourceBeforeSync": "a5a89dc04a7736fbc26673101b8624f57f026cf2",
+  "productionSourceUnchanged": "28ddbb630c29675bbe2309823f509f905352eb30",
+  "buildPassed": true,
+  "typecheckPassed": true,
+  "regressionTests": {
+    "passed": 46,
+    "failed": 0
+  },
+  "archiveFiles": 140,
+  "markdownFiles": 59,
+  "repositoryLocalLinks": 203,
+  "documentLinksPassed": true,
+  "archiveHashesPassed": true,
+  "credentialPatternScan": {
+    "passed": true,
+    "allowedFixture": "local-editor-test-only",
+    "scope": "new workspace archive files; no production login material"
+  },
+  "runtimeDeployed": false,
+  "github": "https://github.com/maplelaja/HNQD-website",
+  "gitee": "https://gitee.com/SynergyConsulting/hnqd-website",
+  "remoteVerification": "Recorded after pushes in SEO.md"
+}

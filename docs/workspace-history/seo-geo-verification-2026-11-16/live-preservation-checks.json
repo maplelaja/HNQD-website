@@ -1,0 +1,44 @@
+[
+  {
+    "Path": "/vi/lien-he",
+    "Status": 200,
+    "ContactPreserved": true,
+    "GuaranteePreserved": null
+  },
+  {
+    "Path": "/services/international-guarantees",
+    "Status": 200,
+    "ContactPreserved": null,
+    "GuaranteePreserved": true
+  },
+  {
+    "Path": "/professionals/liao-xiaoying",
+    "Status": 404,
+    "ContactPreserved": null,
+    "GuaranteePreserved": null
+  },
+  {
+    "Path": "/professionals/zhang-huange",
+    "Status": 404,
+    "ContactPreserved": null,
+    "GuaranteePreserved": null
+  },
+  {
+    "Path": "/vi/chuyen-gia/liao-xiaoying",
+    "Status": 404,
+    "ContactPreserved": null,
+    "GuaranteePreserved": null
+  },
+  {
+    "Path": "/vi/chuyen-gia/zhang-huange",
+    "Status": 404,
+    "ContactPreserved": null,
+    "GuaranteePreserved": null
+  },
+  {
+    "Path": "/vi/dich-vu/not-a-service",
+    "Status": 404,
+    "ContactPreserved": null,
+    "GuaranteePreserved": null
+  }
+]

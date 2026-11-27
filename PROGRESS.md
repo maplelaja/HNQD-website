@@ -1,5 +1,12 @@
 # Progress
 
+## 当前交付状态 — 2026-11-27
+
+律所最后发布源码为28ddbb6，Cloudflare版本a28a83a6-9a12-4273-8a33-4cbcbc1be8f5（2026-11-25）；77篇中文连载标题／目录、27篇越南语指南分流、4个服务页交付边界已上线，46项回归、157页SEO及11页×4宽度验收见[SEO.md](SEO.md)。2026-11-26更新的是个人站发布基线和两站定位文档；2026-11-27补齐律所仓库文档、历史验证脚本与内容输入，不重新部署律所网站。
+
+当前规则以[AGENTS.md](AGENTS.md)与[POSITIONING.md](POSITIONING.md)为准。GitHub为maplelaja/HNQD-website，Gitee为SynergyConsulting/hnqd-website。以下记录按历史批次保留，旧的页面数、个人站定位或同步失败提示不代表本次最终状态；远端提交以本次推送后核验为准。
+
+
 ## 2026-11-15 — Vietnamese contact and China network
 
 - Added centralized Vietnamese contact settings, contact/profile QR panels and localized footer email/telephone. Normalized international dialling by dropping the domestic leading zero; retained local number for clarity. Chinese contact unchanged.

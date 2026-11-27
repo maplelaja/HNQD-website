@@ -1,0 +1,39 @@
+{
+  "VerifiedAt": "2026-11-16T15:52:09.3587482+08:00",
+  "SitemapURLs": 106,
+  "NewPages": [
+    {
+      "Path": "/vi/dich-vu/tranh-chap-voi-cong-ty-trung-quoc",
+      "Status": 200,
+      "Language": true,
+      "ServiceSchema": true,
+      "Canonical": true,
+      "InSitemap": true
+    },
+    {
+      "Path": "/vi/dich-vu/thu-hoi-cong-no-tai-trung-quoc",
+      "Status": 200,
+      "Language": true,
+      "ServiceSchema": true,
+      "Canonical": true,
+      "InSitemap": true
+    },
+    {
+      "Path": "/vi/dich-vu/hop-dong-voi-doi-tac-trung-quoc",
+      "Status": 200,
+      "Language": true,
+      "ServiceSchema": true,
+      "Canonical": true,
+      "InSitemap": true
+    },
+    {
+      "Path": "/vi/dich-vu/tham-tra-cong-ty-trung-quoc",
+      "Status": 200,
+      "Language": true,
+      "ServiceSchema": true,
+      "Canonical": true,
+      "InSitemap": true
+    }
+  ],
+  "LlmsHasNewPages": true
+}

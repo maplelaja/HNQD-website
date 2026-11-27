@@ -1,0 +1,577 @@
+{
+  "base": "http://127.0.0.1:3006",
+  "phase": "preview",
+  "checkedAt": "2026-11-21T06:08:43.512Z",
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": []
+      },
+      "contact": null
+    },
+    {
+      "route": "/vi",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": []
+      },
+      "contact": null
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": []
+      },
+      "contact": {
+        "href": "tel:+84978764010",
+        "top": 357.75,
+        "bottom": 411.75,
+        "height": 54,
+        "inFirstScreen": true
+      }
+    },
+    {
+      "route": "/vi/lien-he",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": []
+      },
+      "contact": {
+        "href": "tel:+84396317185",
+        "top": 333.53125,
+        "bottom": 384.03125,
+        "height": 50.5,
+        "inFirstScreen": true
+      }
+    },
+    {
+      "route": "/services",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": []
+      },
+      "contact": null
+    },
+    {
+      "route": "/services/vietnam-company-establishment",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": []
+      },
+      "contact": null
+    },
+    {
+      "route": "/services/vietnam-employment",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": []
+      },
+      "contact": null
+    },
+    {
+      "route": "/services/vietnam-commercial-disputes",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": []
+      },
+      "contact": null
+    },
+    {
+      "route": "/insights",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": []
+      },
+      "contact": null
+    },
+    {
+      "route": "/insights/vietnam-data-compliance",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": []
+      },
+      "contact": null
+    },
+    {
+      "route": "/insights/vietnam-foreign-investment-establishment",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": []
+      },
+      "contact": null
+    },
+    {
+      "route": "/insights/vietnam-foreign-employee-permit-residency",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": []
+      },
+      "contact": null
+    },
+    {
+      "route": "/insights/vietnam-internal-labor-regulations",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": []
+      },
+      "contact": null
+    },
+    {
+      "route": "/insights/vietnam-market-entry-decision-sequence",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": []
+      },
+      "contact": null
+    },
+    {
+      "route": "/insights/vietnam-securities/chapter-01",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": []
+      },
+      "contact": null
+    },
+    {
+      "route": "/vi/doi-ngu",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": []
+      },
+      "contact": null
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": []
+      },
+      "contact": null
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/xac-minh-doi-tac-trung-quoc",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": []
+      },
+      "contact": null
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/hop-dong-va-tham-quyen-ky",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "accessibility": {
+        "violations": []
+      },
+      "contact": null
+    }
+  ],
+  "escapeFocus": true,
+  "menuClosed": true,
+  "languageSwitch": "zh-CN",
+  "noJavaScript": [
+    {
+      "route": "/contact",
+      "h1": "与陈金林律师讨论您的越南事务",
+      "links": 5
+    },
+    {
+      "route": "/vi/lien-he",
+      "h1": "Liên hệ Luật sư Phong",
+      "links": 6
+    },
+    {
+      "route": "/services/vietnam-employment",
+      "h1": "越南劳动用工与工作许可法律服务",
+      "links": 11
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/hop-dong-va-tham-quyen-ky",
+      "h1": "Hợp đồng với công ty Trung Quốc: kiểm tra chủ thể và thẩm quyền ký",
+      "links": 26
+    }
+  ],
+  "passed": true
+}

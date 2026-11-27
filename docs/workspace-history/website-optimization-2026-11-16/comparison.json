@@ -1,0 +1,72 @@
+{
+  "note": "Single fresh-browser samples; not field Core Web Vitals or an SLA.",
+  "comparison": [
+    {
+      "route": "/",
+      "before": {
+        "ttfbMs": 1277,
+        "lcpMs": 1912,
+        "imageRequests": 3,
+        "imageTransferBytes": 355364,
+        "rscRequests": 8,
+        "preloadImages": 3
+      },
+      "after": {
+        "ttfbMs": 1196,
+        "lcpMs": 1744,
+        "imageRequests": 0,
+        "imageTransferBytes": 0,
+        "rscRequests": 3,
+        "preloadImages": 0
+      }
+    },
+    {
+      "route": "/vi",
+      "before": {
+        "ttfbMs": 1504,
+        "lcpMs": 1816,
+        "imageRequests": 2,
+        "imageTransferBytes": 120362,
+        "rscRequests": 9,
+        "preloadImages": 2
+      },
+      "after": {
+        "ttfbMs": 1356,
+        "lcpMs": 1692,
+        "imageRequests": 2,
+        "imageTransferBytes": 31566,
+        "rscRequests": 3,
+        "preloadImages": 2
+      }
+    },
+    {
+      "route": "/contact",
+      "before": {
+        "ttfbMs": 1213,
+        "lcpMs": 1464,
+        "imageRequests": 0,
+        "imageTransferBytes": 0,
+        "rscRequests": 7,
+        "preloadImages": 0
+      },
+      "after": {
+        "ttfbMs": 216,
+        "lcpMs": 488,
+        "imageRequests": 0,
+        "imageTransferBytes": 0,
+        "rscRequests": 0,
+        "preloadImages": 0
+      }
+    }
+  ],
+  "liveAxeViolations": 0,
+  "livePolicyViolations": 0,
+  "layouts": 64,
+  "escapeFocus": true,
+  "menuClosed": true,
+  "language": "zh-CN",
+  "noJavaScript": {
+    "lang": "vi",
+    "h1": "Để mỗi chuyến đi thêm an tâm"
+  }
+}

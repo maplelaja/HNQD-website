@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-11-21T16:29:45.060Z",
+  "pages": [
+    {
+      "route": "/",
+      "scripts": [
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ],
+      "cookies": [],
+      "storage": {
+        "local": [],
+        "session": []
+      }
+    },
+    {
+      "route": "/vi",
+      "scripts": [
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+      ],
+      "cookies": [],
+      "storage": {
+        "local": [],
+        "session": []
+      }
+    }
+  ],
+  "thirdParty": [
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "type": "script"
+    },
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "type": "script"
+    }
+  ],
+  "adOrAnalyticsRequests": [
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "type": "script"
+    },
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "type": "script"
+    }
+  ]
+}

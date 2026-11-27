@@ -1,0 +1,239 @@
+[
+  {
+    "url": "https://vietnamlawyers.ai/images/chen-jinlin-portrait.webp",
+    "status": 200,
+    "bytes": 71376,
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=0, must-revalidate",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a5b372801a408582-HKG",
+      "connection": "keep-alive",
+      "content-length": "71376",
+      "content-type": "image/webp",
+      "date": "Mon, 16 Nov 2026 03:35:43 GMT",
+      "etag": "\"0b9c9161db10653ccf4cf20b7c06d2cf\"",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=MvPK34zDQpaP8%2FrEAplX%2Bdq0V4ZmfwCeWQJvzsfP2lAqzvzSfnz0lEGVhk6wbHuPEMYz%2BP50RA1Z4SDfZpKO6A%2BjqKnQg7gBn7Kvo2ZFusV59hXPpRMpiNlUOuZeXlrCxpdFhw%3D%3D\"}]}",
+      "server": "cloudflare"
+    }
+  },
+  {
+    "url": "https://vietnamlawyers.ai/images/enterprise-exchange-hanoi.webp",
+    "status": 200,
+    "bytes": 163150,
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=0, must-revalidate",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a5b37282fe0df1c6-HKG",
+      "connection": "keep-alive",
+      "content-length": "163150",
+      "content-type": "image/webp",
+      "date": "Mon, 16 Nov 2026 03:35:43 GMT",
+      "etag": "\"bc176dbb5c15d373f24c5a600d2c550d\"",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wXUX7lxfa6Dxmb0%2B5%2BDZC8N2LL0H10znkWLrZenxVW%2Bq8dMzxoIXv8ezGDq%2BTnxk0tmg04ZO%2FICigUXHAjUQtFlWBASr%2Brimpzgcqs12GaiGMzpPtAFtAF263AKZLy61Cwh1NQ%3D%3D\"}]}",
+      "server": "cloudflare"
+    }
+  },
+  {
+    "url": "https://vietnamlawyers.ai/images/regional-network-abnr.webp",
+    "status": 200,
+    "bytes": 119938,
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=0, must-revalidate",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a5b372866ecd8582-HKG",
+      "connection": "keep-alive",
+      "content-length": "119938",
+      "content-type": "image/webp",
+      "date": "Mon, 16 Nov 2026 03:35:44 GMT",
+      "etag": "\"b20cc159e0a226d3cb9b34e6b32d9522\"",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=WMO7LNiXL6mvqvZSmHtbe7tC9flTCRSS654cNpahWwx3o4OpQ5FMP6n46FLBWGLOqF5hLKQ0Mn5VbbJ0%2BPFSBhOcmIuJpe2djk6uuX8813nNLcPZ6NfLTl4ptmbzZPi9%2B2desw%3D%3D\"}]}",
+      "server": "cloudflare"
+    }
+  },
+  {
+    "url": "https://vietnamlawyers.ai/assets/index-Deejp_HX.css",
+    "status": 200,
+    "bytes": 33793,
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=31536000, immutable",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a5b3728a3bfef1c6-HKG",
+      "connection": "keep-alive",
+      "content-encoding": "br",
+      "content-type": "text/css",
+      "date": "Mon, 16 Nov 2026 03:35:45 GMT",
+      "etag": "W/\"64ed4b1b8fecc2bc72aacacf7acdf83c\"",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Xy9GGeLwWmMyOeQcx%2BYr173GV8FMMoDpZvKjjcQMXgg8hGme7oNE%2BUS3l5JRduwOlIsdxPbPIUwlZ%2FApbj8YUyM%2BkM3mW1T6ed%2B%2Fb9sJAlxMID78J0t7Z%2BikJ5FIg7U%2BwnxeIA%3D%3D\"}]}",
+      "server": "cloudflare",
+      "transfer-encoding": "chunked"
+    }
+  },
+  {
+    "url": "https://vietnamlawyers.ai/assets/layout-segment-context-fglUerUK.js",
+    "status": 200,
+    "bytes": 288,
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=31536000, immutable",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a5b3728aa9598582-HKG",
+      "connection": "keep-alive",
+      "content-encoding": "br",
+      "content-type": "text/javascript",
+      "date": "Mon, 16 Nov 2026 03:35:45 GMT",
+      "etag": "W/\"dd7ae5fd0c5f2037f8a159f8ec3fdaae\"",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Sr%2B%2BkMjDQ0FSaCjremRG9MKzz9%2BO7QXVuIL0v3yah%2FPePYkjGoXoEgFrmqxeXhQZhKX1P0i0o2ZFMnBkMEV1SMGGePHXmY2kgnRrbM4CulJGap9%2Fl68DREC1WaAR4bMLK3d9bw%3D%3D\"}]}",
+      "server": "cloudflare",
+      "transfer-encoding": "chunked"
+    }
+  },
+  {
+    "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-S-ySWqyJ.js",
+    "status": 200,
+    "bytes": 694,
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=31536000, immutable",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a5b3728b09a88582-HKG",
+      "connection": "keep-alive",
+      "content-encoding": "br",
+      "content-type": "text/javascript",
+      "date": "Mon, 16 Nov 2026 03:35:45 GMT",
+      "etag": "W/\"bf3ea01fbde78a93e725145a4e57cd21\"",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ADmPezxwanZ%2BFgQ1Tk%2FHB9huXNrxWxEkTN%2FA7ZndwgpSqI3w%2FkxLb1HRQEGHaB9nxaxArmFi42joVlYeutfrwwKWyVVOvrAQUhROROmWATynv%2FUUw8D4vF5vt7U%2BFhZ7m2GcbQ%3D%3D\"}]}",
+      "server": "cloudflare",
+      "transfer-encoding": "chunked"
+    }
+  },
+  {
+    "url": "https://vietnamlawyers.ai/assets/index-UYMv_MHM.js",
+    "status": 200,
+    "bytes": 82606,
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=31536000, immutable",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a5b3728b59d68582-HKG",
+      "connection": "keep-alive",
+      "content-encoding": "br",
+      "content-type": "text/javascript",
+      "date": "Mon, 16 Nov 2026 03:35:45 GMT",
+      "etag": "W/\"15751a28d265a1d47a5aa29baf192b9e\"",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=iTZr4G14JfBk8U5%2FnPckP4KI7LjSZTvKGvIqYBcGKxkcS%2Fch37cYR6PB1hWQRYJBlghwVv7eIic891Zcgrf%2FlW9H8dOqRu783777rX1q99lXpsEHQcefT5IPJdpZU%2BYy%2BRccvw%3D%3D\"}]}",
+      "server": "cloudflare",
+      "transfer-encoding": "chunked"
+    }
+  },
+  {
+    "url": "https://vietnamlawyers.ai/assets/framework-CXnKph_e.js",
+    "status": 200,
+    "bytes": 189805,
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=31536000, immutable",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a5b3728bea2c8582-HKG",
+      "connection": "keep-alive",
+      "content-encoding": "br",
+      "content-type": "text/javascript",
+      "date": "Mon, 16 Nov 2026 03:35:45 GMT",
+      "etag": "W/\"bf4e2ea61e2fa17d5d6e69722d708e11\"",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=T2kFmfQuhkZZQ09ScfhUjBHZhNLm2iThLRI6o7UqN%2BNiaKN99prJ9SAmCu6ePgfa0oLvpEIkG3xuSM%2BZOEujP8X%2BtgRnFAZXd3iARZUH4Te%2Bb5cD8fdcPvw69zV%2B7nj1yIWylw%3D%3D\"}]}",
+      "server": "cloudflare",
+      "transfer-encoding": "chunked"
+    }
+  },
+  {
+    "url": "https://vietnamlawyers.ai/assets/SiteHeader-C7U2ZGK2.js",
+    "status": 200,
+    "bytes": 2308,
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=31536000, immutable",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a5b3728d7b028582-HKG",
+      "connection": "keep-alive",
+      "content-encoding": "br",
+      "content-type": "text/javascript",
+      "date": "Mon, 16 Nov 2026 03:35:45 GMT",
+      "etag": "W/\"c419d317dcc37482af79e35dd65fb15b\"",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=uMT5rZ3NX4o1YPIUl7TMYnhiXZ%2FqVf5UQqSUf93EA8nztHKf6HFTTUn7m4Iv3g9sJS9AtvIFnajQTMMH24SEXorWMRKP6JWtLIYc6CTS3iJ6ghtCZXWvIwr80zaMPRdSdeHwSQ%3D%3D\"}]}",
+      "server": "cloudflare",
+      "transfer-encoding": "chunked"
+    }
+  },
+  {
+    "url": "https://vietnamlawyers.ai/assets/site-BQTVNj7h.js",
+    "status": 200,
+    "bytes": 4636,
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=31536000, immutable",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a5b372903c938582-HKG",
+      "connection": "keep-alive",
+      "content-encoding": "br",
+      "content-type": "text/javascript",
+      "date": "Mon, 16 Nov 2026 03:35:45 GMT",
+      "etag": "W/\"200c635c61cf51b4925b1e144a9f619c\"",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=E7KyHjcDALztXJikt2BSRhs0ulqkA6d4HJ1DoXw3pNIiMn18hBuSInQC%2Fwzbuh%2F2GG21Na4ezsWFtSsPRPGdfUIo434L24bEpC5g2A8JbkkpFvx4VFyoNhJRYq9jM%2BOwZrY9wg%3D%3D\"}]}",
+      "server": "cloudflare",
+      "transfer-encoding": "chunked"
+    }
+  },
+  {
+    "url": "https://vietnamlawyers.ai/assets/link-CMUQOr-_.js",
+    "status": 200,
+    "bytes": 9615,
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=31536000, immutable",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a5b372908cd28582-HKG",
+      "connection": "keep-alive",
+      "content-encoding": "br",
+      "content-type": "text/javascript",
+      "date": "Mon, 16 Nov 2026 03:35:46 GMT",
+      "etag": "W/\"fa7b249e5ec5a0e122f87443f985ce09\"",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=oWo1LPV94CzbfcY9ZquzwIH%2FzgWHKdmEtPk%2F5QPWeoXZJmefqE%2FBrhraQa1q49maRgcqsKXD6wJf7C9SqzTsqQI%2FZ108z7FWuEb9sujEzqXxQDSv%2Ft4PTzMpq6x4c37LjGRcZg%3D%3D\"}]}",
+      "server": "cloudflare",
+      "transfer-encoding": "chunked"
+    }
+  },
+  {
+    "url": "https://vietnamlawyers.ai/assets/SiteFooter-CynlS1qE.js",
+    "status": 200,
+    "bytes": 2431,
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=31536000, immutable",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a5b37290ed098582-HKG",
+      "connection": "keep-alive",
+      "content-encoding": "br",
+      "content-type": "text/javascript",
+      "date": "Mon, 16 Nov 2026 03:35:46 GMT",
+      "etag": "W/\"9eed1286a86889d13f7c2a480e40382d\"",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=tqMS8itq6SvpYZEK1Pkq2uorKHFw659AQKhbbPa95shjOQ7NhAkLAX1p1nIlQCwcecOcDldpBN6DD5jSiODipJ1MLtK%2Fjhoj3mQadnP7UELsdayNcjJ0rddec2h28I7Iqp0b7A%3D%3D\"}]}",
+      "server": "cloudflare",
+      "transfer-encoding": "chunked"
+    }
+  }
+]

@@ -1,0 +1,340 @@
+{
+  "checkedAt": "2026-11-16T12:45:17.096Z",
+  "checks": [
+    {
+      "route": "/vi/cam-nang-trung-quoc/loi-mo-dau",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/cong-tac-va-cong-viec-ngan-han",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/doc-ngay-han-thi-thuc",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/chon-dung-dien-nhap-canh",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/chuan-bi-giay-to-tai-viet-nam",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/viec-can-lam-sau-nhap-canh",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/truoc-khi-nhan-viec",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/luong-hop-dong-va-bao-hiem",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/doi-viec-va-nghi-viec",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/hop-dong-va-tham-quyen-ky",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/kiem-tra-tai-khoan-truoc-chuyen-tien",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/xac-minh-doi-tac-trung-quoc",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/giao-nhan-va-nghiem-thu",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/thuong-hieu-va-hop-tac-ky-thuat",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/co-can-lap-cong-ty-tai-trung-quoc",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/von-va-trach-nhiem-khi-lap-cong-ty",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/quan-ly-con-dau-va-tai-khoan",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/loi-nhuan-chuyen-tien-va-rut-von",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/dien-thoai-thanh-toan-va-di-lai",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/y-te-bao-hiem-va-an-toan",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/du-lich-va-quyen-nguoi-tieu-dung",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/hoc-tap-thuc-tap-va-sau-tot-nghiep",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/thue-nha-va-mua-nha",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/hon-nhan-va-doan-tu-gia-dinh",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/con-cai-va-cu-tru-lau-dai",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/chuan-bi-ho-so-khi-co-tranh-chap",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/mat-ho-chieu-qua-han-va-bi-tu-choi-nhap-canh",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/goc-nhin",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/dich-vu/hop-dong-voi-doi-tac-trung-quoc",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/dich-vu/tranh-chap-voi-cong-ty-trung-quoc",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/dich-vu/tham-tra-cong-ty-trung-quoc",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/dich-vu/thu-hoi-cong-no-tai-trung-quoc",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/robots.txt",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": [],
+      "urlCount": 134
+    },
+    {
+      "route": "/services/international-guarantees",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/insights/vietnam-securities/chapter-01",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/llms.txt",
+      "status": 200,
+      "expected": 200,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/not-an-article",
+      "status": 404,
+      "expected": 404,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/professionals/liao-xiaoying",
+      "status": 404,
+      "expected": 404,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/professionals/zhang-huange",
+      "status": 404,
+      "expected": 404,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/chuyen-gia/liao-xiaoying",
+      "status": 404,
+      "expected": 404,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/chuyen-gia/zhang-huange",
+      "status": 404,
+      "expected": 404,
+      "agent": "default",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/xac-minh-doi-tac-trung-quoc",
+      "status": 200,
+      "expected": 200,
+      "agent": "Googlebot",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/xac-minh-doi-tac-trung-quoc",
+      "status": 200,
+      "expected": 200,
+      "agent": "bingbot",
+      "failures": []
+    },
+    {
+      "route": "/vi/cam-nang-trung-quoc/xac-minh-doi-tac-trung-quoc",
+      "status": 200,
+      "expected": 200,
+      "agent": "OAI-SearchBot",
+      "failures": []
+    }
+  ],
+  "redirect": {
+    "status": 308,
+    "location": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc",
+    "ok": true
+  }
+}

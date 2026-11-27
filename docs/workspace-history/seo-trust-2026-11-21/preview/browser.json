@@ -1,0 +1,874 @@
+{
+  "phase": "preview",
+  "checkedAt": "2026-11-22T00:17:44.260Z",
+  "pages": [
+    {
+      "site": "plural",
+      "route": "/vi",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/credentials",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/thong-tin-phap-ly",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/privacy",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/chinh-sach-bao-mat",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/terms",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/dieu-khoan-su-dung",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/resources",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/resources/vietnam-employment-document-checklist",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/resources/vietnam-contract-dispute-evidence",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/insights/vietnam-tax",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/insights/vietnam-securities",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/goc-nhin",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/thi-thuc-lao-dong-trung-quoc",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/thi-thuc-lao-dong-trung-quoc/giay-to-va-lo-trinh",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/thi-thuc-lao-dong-trung-quoc/quy-trinh-va-ho-so",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/thi-thuc-lao-dong-trung-quoc/doi-chieu-va-hieu-dinh",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://vietnamlawyers.ai/favicon.png"
+      ]
+    },
+    {
+      "site": "singular",
+      "route": "/",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 336
+        }
+      ],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "a[href=\"/\"] > span:nth-child(2) > small"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #627084, background color: #f4f2ec, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".focus-card[href$=\"vietnam-expansion\"] > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #627084, background color: #f4f2ec, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".focus-card[href$=\"finance-ma-investment\"] > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #627084, background color: #f4f2ec, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".focus-card[href$=\"ai-forward-deployment\"] > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #627084, background color: #f4f2ec, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".focus-card[href$=\"ai-training\"] > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #627084, background color: #f4f2ec, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".focus-card[href$=\"data-ai-governance\"] > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #627084, background color: #f4f2ec, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".focus-card[href$=\"insights\"] > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #627084, background color: #f4f2ec, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".copyright"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.93 (foreground color: #657588, background color: #081421, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "thirdParty": []
+    },
+    {
+      "site": "singular",
+      "route": "/vi",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "a[href=\"/vi\"] > span:nth-child(2) > small"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #627084, background color: #f4f2ec, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".focus-card[href$=\"phat-trien-tai-viet-nam\"] > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #627084, background color: #f4f2ec, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".focus-card[href$=\"tai-chinh-ma-dau-tu\"] > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #627084, background color: #f4f2ec, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".focus-card[href$=\"ai-forward-deployment\"] > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #627084, background color: #f4f2ec, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".focus-card[href$=\"dao-tao-ai\"] > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #627084, background color: #f4f2ec, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".focus-card[href$=\"quan-tri-du-lieu-ai\"] > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #627084, background color: #f4f2ec, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".focus-card[href$=\"goc-nhin\"] > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #627084, background color: #f4f2ec, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".copyright"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.93 (foreground color: #657588, background color: #081421, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "thirdParty": []
+    },
+    {
+      "site": "singular",
+      "route": "/usc-alumni-vietnam",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 336
+        }
+      ],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "a[href=\"/\"] > span:nth-child(2) > small"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #627084, background color: #f4f2ec, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".copyright"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.93 (foreground color: #657588, background color: #081421, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "thirdParty": []
+    },
+    {
+      "site": "singular",
+      "route": "/vi/cuu-sinh-vien-usc-viet-nam",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "a[href=\"/vi\"] > span:nth-child(2) > small"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #627084, background color: #f4f2ec, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".copyright"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.93 (foreground color: #657588, background color: #081421, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "thirdParty": []
+    },
+    {
+      "site": "singular",
+      "route": "/legal-fde",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 336
+        }
+      ],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "a[href=\"/\"] > span:nth-child(2) > small"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #627084, background color: #f4f2ec, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".copyright"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.93 (foreground color: #657588, background color: #081421, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "thirdParty": []
+    },
+    {
+      "site": "singular",
+      "route": "/vi/legal-fde",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "a[href=\"/vi\"] > span:nth-child(2) > small"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #627084, background color: #f4f2ec, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".copyright"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.93 (foreground color: #657588, background color: #081421, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "thirdParty": []
+    }
+  ],
+  "interactions": [
+    {
+      "site": "plural",
+      "filterPass": true
+    },
+    {
+      "site": "plural",
+      "nojsRoute": "/insights/vietnam-tax",
+      "h1": 1,
+      "links": 44,
+      "tables": 0
+    },
+    {
+      "site": "plural",
+      "nojsRoute": "/vi/thi-thuc-lao-dong-trung-quoc/quy-trinh-va-ho-so",
+      "h1": 1,
+      "links": 19,
+      "tables": 3
+    },
+    {
+      "site": "plural",
+      "nojsRoute": "/vi",
+      "h1": 1,
+      "links": 16,
+      "tables": 0
+    }
+  ]
+}

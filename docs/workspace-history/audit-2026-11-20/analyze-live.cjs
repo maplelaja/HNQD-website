@@ -1,0 +1,15 @@
+const fs=require('node:fs');
+const path=require('node:path');
+const p=require('./live-pages.json').filter(x=>x.status===200&&x.lang);
+const base='https://vietnamlawyers.ai';
+const byPath=new Map(p.map(x=>[new URL(x.url).pathname,x]));
+const pages=[...byPath.values()];
+const missing=new Map(),badHash=[],hreflangProblems=[];
+const incoming=Object.fromEntries([...byPath.keys()].map(k=>[k,new Set()]));
+for(const x of pages){const source=new URL(x.url).pathname;for(const a of x.anchors){try{if(!a.href)continue;const u=new URL(a.href,x.url);if(u.origin!==base)continue;const target=byPath.get(u.pathname);if(target){incoming[u.pathname].add(source);if(u.hash&&!target.ids.includes(decodeURIComponent(u.hash.slice(1))))badHash.push({source,href:a.href,text:a.text});}else{const key=u.origin+u.pathname;if(!missing.has(key))missing.set(key,new Set());missing.get(key).add(source);}}catch{}}
+for(const a of x.alternates){const target=byPath.get(new URL(a.href).pathname);if(!target||!target.alternates.some(a=>new URL(a.href).pathname===source))hreflangProblems.push({source,alternate:a});}}
+const flat=d=>Array.isArray(d)?d.flatMap(flat):(d&&d['@graph']?flat(d['@graph']):[d]);
+const articles=pages.flatMap(x=>x.jsonld.flatMap(flat).filter(d=>d?.['@type']==='Article').map(d=>({url:x.url,author:d.author,published:d.datePublished,modified:d.dateModified,image:d.image,citation:d.citation,headline:d.headline})));
+const grouped=key=>Object.entries(Object.groupBy(pages,x=>x[key])).filter(([k,v])=>v.length>1).map(([value,ps])=>({value,urls:ps.map(x=>x.url)}));
+(async()=>{const additional=[];for(const [url,sources] of missing){try{const r=await fetch(url,{redirect:'follow',signal:AbortSignal.timeout(20000)});additional.push({url,finalUrl:r.url,status:r.status,sources:[...sources]});}catch(e){additional.push({url,error:String(e),sources:[...sources]});}}
+const result={pageCount:pages.length,zh:pages.filter(x=>x.lang==='zh-CN').length,vi:pages.filter(x=>x.lang==='vi').length,duplicateTitles:grouped('title'),duplicateDescriptions:grouped('description'),badHash,additional,hreflangProblems,alternates:pages.filter(x=>x.alternates.length).map(x=>({url:x.url,alternates:x.alternates})),orphanCandidates:Object.entries(incoming).filter(([k,v])=>[...v].filter(x=>x!==k).length===0).map(([url])=>url),articleSummary:{total:articles.length,missingAuthor:articles.filter(x=>!x.author).length,missingImage:articles.filter(x=>!x.image).length,missingCitation:articles.filter(x=>!x.citation).length},articles,shortMain:pages.filter(x=>x.mainText.length<800).map(x=>({url:x.url,length:x.mainText.length})),robots:pages.filter(x=>x.meta.find(m=>m.name==='robots'&&/noindex/.test(m.content))||/noindex/.test(x.headers['x-robots-tag']||'')).map(x=>x.url)};fs.writeFileSync(path.join(__dirname,'link-metadata-analysis.json'),JSON.stringify(result,null,2));console.log(JSON.stringify({...result,articles:undefined,alternates:result.alternates.map(x=>x.url)},null,2));})().catch(e=>{console.error(e);process.exitCode=1});

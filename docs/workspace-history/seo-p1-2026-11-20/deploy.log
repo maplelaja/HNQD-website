@@ -1,0 +1,71 @@
+
+ ⛅️ wrangler 4.162.0 (update available 4.166.0)
+───────────────────────────────────────────────
+Attaching additional modules:
+┌───────────────────────────────────────────────────┬──────┬────────────┐
+│ Name                                              │ Type │ Size       │
+├───────────────────────────────────────────────────┼──────┼────────────┤
+│ ssr/assets/base-path-DocP_X-x.js                  │ esm  │ 0.91 KiB   │
+├───────────────────────────────────────────────────┼──────┼────────────┤
+│ ssr/assets/error-boundary-C8bDq1tH.js             │ esm  │ 8.27 KiB   │
+├───────────────────────────────────────────────────┼──────┼────────────┤
+│ ssr/assets/LanguageContext-DJwo8A3p.js            │ esm  │ 0.82 KiB   │
+├───────────────────────────────────────────────────┼──────┼────────────┤
+│ ssr/assets/layout-segment-context-BnAf9t7M.js     │ esm  │ 1.78 KiB   │
+├───────────────────────────────────────────────────┼──────┼────────────┤
+│ ssr/assets/link-C63PUBiF.js                       │ esm  │ 24.13 KiB  │
+├───────────────────────────────────────────────────┼──────┼────────────┤
+│ ssr/assets/navigation-3Avh4C-B.js                 │ esm  │ 8.29 KiB   │
+├───────────────────────────────────────────────────┼──────┼────────────┤
+│ ssr/assets/react-CzVqPtBy.js                      │ esm  │ 16.64 KiB  │
+├───────────────────────────────────────────────────┼──────┼────────────┤
+│ ssr/assets/readonly-url-search-params-DIN6UnHG.js │ esm  │ 17.95 KiB  │
+├───────────────────────────────────────────────────┼──────┼────────────┤
+│ ssr/assets/router-CoG58YWa.js                     │ esm  │ 22.78 KiB  │
+├───────────────────────────────────────────────────┼──────┼────────────┤
+│ ssr/assets/site-pb42dRcj.js                       │ esm  │ 1.35 KiB   │
+├───────────────────────────────────────────────────┼──────┼────────────┤
+│ ssr/assets/SiteFooter-6-j4j27z.js                 │ esm  │ 4.59 KiB   │
+├───────────────────────────────────────────────────┼──────┼────────────┤
+│ ssr/assets/SiteHeader-DOpf0s3g.js                 │ esm  │ 5.70 KiB   │
+├───────────────────────────────────────────────────┼──────┼────────────┤
+│ ssr/assets/url-utils-OyieKUqa.js                  │ esm  │ 3.32 KiB   │
+├───────────────────────────────────────────────────┼──────┼────────────┤
+│ ssr/index.js                                      │ esm  │ 535.20 KiB │
+├───────────────────────────────────────────────────┼──────┼────────────┤
+│ ssr/__vite_rsc_assets_manifest.js                 │ esm  │ 3.20 KiB   │
+├───────────────────────────────────────────────────┼──────┼────────────┤
+│ __vite_rsc_assets_manifest.js                     │ esm  │ 3.20 KiB   │
+├───────────────────────────────────────────────────┼──────┼────────────┤
+│ Total (16 modules)                                │      │ 658.12 KiB │
+└───────────────────────────────────────────────────┴──────┴────────────┘
+🌀 Building list of assets...
+✨ Read 197 files from the assets directory C:\Users\FL\Documents\Codex\1113-GEO-VN\vietnamlawyers-site\.sites-checkout\dist\client
+🌀 Starting asset upload...
+🌀 Found 8 new or modified static assets to upload. Proceeding with upload...
++ /assets/layout-segment-context-DUzkj5an.js
++ /.vite/manifest.json
++ /assets/index-CnX8Uzw-.css
++ /assets/SiteFooter-CIBAOMuY.js
++ /assets/router-Cbgj3b5n.js
++ /assets/index-CtRY4_Oj.js
++ /assets/SiteHeader-BU-Shyuc.js
++ /assets/link-Boo2D316.js
+Uploaded 2 of 8 assets
+Uploaded 5 of 8 assets
+Uploaded 8 of 8 assets
+✨ Success! Uploaded 8 files (151 already uploaded) (1.04 sec)
+
+Total Upload: 3366.48 KiB / gzip: 896.91 KiB
+Worker Startup Time: 9 ms
+Your Worker has access to the following bindings:
+Binding                                         Resource                  
+env.IMAGES                                      Images                    
+env.ASSETS                                      Assets                    
+env.SITE_URL ("https://vietnamlawyers.ai")      Environment Variable      
+
+Uploaded hnqd-vietnam-law-firm (9.86 sec)
+Deployed hnqd-vietnam-law-firm triggers (1.95 sec)
+  vietnamlawyers.ai (custom domain)
+  www.vietnamlawyers.ai (custom domain)
+Current Version ID: 1dd87b49-f44b-4c9f-be94-46be1f3c7d5c

@@ -1,0 +1,2352 @@
+{
+  "pageCount": 137,
+  "zh": 97,
+  "vi": 40,
+  "duplicateTitles": [],
+  "duplicateDescriptions": [],
+  "badHash": [],
+  "additional": [
+    {
+      "url": "https://vietnamlawyers.ai/images/franc-liu-zalo.png",
+      "finalUrl": "https://vietnamlawyers.ai/images/franc-liu-zalo.png",
+      "status": 200,
+      "sources": [
+        "/vi/lien-he",
+        "/vi/chuyen-gia/feng-liu"
+      ]
+    }
+  ],
+  "hreflangProblems": [],
+  "alternates": [
+    {
+      "url": "https://vietnamlawyers.ai/about",
+      "alternates": [
+        {
+          "rel": "alternate",
+          "hreflang": "zh-CN",
+          "href": "https://vietnamlawyers.ai/about"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "vi",
+          "href": "https://vietnamlawyers.ai/vi/gioi-thieu"
+        }
+      ]
+    },
+    {
+      "url": "https://vietnamlawyers.ai/team",
+      "alternates": [
+        {
+          "rel": "alternate",
+          "hreflang": "zh-CN",
+          "href": "https://vietnamlawyers.ai/team"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "vi",
+          "href": "https://vietnamlawyers.ai/vi/doi-ngu"
+        }
+      ]
+    },
+    {
+      "url": "https://vietnamlawyers.ai/professionals/chen-jinlin",
+      "alternates": [
+        {
+          "rel": "alternate",
+          "hreflang": "zh-CN",
+          "href": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "vi",
+          "href": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ]
+    },
+    {
+      "url": "https://vietnamlawyers.ai/professionals/feng-liu",
+      "alternates": [
+        {
+          "rel": "alternate",
+          "hreflang": "zh-CN",
+          "href": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "vi",
+          "href": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        }
+      ]
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/gioi-thieu",
+      "alternates": [
+        {
+          "rel": "alternate",
+          "hreflang": "zh-CN",
+          "href": "https://vietnamlawyers.ai/about"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "vi",
+          "href": "https://vietnamlawyers.ai/vi/gioi-thieu"
+        }
+      ]
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/doi-ngu",
+      "alternates": [
+        {
+          "rel": "alternate",
+          "hreflang": "zh-CN",
+          "href": "https://vietnamlawyers.ai/team"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "vi",
+          "href": "https://vietnamlawyers.ai/vi/doi-ngu"
+        }
+      ]
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin",
+      "alternates": [
+        {
+          "rel": "alternate",
+          "hreflang": "zh-CN",
+          "href": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "vi",
+          "href": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ]
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu",
+      "alternates": [
+        {
+          "rel": "alternate",
+          "hreflang": "zh-CN",
+          "href": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "rel": "alternate",
+          "hreflang": "vi",
+          "href": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        }
+      ]
+    }
+  ],
+  "orphanCandidates": [],
+  "articleSummary": {
+    "total": 109,
+    "missingAuthor": 0,
+    "missingImage": 0,
+    "missingCitation": 82
+  },
+  "articles": [
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/loi-mo-dau",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://www.nia.gov.cn/n741440/n741547/c1013311/content.html"
+      ],
+      "headline": "Để mỗi chuyến đi thêm an tâm"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/chon-dung-dien-nhap-canh",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://www.mee.gov.cn/zcwj/gwywj/202508/t20250815_1125409.shtml",
+        "https://www.nia.gov.cn/n741440/n741547/c1013311/content.html",
+        "https://www.nia.gov.cn/n741440/n741542/c1796294/content.html"
+      ],
+      "headline": "Đến Trung Quốc để làm gì: chọn đúng diện ngay từ đầu"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/doc-ngay-han-thi-thuc",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://www.nia.gov.cn/n741440/n741547/c1013311/content.html",
+        "https://www.mee.gov.cn/zcwj/gwywj/202508/t20250815_1125409.shtml",
+        "https://www.nia.gov.cn/n741440/n741542/c1796294/content.html"
+      ],
+      "headline": "Đọc đúng ngày tháng và số lần nhập cảnh trên thị thực"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/cong-tac-va-cong-viec-ngan-han",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://hochiminhcity.china-consulate.gov.cn/chn/lsfw/lszj/flfg/201508/t20150824_5544517.html",
+        "https://www.nia.gov.cn/n741440/n741547/c1013311/content.html",
+        "https://banshi.beijing.gov.cn/pubtask/bhyjs/wgrlhxk/wgrlhxk.html"
+      ],
+      "headline": "Công tác thương mại hay làm việc ngắn hạn: đừng chỉ nhìn nơi trả lương"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/chuan-bi-giay-to-tai-viet-nam",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://vn.china-embassy.gov.cn/lsyw/202609/t20260918_12025153.htm",
+        "https://www.mee.gov.cn/zcwj/gwywj/202508/t20250815_1125409.shtml"
+      ],
+      "headline": "Chuẩn bị giấy tờ tại Việt Nam để bớt những chuyến đi lại"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/viec-can-lam-sau-nhap-canh",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://www.nia.gov.cn/n741440/n741547/c1013311/content.html",
+        "https://www.mee.gov.cn/zcwj/gwywj/202508/t20250815_1125409.shtml",
+        "https://www.nia.gov.cn/n741440/n741577/c1806139/content.html"
+      ],
+      "headline": "Vừa đến Trung Quốc: đăng ký chỗ ở và ghi đúng các mốc hạn"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/truoc-khi-nhan-viec",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://www.nia.gov.cn/n741440/n741547/c1013311/content.html",
+        "https://banshi.beijing.gov.cn/pubtask/bhyjs/wgrlhxk/wgrlhxk.html",
+        "http://gongbao.court.gov.cn/Details/bb72019c45453f84d920bd6375573e.html",
+        "https://www.gov.cn/zhengce/content/202607/content_7077172.htm"
+      ],
+      "headline": "Trước khi nhận một công việc: xác minh người tuyển và quyền làm việc"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/luong-hop-dong-va-bao-hiem",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "http://gongbao.court.gov.cn/Details/bb72019c45453f84d920bd6375573e.html",
+        "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202509/t20250908_4194428.html",
+        "https://www.moj.gov.cn/pub/sfbgw/zwgkztzl/2025nianzhuanti/2025mfdxcy/2025mfdxcy_mfdql/202505/t20250507_518708.html",
+        "https://shanghai.chinatax.gov.cn/xwdt/ztzl/zhl/yhysgj/nbzy/jsbwl/202606/t480785.html"
+      ],
+      "headline": "Ghi rõ tiền lương, bảo hiểm và quyền lợi trong hợp đồng"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/doi-viec-va-nghi-viec",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "http://gongbao.court.gov.cn/Details/bb72019c45453f84d920bd6375573e.html",
+        "https://www.nia.gov.cn/n741440/n741547/c1013311/content.html",
+        "https://www.mee.gov.cn/zcwj/gwywj/202508/t20250815_1125409.shtml",
+        "https://banshi.beijing.gov.cn/pubtask/bhyjs/wgrlhxk/wgrlhxk.html",
+        "https://www.gjxfj.gov.cn/gjxfj/xxgk/fgwj/flfg/webinfo/2016/03/1460585589964384.htm"
+      ],
+      "headline": "Đổi việc và nghỉ việc: hoàn tất cả tiền lương lẫn giấy tờ"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/xac-minh-doi-tac-trung-quoc",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://www.gsxt.gov.cn/",
+        "https://www.gov.cn/yaowen/liebiao/202312/content_6923395.htm",
+        "https://www.moj.gov.cn/pub/sfbgw/zwgkztzl/2025nianzhuanti/2025mfdxcy/2025mfdxcy_mfdql/202505/t20250507_518708.html"
+      ],
+      "headline": "Kiểm tra công ty Trung Quốc trước khi ký hợp đồng và chuyển tiền"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/hop-dong-va-tham-quyen-ky",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://www.moj.gov.cn/pub/sfbgw/zwgkztzl/2025nianzhuanti/2025mfdxcy/2025mfdxcy_mfdql/202505/t20250507_518708.html",
+        "https://uncitral.un.org/en/texts/salegoods/conventions/sale_of_goods/cisg/status",
+        "https://www.moj.gov.cn/pub/sfbgw/gwxw/xwyw/202509/t20250913_525029.html"
+      ],
+      "headline": "Hợp đồng với công ty Trung Quốc: kiểm tra chủ thể và thẩm quyền ký"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/kiem-tra-tai-khoan-truoc-chuyen-tien",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://www.moj.gov.cn/pub/sfbgw/zwgkztzl/2025nianzhuanti/2025mfdxcy/2025mfdxcy_mfdql/202505/t20250507_518708.html"
+      ],
+      "headline": "Trước khi chuyển tiền: kiểm tra lại người nhận và điều kiện thanh toán"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/giao-nhan-va-nghiem-thu",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://www.moj.gov.cn/pub/sfbgw/zwgkztzl/2025nianzhuanti/2025mfdxcy/2025mfdxcy_mfdql/202505/t20250507_518708.html",
+        "https://uncitral.un.org/en/texts/salegoods/conventions/sale_of_goods/cisg/status"
+      ],
+      "headline": "Từ mẫu hàng đến nhận hàng: giao nhận và nghiệm thu phải đi cùng nhau"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/thuong-hieu-va-hop-tac-ky-thuat",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://www.cnipa.gov.cn/art/2019/7/30/art_95_28179.html",
+        "https://www.cnipa.gov.cn/art/2026/6/26/art_95_206942.html",
+        "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+        "https://www.moj.gov.cn/pub/sfbgw/zwgkztzl/2025nianzhuanti/2025mfdxcy/2025mfdxcy_mfdql/202505/t20250507_518708.html"
+      ],
+      "headline": "Thương hiệu, cửa hàng trực tuyến và tài liệu kỹ thuật: quyền nào thuộc về ai"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/co-can-lap-cong-ty-tai-trung-quoc",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://www.mofcom.gov.cn/zcfb/zgdwjjmywg/art/2025/art_b4d7cf1aff0a414680acc9bc9a481bc1.html",
+        "https://en.ndrc.gov.cn/policies/202105/t20210527_1281403.html",
+        "https://vanban.chinhphu.vn/?pageid=27160&docid=217521"
+      ],
+      "headline": "Có cần lập công ty tại Trung Quốc trước khi bắt đầu kinh doanh"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/von-va-trach-nhiem-khi-lap-cong-ty",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://www.gov.cn/yaowen/liebiao/202312/content_6923395.htm",
+        "https://english.www.gov.cn/policies/latestreleases/202407/01/content_WS66827a67c6d0868f4e8e8bd1.html",
+        "https://www.mofcom.gov.cn/zcfb/zgdwjjmywg/art/2025/art_b4d7cf1aff0a414680acc9bc9a481bc1.html"
+      ],
+      "headline": "Hiểu vốn đăng ký và trách nhiệm trước khi đứng tên công ty"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/quan-ly-con-dau-va-tai-khoan",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://www.gov.cn/yaowen/liebiao/202312/content_6923395.htm",
+        "https://en.ndrc.gov.cn/policies/202105/t20210527_1281403.html",
+        "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm"
+      ],
+      "headline": "Sau khi thành lập công ty: ai giữ con dấu, tài khoản và sổ sách"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/loi-nhuan-chuyen-tien-va-rut-von",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://en.ndrc.gov.cn/policies/202105/t20210527_1281403.html",
+        "https://www.gov.cn/yaowen/liebiao/202312/content_6923395.htm",
+        "https://vanban.chinhphu.vn/?pageid=27160&docid=217521",
+        "https://www.nia.gov.cn/n741440/n741547/c1013311/content.html"
+      ],
+      "headline": "Chia lợi nhuận, chuyển tiền và kết thúc hợp tác tại Trung Quốc"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/dien-thoai-thanh-toan-va-di-lai",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://english.www.gov.cn/2025special/bizexpatsinchina2025",
+        "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm"
+      ],
+      "headline": "Chuẩn bị điện thoại, thanh toán và đi lại khi đến Trung Quốc"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/du-lich-va-quyen-nguoi-tieu-dung",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://fw.scjgj.sh.gov.cn/alc/law/11/1/20240117133417.html",
+        "https://www.gov.cn/zhengce/content/202403/content_6940158.htm",
+        "https://www.moj.gov.cn/pub/sfbgw/zwgkztzl/2025nianzhuanti/2025mfdxcy/2025mfdxcy_mfdql/202505/t20250507_518708.html",
+        "https://www.nia.gov.cn/n741440/n741542/c1796294/content.html"
+      ],
+      "headline": "Hợp đồng và quyền lợi người tiêu dùng trong một chuyến du lịch"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/y-te-bao-hiem-va-an-toan",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://english.www.gov.cn/2025special/bizexpatsinchina2025",
+        "https://www.court.gov.cn/shenpan/xiangqing/366071.html",
+        "https://vnembassy-beijing.mofa.gov.vn/"
+      ],
+      "headline": "Khám chữa bệnh, bảo hiểm và an toàn cá nhân tại Trung Quốc"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/hoc-tap-thuc-tap-va-sau-tot-nghiep",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://www.mee.gov.cn/zcwj/gwywj/202508/t20250815_1125409.shtml",
+        "http://www.moe.gov.cn/srcsite/A20/s7068/202201/t20220121_595550.html",
+        "https://www.nia.gov.cn/n741440/n741547/c1013311/content.html"
+      ],
+      "headline": "Học tại Trung Quốc: từ nhập học đến thực tập và công việc đầu tiên"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/hon-nhan-va-doan-tu-gia-dinh",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://www.mee.gov.cn/zcwj/gwywj/202504/t20250410_1113983.shtml",
+        "https://vn.china-embassy.gov.cn/lsyw/202609/t20260918_12025153.htm",
+        "https://www.mee.gov.cn/zcwj/gwywj/202508/t20250815_1125409.shtml",
+        "https://www.court.gov.cn/shenpan/xiangqing/366071.html"
+      ],
+      "headline": "Hôn nhân và đoàn tụ: chuẩn bị giấy tờ cho những dự định lâu dài"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/thue-nha-va-mua-nha",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://www.moj.gov.cn/pub/sfbgw/zwgkztzl/2025nianzhuanti/2025mfdxcy/2025mfdxcy_mfdql/202505/t20250507_518708.html",
+        "https://www.nia.gov.cn/n741440/n741577/c1806139/content.html",
+        "https://zgj.wuhan.gov.cn/hdjl_44/lxgs_/202606/t20260624_2781116.shtml",
+        "https://www.nia.gov.cn/n741440/n741547/c1013311/content.html"
+      ],
+      "headline": "Từ thuê đến mua nhà: xác minh trước khi đặt tiền"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/con-cai-va-cu-tru-lau-dai",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://www.nia.gov.cn/n741440/n741547/c1013967/content.html",
+        "https://www.nia.gov.cn/n741440/n741547/c1013311/content.html",
+        "https://www.nia.gov.cn/n741440/n741547/c1295837/content.html",
+        "https://www.mee.gov.cn/zcwj/gwywj/202508/t20250815_1125409.shtml"
+      ],
+      "headline": "Chuẩn bị sớm cho con và kế hoạch cư trú lâu dài"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/mat-ho-chieu-qua-han-va-bi-tu-choi-nhap-canh",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://www.nia.gov.cn/n741440/n741547/c1013311/content.html",
+        "https://www.mee.gov.cn/zcwj/gwywj/202508/t20250815_1125409.shtml",
+        "https://www.gov.cn/zhengce/content/202607/content_7077172.htm",
+        "https://vnembassy-beijing.mofa.gov.vn/"
+      ],
+      "headline": "Mất hộ chiếu, quá hạn hoặc bị từ chối nhập cảnh: việc nào cần làm trước"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/vi/cam-nang-trung-quoc/chuan-bi-ho-so-khi-co-tranh-chap",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "Luật sư Phong (Franc Liu)",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "Luật sư Trần Kim Lâm",
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-16",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "citation": [
+        "https://www.moj.gov.cn/pub/sfbgw/zwgkztzl/2025nianzhuanti/2025mfdxcy/2025mfdxcy_mfdql/202505/t20250507_518708.html",
+        "https://www.gjxfj.gov.cn/gjxfj/xxgk/fgwj/flfg/webinfo/2016/03/1460585589964384.htm",
+        "https://www.moj.gov.cn/pub/sfbgw/gwxw/xwyw/202509/t20250913_525029.html",
+        "https://www.court.gov.cn/fabu/xiangqing/286491.html",
+        "https://www.nia.gov.cn/n741440/n741547/c1013311/content.html"
+      ],
+      "headline": "Có tranh chấp: chuẩn bị hồ sơ để người hỗ trợ hiểu đúng việc của bạn"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-market-entry-decision-sequence",
+      "author": {
+        "@type": "Organization",
+        "name": "越南和义观达律师事务所",
+        "@id": "https://vietnamlawyers.ai/#organization",
+        "url": "https://vietnamlawyers.ai/about"
+      },
+      "published": "2026-07-24",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "进入越南前，管理层应先回答的七个问题"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-data-compliance",
+      "author": {
+        "@type": "Organization",
+        "name": "越南和义观达律师事务所",
+        "@id": "https://vietnamlawyers.ai/#organization",
+        "url": "https://vietnamlawyers.ai/about"
+      },
+      "published": "2026-07-24",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "越南数据项目为什么必须从业务场景出发"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-foreign-investment-establishment",
+      "author": {
+        "@type": "Person",
+        "name": "陈金林律师",
+        "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+        "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+      },
+      "published": "2026-07-27",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "在越设立外资企业：先把资料、项目和许可顺序放进同一张清单"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-foreign-employee-permit-residency",
+      "author": {
+        "@type": "Person",
+        "name": "陈金林律师",
+        "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+        "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+      },
+      "published": "2026-07-27",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "在越南派驻中国员工：工作许可、豁免程序、签证与居留如何同步安排"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-internal-labor-regulations",
+      "author": {
+        "@type": "Person",
+        "name": "陈金林律师",
+        "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+        "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+      },
+      "published": "2026-07-27",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "越南劳动内规：为什么中文版员工手册不能替代可执行的本地内规"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-00",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "导论 中资企业出海越南融资版图：从“把钱带出去”到“在当地组织资本”"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-01",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第一章 希望的起点：越南金融可控科技实验与外籍金融法官"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-03",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第三章 越南资本市场的金融工具及可使用的国际资本市场金融工具"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-04",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第四章 越南监管体制与改革方向"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-05",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第五章 外商投资、公司法与融资主体设计"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-06",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第六章 中小企业与初创企业的 PE/VC 融资"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-07",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第七章 外汇、账户与跨境资金流"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-08",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第八章 越南融资交易的文件体系"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-10",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第十章 越南境内银行贷款合同实务"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-11",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第十一章 中国母公司、大型中国银行与越南子公司的跨境贷款"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-12",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第十二章 银团贷款、项目融资与基础设施融资"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-13",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第十三章 供应链金融、贸易融资与保理"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-14",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第十四章 企业债务重组与银行风险处置"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-15",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第十五章 越南证券市场与交易基础设施"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-16",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第十六章 公众公司、外资持股比例与信息披露"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-17",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第十七章 IPO 与上市路径设计"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-18",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第十八章 上市后再融资与股权工具"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-19",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第十九章 上市公司并购、要约收购与控制权交易"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-20",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第二十章 借壳上市、反向收购与壳公司风险"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-21",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第二十一章 越南公司债券制度"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-22",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第二十二章 担保债券、可转换债券与结构化债务"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-23",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第二十三章 投资基金、资产管理与 REIT/ETF"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-24",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第二十四章 衍生品、涵盖认股权证与大宗商品交易"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-25",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第二十五章 保险、保证保险与企业风险转移"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-26",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第二十六章 非现金支付、电子钱包与支付中介"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-27",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第二十七章 金融科技监管沙盒与 P2P 借贷"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-28",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第二十八章 数据、网络安全、电子合同与数字金融证据"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-29",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第二十九章 数字资产、虚拟资产与待形成的监管边界"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-30",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第三十章 越南国际金融中心制度"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-31",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第三十一章 中国企业越南融资的集团架构设计"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-32",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第三十二章 并购融资与中国企业收购越南资产"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-33",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第三十三章 IPO、境外上市与多市场资本路径"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-34",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第三十四章 融资项目的内部组织、顾问管理与财务控制"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-35",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第三十五章 反洗钱、制裁、反腐败与金融机构 KYC"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-36",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第三十六章 证券违法、银行违法与金融行政处罚"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-37",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "第三十七章 金融争议解决"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/chapter-38",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "结语：从融资工具到资本战略"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/topic-20615f35",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "专题 越南家族办公室的发展、现状与操作边界"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/topic-729bd7db",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "专题 越南员工持股与外国投资者证券交易代码"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/appendix-01",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "附录一 越南融资工具选择矩阵"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/appendix-02",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "附录二 常用越南语/英语/中文术语表"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/appendix-03",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "附录三 交易模板清单"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-securities/epilogue",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/chen-jinlin/#person",
+          "name": "陈金林律师",
+          "url": "https://vietnamlawyers.ai/professionals/chen-jinlin"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/images/optimized/share-18455f2d8081.jpg",
+      "headline": "连载后记｜把越南业务做扎实，把长远发展想清楚"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-00",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/preface-images/01-wechat-cover.png",
+      "headline": "序章｜在越南做生意，税务不应从报税表开始"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-01",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-01-images/01-wechat-cover.png",
+      "headline": "第一章｜同一笔越南业务，为什么会得到三个税务答案？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-02",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-02-images/01-wechat-cover.png",
+      "headline": "第二章｜越南设子公司、分公司还是代表处？先把这六件事算清楚"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-03",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-03-images/01-wechat-cover.png",
+      "headline": "第三章｜拿到越南税号只是开始：新公司最容易漏掉的五个税务动作"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-04",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-04-images/01-wechat-cover.png",
+      "headline": "第四章｜有发票、有付款，为什么仍可能不能税前扣除？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-05",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-05-images/01-wechat-cover.png",
+      "headline": "第五章｜第四季度订单暴增：越南企业所得税为什么不能等到汇算才算？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-06",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-06-images/01-wechat-cover.png",
+      "headline": "第六章｜总部服务费已经代扣税，为什么仍可能不能税前扣除？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-07",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-07-images/01-wechat-cover.png",
+      "headline": "第七章｜收购一家仍在“免税期”的越南工厂，优惠会自动跟着股权走吗？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-08",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-08-images/01-wechat-cover.png",
+      "headline": "第八章｜客户是出口加工企业，办公服务就能一律开0% VAT吗？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-09",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-09-images/01-wechat-cover.png",
+      "headline": "第九章｜电子发票开晚一天，只是小问题吗？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-10",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-10-images/01-wechat-cover.png",
+      "headline": "第十章｜账上有VAT留抵，为什么还不能当作现金？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-11",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-11-images/01-wechat-cover.png",
+      "headline": "第十一章｜中国总部发工资，越南就不用缴个税吗？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-12",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-12-images/01-wechat-cover.png",
+      "headline": "第十二章｜给境外供应商付款，真的是“5%+5%”吗？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-13",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-13-images/01-wechat-cover.png",
+      "headline": "进口税率不是一个数字：越南海关合规的五道关"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-14",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-14-images/01-wechat-cover.png",
+      "headline": "一张工业园账单里，可能藏着五种不同义务"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-15",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-15-images/01-wechat-cover.png",
+      "headline": "项目不到六个月、员工不到183天，就能在越南免税吗？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-16",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-16-images/01-wechat-cover.png",
+      "headline": "越南子公司亏损，还在向总部付服务费：转让定价应先查什么？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-17",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-17-images/01-wechat-cover.png",
+      "headline": "越南子公司有现金，就能直接汇给中国母公司吗？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-18",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-18-images/01-wechat-cover.png",
+      "headline": "收购越南公司，到底买股权、资产还是项目？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-19",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-19-images/01-wechat-cover.png",
+      "headline": "越南工厂享受5%优惠税率，集团税负真的只有5%吗？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-20",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-20-images/01-wechat-cover.png",
+      "headline": "越南建厂最容易踩坑的，不是税率，而是把四种制造模式混成一种"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-21",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-21-images/01-wechat-cover.png",
+      "headline": "越南贸易分销真正的税务风险：同一家公司在合同、报关和发票里扮演了三个角色"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-22",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-22-images/01-wechat-cover.png",
+      "headline": "平台净打款不是收入：越南电商、直播与数字服务税务的八个关键判断"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-23",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-23-images/01-wechat-cover.png",
+      "headline": "一份EPC合同，为什么至少要拆成八类税务事实？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-24",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-24-images/01-wechat-cover.png",
+      "headline": "审计无保留，为什么税务仍可能出问题？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-25",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-25-images/01-wechat-cover.png",
+      "headline": "供应商失联，买方的进项VAT就一定要转出吗？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-26",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-26-images/01-wechat-cover.png",
+      "headline": "越南退税被否决：先投诉，还是直接起诉？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-27",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-27-images/01-wechat-cover.png",
+      "headline": "财务主管离职，越南公司的税务工作还能照常运行吗？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/chapter-28",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/chapter-28-images/01-wechat-cover.png",
+      "headline": "越南税法又更新了：你的合同、系统和申报，用的是同一个版本吗？"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/appendix-01",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/closing-covers/appendix01-cover.png",
+      "headline": "附录特辑①：越南企业的税种地图与申报日历"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/appendix-02",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/closing-covers/appendix02-cover.png",
+      "headline": "附录特辑②：从交易到证据，中国企业在越南的工作底稿"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/appendix-03",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/closing-covers/appendix03-cover.png",
+      "headline": "附录特辑③：五个计算练习，读懂中越税收协定的判断顺序"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/appendix-04",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/closing-covers/appendix04-cover.png",
+      "headline": "附录特辑④：税务检查来了，规则又变了，企业怎样保住判断依据"
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights/vietnam-tax/epilogue",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://vietnamlawyers.ai/professionals/feng-liu/#person",
+          "name": "刘锋律师",
+          "url": "https://vietnamlawyers.ai/professionals/feng-liu"
+        }
+      ],
+      "published": "2026-11-10",
+      "modified": "2026-11-21",
+      "image": "https://vietnamlawyers.ai/series-assets/vietnam-tax/closing-covers/epilogue-cover.png",
+      "headline": "写在第二十八章之后：愿中国企业在越南行稳致远"
+    }
+  ],
+  "shortMain": [
+    {
+      "url": "https://vietnamlawyers.ai/professionals/zhang-jianli",
+      "length": 591
+    },
+    {
+      "url": "https://vietnamlawyers.ai/insights",
+      "length": 548
+    },
+    {
+      "url": "https://vietnamlawyers.ai/contact",
+      "length": 662
+    }
+  ],
+  "robots": []
+}

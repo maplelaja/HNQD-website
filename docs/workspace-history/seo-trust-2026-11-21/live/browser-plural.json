@@ -1,0 +1,732 @@
+{
+  "phase": "live",
+  "checkedAt": "2026-11-22T12:37:25.059Z",
+  "pages": [
+    {
+      "site": "plural",
+      "route": "/vi",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202611110101/show_ads_impl.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261118/r20190131/zrt_lookup.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-6597747524430001&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1795351046&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fvietnamlawyers.ai%2Fvi&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU4LjAuODEyNy4zNiIsbnVsbCwwLG51bGwsIjY0IixbWyJDaHJvbWl1bSIsIjE1OC4wLjgxMjcuMzYiXSxbIk5vdC5BL0JyYW5kIiwiMjQuMC4wLjAiXSxbIkdvb2dsZSBDaHJvbWUiLCIxNTguMC44MTI3LjM2Il1dLDBd&dt=1795351046702&bpp=4&bdt=1284&idt=117&shv=r20261118&mjsv=m202611110101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=1372640479146&frm=20&pv=2&u_tz=420&u_his=2&u_h=900&u_w=1440&u_ah=900&u_aw=1440&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=1440&bih=900&scr_x=0&scr_y=0&eid=95404663%2C95408438%2C95411583%2C122882244%2C42533294%2C95410875&oid=2&pvsid=6798002089905701&tmod=482530239&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C1440%2C0%2C1440%2C900%2C1440%2C900&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&pgls=CAk.&ifi=1&uci=a!1&fsb=1&dtd=144",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261118&st=env&sjk=6798002089905701",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/mLS674hHVtur73iCXkyUCVM8preAJceFlf7bFz1J360.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261118&jk=6798002089905701&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?8Y55Xg",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261118&jk=6798002089905701&bg=!gYKlguDNAAbNhJMf7YQ7AEcBdsCQk86wzZptjPiLqng2zWi8oYHdUpaNj6yQzWrUa4qCJOxrkSI9RYTlWozrzkAnQmESdeiz4a8vofUXizRXMHXX3nl64wIAAABvUgAAAAJoAQd-ADbGlOM2Sxxmx-qKeSZEHH7WzMXELXbiw3sk-SXjG5wLjkksU6pMA8bTjJ4tQP6WrpJr7DK9-WKZApHHAu7Fiuz_8tn4lCyMaGKJgNGSkdbkBTK4wD95Zn_6FckyDXBJiPoQTyYGAtEi_VBXahQRpgbt2I23ozX3STLL4On-hVZpk63n8qdV4XXjrj96s9qntjaTSDxRzeRlmQtrsMGK1T3-cj81_0c0OGMC6wCg8Rt-T2_adU7ucsjN0SFJn2pYlYanjF72DjDLZuW-boc1EkvOYK3Yaj8YrbfcGjLDtA7z8H2DAJa2UpUg0udSHyr6jDXWgs9cqO6bW5vKWN1G3EFAB1fd7HrOhI_t9W5rB6VvDRzJUdo2pyijcX6UKyppQDu8u8Z1D1luybkudxpMxbSWkY1IL7fgQWzWgvbbLItku46nq5W864Hf1sBOtw9VlVJ_xaWOevdX5zkM1_7GO7jROBvvaSHmXtEoL-OgsZckf41lo_OtEOBrfyLAW1TNWPkg2gIMlp1mMm9mua28F-0Snmocx2f7-1wRb9vM72TXKHRIa1CKcGdipHQs51jOl1IqtSkLRXktEuLTzDGLq5cbDVUajBZU70Tcebz2e7OtsrEimf0DKP1QR1tfe0sGLDwmfcqCUs1ECroaGOifphRt3LmvtdW1gIzobl7InneNBaARl6OzY0cnDpsGxGdueo6iXYCEYFNynoGdtqUOXLVC75XuHIemd7bbLMxMdZnMCTGZNtWgscXVI310LQLv_14dOVsp5d-rZINjpk-jDEVkRQ8vIqt6XTAClM3rJVhwLJs4PEOktCDCM9FxQA9rAUqhn_rZeiKCvKdz52BNG4gm2AKC4SATfcAmEoZewT73znfiGMUncz2vufez1ToXrCB1jRqBLnf1l5Dsrt3RfkBPCOyT9ugw8TTLlVcEboikL9G8axbhAuf09rA"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/credentials",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202611110101/show_ads_impl.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261118/r20190131/zrt_lookup.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-6597747524430001&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1795351050&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fvietnamlawyers.ai%2Fcredentials&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU4LjAuODEyNy4zNiIsbnVsbCwwLG51bGwsIjY0IixbWyJDaHJvbWl1bSIsIjE1OC4wLjgxMjcuMzYiXSxbIk5vdC5BL0JyYW5kIiwiMjQuMC4wLjAiXSxbIkdvb2dsZSBDaHJvbWUiLCIxNTguMC44MTI3LjM2Il1dLDBd&dt=1795351050125&bpp=3&bdt=1204&idt=144&shv=r20261118&mjsv=m202611110101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=3414683107892&frm=20&pv=2&u_tz=420&u_his=2&u_h=900&u_w=1440&u_ah=900&u_aw=1440&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=1440&bih=900&scr_x=0&scr_y=0&eid=95404664%2C95408439%2C95409873%2C95410046&oid=2&pvsid=1850261096592230&tmod=887636241&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C1440%2C0%2C1440%2C900%2C1440%2C900&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&pgls=CAk.&ifi=1&uci=a!1&fsb=1&dtd=170",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261118&st=env&sjk=1850261096592230",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261118&jk=1850261096592230&rc=",
+        "https://pagead2.googlesyndication.com/bg/mLS674hHVtur73iCXkyUCVM8preAJceFlf7bFz1J360.js",
+        "https://ep2.adtrafficquality.google/generate_204?jzucKw",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261118&jk=1850261096592230&bg=!UVKlUjDNAAbNhJMf7YQ7AEcBdsCQk85F32wHycY6n2X3y0SRFrI7iwcQ-T-j_JFojbGCmw0d5ZeEBaTI8sYD6cGq-nxdN5o9yvbWna-SNEydXi59rr5vIQIAAABYUgAAAANoAQd-ADar3QaK_NVUXmv5ZXQIcQiwSUR_5gi2jGTMmdTAfUnQduG8QtssgZ4yZMkgq80W2AVixCfWPR6ZApYXKHfCSZHpHYGb_NoVFvH3G0e6qsE2DnR0v2naB4DgTMVJAXQ5V8lH0GG1xbFSy1kisNO2x47rwfwn6TpODMH4FdWNRiL5qfiRzTRG-CPHQxzSRcNqYFBK33sU05dy9RZCySaJ5-nCkrzHsEWqTrj-ndSASe_ZEcpnyKwFVCtkgOuZD-2BGeUVCCkt8V4PR_FmD83yILsC5Cl2aMtGce8pqVWWqOsO_EZPl5ooQ1O_R0kVQ2-gzR-onZVqSFc-E02SvOsyxuQwJkAD6UByqp6nKQoWgKe4vq3UNxpOfl5VIyB3AI-PgUruKHpvkBgC9oCyFsqxpbbKogA3i4sfrcite31oKh3tGfKLbNLXznbqLu-8JHrffQS9zKGjGZkv7B7xqNWGDPJS6WUT25lam1zjUTbPQmsbShdafs8TCweL6h4gEB0JPnE7MizzLI4EkGCTsrvdKvvanYZPWVs0JyUD73t7UCLZk4U8EUiGkY0Un6rQMZmfhsBcS5dhtwXSlQ_jVelvMc8Kxk3g0NIvG8QmujbDpw0k33C_FQ3FUbc6_G1lBkxykS0DxTvm5BVd6fxeGbIwSmzFmkp_E08-9vT7T7YPKqJJNsb2u2_zaMLaPgafH_3awuqLtkeJ4PCf0iEYJ_UnF0hiDRuFcteFzdUMK7ZcS6dCD2wNvlsLrHYZa6Zmp70NwhxzGkv6uHoo_IuaVofNk0kj0CvJlkJ63g27flwKNFJut08rQ-QSNnCqslok7xP9U8O4M93fKi5ZAc4QI2J3-ITEVAAaPU5of5-lG5ZVCQq2kscTcCXeIzPyCOvF10oOJgu5SAwKynkaFi6gz7QRG_nsGNIUpIH27-tdjZbRjbTGT65QVXMSNCn67u74ldMIGQ"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/thong-tin-phap-ly",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202611110101/show_ads_impl.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261118/r20190131/zrt_lookup.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-6597747524430001&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1795351053&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fvietnamlawyers.ai%2Fvi%2Fthong-tin-phap-ly&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU4LjAuODEyNy4zNiIsbnVsbCwwLG51bGwsIjY0IixbWyJDaHJvbWl1bSIsIjE1OC4wLjgxMjcuMzYiXSxbIk5vdC5BL0JyYW5kIiwiMjQuMC4wLjAiXSxbIkdvb2dsZSBDaHJvbWUiLCIxNTguMC44MTI3LjM2Il1dLDBd&dt=1795351053449&bpp=3&bdt=1183&idt=167&shv=r20261118&mjsv=m202611110101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=6671934113663&frm=20&pv=2&u_tz=420&u_his=2&u_h=900&u_w=1440&u_ah=900&u_aw=1440&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=1440&bih=900&scr_x=0&scr_y=0&eid=95404663%2C95408436%2C122882242%2C122882243%2C95411487&oid=2&pvsid=8712852854157034&tmod=934693497&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C1440%2C0%2C1440%2C900%2C1440%2C900&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&pgls=CAk.&ifi=1&uci=a!1&fsb=1&dtd=194",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261118&st=env&sjk=8712852854157034",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/mLS674hHVtur73iCXkyUCVM8preAJceFlf7bFz1J360.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261118&jk=8712852854157034&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?DSpaKg",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261118&jk=8712852854157034&bg=!r6ylrM7NAAbNhJMf7YQ7AEcBdsCQk2bEfS9JuZwm3db_xKa1oNcju2sxAB0TeeEmYa0s6AEo9HsSXCbsCsp1rmIw_53VLC0bgfMNNC15sa2zha8euQxixQIAAABYUgAAAARoAQd-ADYIZpYJRSz156fjAdSEmjb7hRDc0lmd1hcP0mTBvfX8_4-Xdjcu_CMSNQ8306XEDN6MyYd227UKAIG52RikRJuZB2CKjkaUXMzGBAosva2pIDUfKC3JkQGJsOMdJCOxG7tn522C_uQRkB7fJgspAbjuGq2AaDK9v_vhizcAPTagULbwqXx0Io-W0KrUpcfVKy_19rVK9N_nuQBsrJlRu_JNRaAu7NgmZFOHlFjuTw3y9vfUarvLZ58lTTCZAoMw3o_8-Q4261yRJLyniaa_MFU0rLs_MFIITs8uScDd41xaptSkm0-naUsJIzTysuLN-3lPHMnvwVbHHxmufWIC801r6tqC_BESW_gyzIZTN5GVpvjYbB7edfvmKsG35oeFORhjGtxEzKh8VS_b5BaRGtvv_REf4ApmA-NBWfXrByTs-NM1wPimJ_3DYbvBzff8G_kBdNhYzjBUVjARYXoOODX9KEuKR-BeMe4Qwzuf3hdCMo5ljOfx3J2BjbALNDpJ5x6iu6iE2yEynQnmwRGXGKItEQL-iMUdQ3AN9MymnoBFSa0rxUJv1o_UEU5mIXx2M_WoDNEJ5K78Amzrt1QVC_QT7X27BdfFVwz2aUw5fDtERMoJ95KpAE1g-ERkKn9HIaMzQzxcP4IeMhGRlmpvfmseYLZwFH_aUjQvqqQO3E6h7CX4_5HwZdYLPbUCBgRmFHL33mjw1W6tXxMvLfRMsTWIiXLmODi9QDwIqJInh6sXBO-praTT4vX8rtdB47vOXwNmFcUYVcsQ9apOQa83SK0k0WtFxqiAEjEIv8S-7UxeL7DHNwvgO1H_ciE61GnSX0rTnaFEKQCmvy5BJNmb2-qBnanAUfCWxUtevVvg6iRF0D0tonX5RAH-o1smk38QenOXu1u_I6mswow8LlkjkgswPU2TXuJ_aAvKHAPPW9jXvmA53rBckM0HRJPJS6m_wUnZDAzxuSItdVQySBWkt0pXnYYvQ8qTCm9ktGeJkudq44yWVKxG1xHBsKLqLgKTOtzKR1lLkO9t24JqRKfZjhgvHLiXmb6fZkHLQSUSi2T2qaMDByMMjgK1FeBVj7N_2OKlhalVXCKhWNPO5Lk2PWG_"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/privacy",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202611110101/show_ads_impl.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261118/r20190131/zrt_lookup.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-6597747524430001&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1795351056&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fvietnamlawyers.ai%2Fprivacy&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU4LjAuODEyNy4zNiIsbnVsbCwwLG51bGwsIjY0IixbWyJDaHJvbWl1bSIsIjE1OC4wLjgxMjcuMzYiXSxbIk5vdC5BL0JyYW5kIiwiMjQuMC4wLjAiXSxbIkdvb2dsZSBDaHJvbWUiLCIxNTguMC44MTI3LjM2Il1dLDBd&dt=1795351055916&bpp=4&bdt=365&idt=123&shv=r20261118&mjsv=m202611110101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=4532380985936&frm=20&pv=2&u_tz=420&u_his=2&u_h=900&u_w=1440&u_ah=900&u_aw=1440&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=1440&bih=900&scr_x=0&scr_y=0&eid=95404669%2C95408436%2C122882242&oid=2&pvsid=5560491134866312&tmod=976922646&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C1440%2C0%2C1440%2C900%2C1440%2C900&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&pgls=CAk.&ifi=1&uci=a!1&fsb=1&dtd=144",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261118&st=env&sjk=5560491134866312",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/mLS674hHVtur73iCXkyUCVM8preAJceFlf7bFz1J360.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261118&jk=5560491134866312&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?RhDm0w",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261118&jk=5560491134866312&bg=!d3SldBbNAAbNhJMf7YQ7AEcBdsCQk8xDo9uefWHjdP5qRUBI2iZERjcN5Jm-bTTPuJOdk4E9XJf1tncDC7gEwJs1IXKABSCvXuSw6t7JkjbZSUvA2WJZHAIAAABZUgAAAANoAQd-ADbSCbxOXpayrqHHBbXxif8xAy3TT6wyoOtZoBhit-xctUCF9ycogGPXGaPol0ffpBQdDiJJokwKAFXXylKE8ZbIKPfvQar9HUSEJCTDr3RMffqERzzxu0taLx6RzMwIwoc9kfc6CW-t0PaF-Z0GPSUF_BHU8HqamU4RsT0ULQI350k9fwu8wfa6ZKrABZYYmQKRF9c3mDSDCFEfd8wW9z6SlTY47a9GOSKs5PgFYpp03-C4YE92j20aJQtRg0J9PMO57KryAzOXWwFNPKNDLK1NiQMmxAWBGWVLnE5Wq8y021qGeG8BLAviPizs_YAI5g0tWF-lulRzfRFDWEUUcISWTs3N4OfYaszGZgftSwEgsKVF2WSeM7faUyBqnbwQk0Er7eJaybmfuJhG0Og5my4vaCu7FxpWqNu_KEC-fW6poftrgjGhRiY3Tr2__ZbAH2yTaaVaoBT8kzsCtYj_bSfVGnm7LcdRvZkNcBkRIk9pyeAdIFVOsNKgfyvPyBYWa4B3Q2yihFAGxE2OpX0mMkEkxttQmYaj87HdFbMpgWf0pDSuf11VPejJguCbGNuElQh-o952AkB_y6bHffixQx7JDxbIQUgv_cpZ9YWQkaI9tyOZgJ7PnBWnz07vr2amQfEJ5LSFPeGJ8J_xmUuqkj4AHZDFkpBJnYzGuFNiAvWXPeiNU2ZzqFs7b1ANVZzJHZeAIxnKOZ7mNYSZeJQ2OJFTrdtmKnhYMKCsO8GjsSlby8ShBkoV6Y-1PF9uQN5efi2ykkPdet2uE2AMlm0S6fFlUxwbX7EEtqXlIFs-cg0ebwM8LTsAcefMQN9lnEkYWe73opx2j7DPN9PPZZOiGBVqSO_wglt36LSWm7MVUk03Gx92m99FblbHwoQdvJ2sVUns-D7-4zMupOFwCrc4-N4EKEf6PlmhfDevwpaSfFl2ZYzZdM184BMmOpBsx6uGz8vh6ZW1LrgX7Lz_aTzPNJ5gaiUGPqPjER_hcyPlNCafAbBpeq_OtNY4ty2wBmhSi2RFeLXz3xmuxr4L1VeUJmv8p7L1nRHrKjapdJ6rZcdNcOG2"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/chinh-sach-bao-mat",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202611110101/show_ads_impl.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261118/r20190131/zrt_lookup.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-6597747524430001&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1795351059&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fvietnamlawyers.ai%2Fvi%2Fchinh-sach-bao-mat&pra=5&aiof=14&asro=0&aimartd=4&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU4LjAuODEyNy4zNiIsbnVsbCwwLG51bGwsIjY0IixbWyJDaHJvbWl1bSIsIjE1OC4wLjgxMjcuMzYiXSxbIk5vdC5BL0JyYW5kIiwiMjQuMC4wLjAiXSxbIkdvb2dsZSBDaHJvbWUiLCIxNTguMC44MTI3LjM2Il1dLDBd&dt=1795351059490&bpp=5&bdt=284&idt=124&shv=r20261118&mjsv=m202611110101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=5260593681797&frm=20&pv=2&u_tz=420&u_his=2&u_h=900&u_w=1440&u_ah=900&u_aw=1440&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=1440&bih=900&scr_x=0&scr_y=0&eid=95408438%2C95409689%2C95390278%2C122881368&oid=2&pvsid=891876232416192&tmod=710637849&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C1440%2C0%2C1440%2C900%2C1440%2C900&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&pgls=CAk.&ifi=1&uci=a!1&fsb=1&dtd=151",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261118&st=env&sjk=891876232416192",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261118&jk=891876232416192&rc=",
+        "https://pagead2.googlesyndication.com/bg/mLS674hHVtur73iCXkyUCVM8preAJceFlf7bFz1J360.js",
+        "https://ep2.adtrafficquality.google/generate_204?AYNhHg",
+        "https://pagead2.googlesyndication.com/pagead/ping?e=1",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261118&jk=891876232416192&bg=!1dal1rTNAAbNhJMf7YQ7AEcBdsCQk3KKi_RpI5Wk6o-cFJB47D74mK670sZJ4Mo_XefZLu5nASQaJzJpyHF1fc8qMQw1vmlWrztI9PsKCsxnUAT-lgvnmgIAAABfUgAAAAJoAQd-ADZOjjh7as6jgB3imDfgSqLO3MjJLB1qBhvTmXzsl6hv_SCB2iibOmCe0j-R_N5O2vpeDLOHIiuZAo0JDB1pZH1cKEXDgJc6n4apXS2d4WjRd7nF5IVwXoJboUMEw97ymWTm_qSRDXEnxXbOJ0FiZ2t2yMokjDf4ScTuXwtZUuBf-RvZgLkL7dOJErBwJR4S-8DQw2nZ6YpPGqxYHuwRzg5PdzJDUE9pPDxTQbysbVnHv6noqwdxwzO4BhiVGEQwPlaqiJuY74YRoEZDeCbZwGZa6a1_gnjmIa4Z8Glr-zC9QGD09G_i0sSZJgBxyaYcI4lD79yyDfIGu_FLEw2cQx8PQWCq2ZqB4UB6GS3rdP8fg-KWjUMW3stxZVY5PwbqDl06NAI5Aa8E2wMDV7zaMWyftRKmW9nw1-qsVqNyKfLluoT3CCiWGz79ROIWh9ScsqFSMlUEsi96wDiW_BmuNh11fXnYV2gufA5jNvvzSY9CEdDA7FaAGF67ckzpZCtkTVuxmM-Xg4yRFLqEj46tZe6mHxN6eeSl4EMfGEae300F_AtVfs69O0cDuf166KQTSzHQO-8Q0c90U-FGyxeMFZnohlQ5004Fp9ofvLrzT9XRZ4xH9SsGSCKJ5fZpMFpdcH45IOmHcN3NuO4sLU1ngLWcM15Uk5x50FTMt8d7qiU3H9sTFcn21T3CQjTUq7CtcrtnWPKDmKbWKPAQAaRgW96MKDnIGOb-xrnCySmMwxJc18N9dE-yd-stvforSF-SCP5jiZoFmVMtf4IZUQUOIqkCq0bRIYF4E4lcG5zk7j-M70mi25Zt0wdmRDtGFKjLfQpPk3uSMYmCAySMRPwuvAE340oPUTOHAxAkDTtc4hWOOYLV8WJK5ERgb8w9CsSDnaEjqFB9-SfdL3HcJ7UQGYr5e_pGnrFZRKVX5-MCYfNo5bQ38wIijA"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/terms",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202611110101/show_ads_impl.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261118/r20190131/zrt_lookup.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-6597747524430001&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1795351062&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fvietnamlawyers.ai%2Fterms&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU4LjAuODEyNy4zNiIsbnVsbCwwLG51bGwsIjY0IixbWyJDaHJvbWl1bSIsIjE1OC4wLjgxMjcuMzYiXSxbIk5vdC5BL0JyYW5kIiwiMjQuMC4wLjAiXSxbIkdvb2dsZSBDaHJvbWUiLCIxNTguMC44MTI3LjM2Il1dLDBd&dt=1795351062651&bpp=3&bdt=349&idt=115&shv=r20261118&mjsv=m202611110101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=7909318374328&frm=20&pv=2&u_tz=420&u_his=2&u_h=900&u_w=1440&u_ah=900&u_aw=1440&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=1440&bih=900&scr_x=0&scr_y=0&eid=95404663%2C95408434%2C95409688%2C122882241%2C122882244%2C95410875&oid=2&pvsid=268720604516082&tmod=981275123&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C1440%2C0%2C1440%2C900%2C1440%2C900&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&pgls=CAk.&ifi=1&uci=a!1&fsb=1&dtd=136",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261118&st=env&sjk=268720604516082",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/mLS674hHVtur73iCXkyUCVM8preAJceFlf7bFz1J360.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261118&jk=268720604516082&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?EI0OKA",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261118&jk=268720604516082&bg=!OjmlOVvNAAbNhJMf7YQ7AEcBdsCQk-XH5vAa2cy_LeHY1Su3QiLqaqyttMVpIjT9g-17IT18HzQgYuU2j6kXXdBeyvNIj4yVOF9QT9-yAxZzbYFhDhv5-wIAAABPUgAAAARoAQd-ADZ-RnuzBc36U602xxgy1wK63cBl1chmGJVFVhhUnwXnYSjuQTgEK4NQzUYP1tvglZcdZH2L5RuZAo1ywA-pXRWNnB1RX_nlO9zndiB6XsiGV-O1I_gKAp9ajSD7jMNBRZSSNqgQMNR7WgZBcfdMTgDe0zRAM3rz11MJupXoJh_jLY6iDeLZrCxyJUpPAcbVJ0B_H8fmvHIG_7G6oUsi0fPygsu0sEfszM_sqj49uLvyGIUk5d80-4Ckcnn5MSh3tHhoChyApLLGGHYdz8Y8JO2sa-kxzSkLQRYr0BCmEmC6RUkRqEtdQzVg-fKBHtBXjMzRmwA9byFs7AHpbkw7ESwtt5rJ_XEDYGG58Oug0pL-KIv6ixexrf1CUStHINEp8OehrYxdM7vAG8t7mCxhFYpWaxtjnvlZzsCAYnmgk08IFQv6YXBdFsfzyL98XxsKFjko-l9Veb8-GbkGTy2c0sMTRN2s3DSU6AFGvzQGWkVrboEH2PAsLvylzyxlzdVxViu4e0ky2MotlwkBAIsSWKJ2Bt1RyCkJvNjUH62G4ozd1FYJpuDM9FzHTsgkRvzkUg3OhSiMhGXOI2FFTMDZUEE27zwnyAtg84CNP6qLqlxTQuvlslcFeluRifQUhHKfPNW90ofvGP6z8Xkb-L3ZAIpd3NaMyUksF2jNwLAXVYQwK8yLkLZjKkAjt3sDQsm-iKs6I2SVCAVsyoBeO081MEx080YDjbnZfZ2MjWzyOHhxgm5Ey6VlLvEy7D6H_ko2i0-S7fUymKPemrJFYLa83Qq0CaKu9rVw5BjbAq-P6N4yOWGqXZcHvS8l7MccvK-oz4Tnq8jhlcO1BWoy2k8dUV13bQ_LITF4sU290k71qp3WULNSgz1F7PGv7w9WtQWUJrl4ten7_1BT4RzznRgymT6K42vXoOs7_Gaufkak5pKhASkFBatatQ"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/dieu-khoan-su-dung",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202611110101/show_ads_impl.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261118/r20190131/zrt_lookup.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-6597747524430001&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1795351065&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fvietnamlawyers.ai%2Fvi%2Fdieu-khoan-su-dung&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU4LjAuODEyNy4zNiIsbnVsbCwwLG51bGwsIjY0IixbWyJDaHJvbWl1bSIsIjE1OC4wLjgxMjcuMzYiXSxbIk5vdC5BL0JyYW5kIiwiMjQuMC4wLjAiXSxbIkdvb2dsZSBDaHJvbWUiLCIxNTguMC44MTI3LjM2Il1dLDBd&dt=1795351064897&bpp=4&bdt=248&idt=118&shv=r20261118&mjsv=m202611110101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=7323810680692&frm=20&pv=2&u_tz=420&u_his=2&u_h=900&u_w=1440&u_ah=900&u_aw=1440&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=1440&bih=900&scr_x=0&scr_y=0&eid=95404664%2C95408434%2C122882244%2C42533294&oid=2&pvsid=57390276877935&tmod=1685907218&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C1440%2C0%2C1440%2C900%2C1440%2C900&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&pgls=CAk.&ifi=1&uci=a!1&fsb=1&dtd=139",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261118&st=env&sjk=57390276877935",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/mLS674hHVtur73iCXkyUCVM8preAJceFlf7bFz1J360.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261118&jk=57390276877935&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?G0NYLg",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261118&jk=57390276877935&bg=!y8ilyKrNAAbNhJMf7YQ7AEcBdsCQkwxYpv8EAvmWH3uiR2kX_uEhkVIVevJE3nSXYIaXzvfpV82LlOFESiwc1kLZ0p4PTakPIBy7Sp8fLlFLk7ILtsKRhAIAAABoUgAAAANoAQd-ADZdjnWWlremEKWOOySOTdegz6mnFZlQ1Jg7oEm2Ove3C_g2-1jBrEy3srvKWQbMm4NvgSfjHi0KACxGjyIBzrBf9pRscL-TEMU80x5UGq5-JweyEluimX2ZIUJA3n5XS7bAVTC235kCiig3DLIDIMSReVBSbGLVBDrCOB7Z4-44Bnfli0IqnpZYUOvWgEJixIgZuGySH__faLu8t3G3s70IkzBu5FhQ4TMm_h56Jna4AOtsB2cQGx1BJqx5eO0Acv3vPziTSWk136vHPdG0Yxae9-CEH-2o0vep_MrcSkFjcsiekLl325CJCe9UXi711PDQfopYzN79QQ7OMUvML7okxJoNIKjy9hj7zjVW-aX8Yn-BakFNw7dcGB6yfEas0nR4CV2SKaus3hm40BXRMjNpoOAw-hpk-Cyrfo3v94KzSBFdvKwMiJkhjQTcXQ1j5JuI66v8WjLGVsQUcrjIznSAdhK9wuJUkiwSop7zQP7cndBATa-J2_O4uQLMacvr8CLf6ciIDEGzJ9h6MVd3-rEsFTjyYN6iAQijyxkF9oiENyX3XXjtvla18zrDLrQBhjtKXqX3ZqE58p1E2dfJWhISyftL4V9H7mdjjQG73av1t48unOV_2LKiqXxKd7DgAI9SiDv8YKQfMfsRgqwtiEBET7-h_zwZf6s4orNuI9MMbDWKhBQNbN4RGLHHJ3oXKLvc8E0vMrX925QEjq7kXtxGnpJsBNOY1gJyFxeRqTVZmpHqI0ED3Pl6PI7yD83iqIoWLSTby9BZwog4icQZAZTobem6CdCiOJp9cZAVi2S_1lhg2U32aDIO5GSojopcpb0iTeQEJdz-93x01ybNuyUha2dcp3svelCAQ57GKS9vmbHDHpzfJvKZ3ZXm_fTHEVjIPXmDmT0GsHyeP-kWcLjETib_-Zgrr6EZ3NXc3gJlD02aQMyOLtxdtunRE13rPCgTeF4Nh3jQMG2MfsuOsApEMeSrV23vFu3yQHUM0qVwCBOE"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/resources",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202611110101/show_ads_impl.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261118/r20190131/zrt_lookup.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-6597747524430001&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1795351067&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fvietnamlawyers.ai%2Fresources&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU4LjAuODEyNy4zNiIsbnVsbCwwLG51bGwsIjY0IixbWyJDaHJvbWl1bSIsIjE1OC4wLjgxMjcuMzYiXSxbIk5vdC5BL0JyYW5kIiwiMjQuMC4wLjAiXSxbIkdvb2dsZSBDaHJvbWUiLCIxNTguMC44MTI3LjM2Il1dLDBd&dt=1795351067159&bpp=22&bdt=201&idt=195&shv=r20261118&mjsv=m202611110101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=3627886138815&frm=20&pv=2&u_tz=420&u_his=2&u_h=900&u_w=1440&u_ah=900&u_aw=1440&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=1440&bih=900&scr_x=0&scr_y=0&eid=95408434%2C42533294&oid=2&pvsid=1536009332845434&tmod=1217161317&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C1440%2C0%2C1440%2C900%2C1440%2C900&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&ifi=1&uci=a!1&fsb=1&dtd=223",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261118&st=env&sjk=1536009332845434",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/mLS674hHVtur73iCXkyUCVM8preAJceFlf7bFz1J360.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261118&jk=1536009332845434&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?F0LWSw",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261118&jk=1536009332845434&bg=!x8SlxKbNAAbNhJMf7YQ7AEcBdsCQk4A7DVrKuVY99cebMuF9uGYDrrxv0lLRCstGGJEhEY96StMGp3OqwPdsQAkzCW9UZ-uI4Qipw82RI751-8pP87G5YgIAAABjUgAAAARoAQd-ADZwfBlqI5Khpn00gAr2Y0Khg9JPabXKKhvYeFux0PqAr1isEF35rX6YfAtVy-eaUunmKlHAfruZAouQOD8Fs5I11Uygr4QaZpvAwcg3Ltgs2E8WDVdWp7W4aVEMiuB3sRFUBFvvRu1d-apeWBN0eiIys0LENaJJvHgT-KBU_SyovW6xNTj9SL3KpfFTPmudZ7SpM9PpMiDf_fPUk3ncFvmEB23LVTabi1Bx3oLei2W3k8k9e0FJI6D3DA_3O7hj3IrRadNyTG0STNyZHC2Q8XjqG5gB-gTk998qfHZmMMu4W_4jrujVOWtWXOZU47z2SU6_-cgUiqm22e4hKgnmuduurxvWoLIQaDcyxIOGYoO5v9SpMAQYQavsfwaw8lc3pWc9sgrZG-T08tbbAPRNSChAiY8JGUoH4m4kZV1pceT14LtsHqNr_JwL4MqHEPlIVrnG3UimX5IZe8G4k_3wZx0IcChJRZJJB2yYkaHmwF9bx67AmAXwMt6z911WNYKZ5OcoGk3eUShjRwA3Stva-GJN5ubU4Bzr6Jv3uf02wVe1vCJPj1aotMU7Fh56BJx0Thjnpof-eTaRY40i_HkswvLudVIQ-4e5uYssPQ3y9GtTFCxpAKKdQ5rA-FSdz7JdUBO9w6jM4d4gol3Uhy_kRXSXKSHAbXl3Qs1N0cmLr1MiMV47D0YW46mnzOU2g8rKxUFtoH1SQpoBwmWseXgFBHl-PmHq437lcImI6SI3jo2KNBxQKrX0eFRr-WBdAsUS6EpMhmObyFAfo4Jrxlil5FjxDf-lHeB2qQY6lqayQ_R8mof1rRe9T78IMPs-k0becx2sTUo5ArJvp8SHSxlZeNFbrs-0dbFnXoDTAHkFxZIEExxgRIEC8gzQbZs1yc90SHnaOidXgTmE45-uT85e2US8A61Ptt1T_Ysgt9O7pMWyi-D6bRA"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/resources/vietnam-employment-document-checklist",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202611110101/show_ads_impl.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261118/r20190131/zrt_lookup.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-6597747524430001&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1795351069&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fvietnamlawyers.ai%2Fresources%2Fvietnam-employment-document-checklist&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU4LjAuODEyNy4zNiIsbnVsbCwwLG51bGwsIjY0IixbWyJDaHJvbWl1bSIsIjE1OC4wLjgxMjcuMzYiXSxbIk5vdC5BL0JyYW5kIiwiMjQuMC4wLjAiXSxbIkdvb2dsZSBDaHJvbWUiLCIxNTguMC44MTI3LjM2Il1dLDBd&dt=1795351069536&bpp=4&bdt=336&idt=121&shv=r20261118&mjsv=m202611110101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=2585726775336&frm=20&pv=2&u_tz=420&u_his=2&u_h=900&u_w=1440&u_ah=900&u_aw=1440&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=1440&bih=900&scr_x=0&scr_y=0&eid=42531513%2C95404669%2C95408434%2C95411486&oid=2&pvsid=5655164387611218&tmod=243267156&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C1440%2C0%2C1440%2C900%2C1440%2C900&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&pgls=CAk.&ifi=1&uci=a!1&fsb=1&dtd=144",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261118&st=env&sjk=5655164387611218",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/mLS674hHVtur73iCXkyUCVM8preAJceFlf7bFz1J360.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261118&jk=5655164387611218&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?TOctHg",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261118&jk=5655164387611218&bg=!ycqlyqjNAAbNhJMf7YQ7AEcBdsCQkxDY9UMfDTnvbN_Dgff56PGZDHTBhXdbLTJPWNoVUBQEisMNpRGxcXJLjVMDfbJzEFqQCYPW51NUMCqHeCJqhv_f7wIAAABmUgAAAANoAQd-ADZNEu_NUnKdsduAzJhHKB7N7-JjoechkJB1BAG7NgQZdYXZkbOsFGrEHUJJb0FlfN1wd69PWssKADGRnshSy8cOzBRKKwdG5EO_rHokDur5XK_nyzCOPZRAhXUzOovCqd6VW4xU7gEuMrgMmQKJrVSQU32kWG-uKU6W3da9SGr84EywnjiKZ7mpD_NvjcCOAmqIJgYaGnKRZ73CKx0YYTRE7jRPxqcjj_UOwKyfno3F_2hK2jjfZs7YDvS3dYhfQkAssHjcmnhIegO6ke3lzdEB8zwo7zIDmSsU3nmb1yf_lLXLluQGcbpRue9ZEZUAAIo_T3Cw1Ec_zTvegpHLMmntxvWZr_WmAzmzJhCP3L1UOAKT3PjZWFEd7Zckh80boheHdrVgn7p2LBEd5PdbhkP1QgtM5d1IRl9aaU-cZ89OhG0FN5hYyIPNlB7n614I2Yld56wjTnvM-fsSXmDsBYksEUotFlbRRdf5rOxt_oNVmKe_siAmTE9V635lYxpy8iVnoYQeBGvtrvVHiqTfeCQt8_4lfRU8CBGuVdQAhpcb6BJPd-HFDrNC74vjfCh07anQW9UERP84qFka5gGYVuEK-q77EKdGlUAx67cPNkQYSNcF63L6ihP1tGOLh9ggNVWW4rW0lgwAucK153x52JF63fhLgt815Efi4GGMEF1mbsE2V6r6k_fuz66L8Vw1PczpCQ2qMUtE1lOGGia_TDJUmuEhSMOOk31WpGNXnvrrQcFy4mr8NZf7wzFCikOIa-HdG5D2rH6ZJbXfxZL2HaNWYof_UVqfsxjRvAZfcfBV-9GkQFff_nEiiQzR2ANR_nGEhE1wyi88dmRQMVa8_jfcSmYmkzFl-yCNd1E1hCIWgH3hARcoLI7ol8g6g71qAIDV-HPeu-O1lv-bryTPTE-G2bvGkR0GGkhPafmMMzxOx-U4Dqd4v5SlKhAtQ1USS1u8BHH8-XMnq7PdXPffrlge1Hip33U18j2BhbwcGF3eAQhrvmqZZQ"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/resources/vietnam-contract-dispute-evidence",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202611110101/show_ads_impl.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261118/r20190131/zrt_lookup.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-6597747524430001&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1795351072&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fvietnamlawyers.ai%2Fresources%2Fvietnam-contract-dispute-evidence&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU4LjAuODEyNy4zNiIsbnVsbCwwLG51bGwsIjY0IixbWyJDaHJvbWl1bSIsIjE1OC4wLjgxMjcuMzYiXSxbIk5vdC5BL0JyYW5kIiwiMjQuMC4wLjAiXSxbIkdvb2dsZSBDaHJvbWUiLCIxNTguMC44MTI3LjM2Il1dLDBd&dt=1795351072071&bpp=5&bdt=340&idt=123&shv=r20261118&mjsv=m202611110101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=3640767023045&frm=20&pv=2&u_tz=420&u_his=2&u_h=900&u_w=1440&u_ah=900&u_aw=1440&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=1440&bih=900&scr_x=0&scr_y=0&eid=95404669%2C95408434%2C95410046%2C122882242%2C42533293%2C95411485&oid=2&pvsid=6668731539659374&tmod=1310100721&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C1440%2C0%2C1440%2C900%2C1440%2C900&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&pgls=CAk.&ifi=1&uci=a!1&fsb=1&dtd=147",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261118&st=env&sjk=6668731539659374",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261118&jk=6668731539659374&rc=",
+        "https://pagead2.googlesyndication.com/bg/mLS674hHVtur73iCXkyUCVM8preAJceFlf7bFz1J360.js",
+        "https://ep2.adtrafficquality.google/generate_204?QQEUvQ",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261118&jk=6668731539659374&bg=!_v2l_Z_NAAbNhJMf7YQ7AEcBdsCQk4XN_NYUJmDptLUI15z6gW9l5lZvL3rwlw_U7OFm6d4-VZkAuASHzAyY_hUVW1JVnqpVO29KU4WDzs_-Pzggby0YIgIAAABcUgAAAAJoAQd-ADarRCjhApl_nng4dhqGJ-NGY4Ww4rdl2_u0lHgHXNBJ-7_2ahglJZwT2fBg6QhoLPqVntOg-WSZAoK2VXCwF4q18uH_LJIGN90SFOi5c3yNyvIPuJKbWtaAsB3eczb8GathycQEenQux9ZHVIWy3tFxvLVqHYEd7XkktULimS1RMcx6xuSBULEg8jzInUd1j4GNb6ItXsjiPasrkYkB7alcQ7XDzW_2OxvxZ89ndfHnW9xUCWu5tdAexYPT_FZ5cTPV4hxKPwYALBg_SyBOb4H8suAjcyfqCAKp8BsvigmF036c5txejfqQDxiKxFQmpO0Zsjtd3YkAaL4Z9BuVCvqEcCyV6nagjaRqoHnYaYCjQv9hvuVXAbHgHP-BoEvukPp_ZAsA438biZ8sJCfK7Bx0EYBheD90fjZmC-r_IPqzJ8HqiTyOuL7N1h4ArTY7mOLmio5QLofkkumJ55ifHN6mmY0GufsLO47byukZOFJr2Zl7Qt68AiusA1fBeam7i8FDF5ghZECyQb4VSXWZgRQCR78aFGDUcMZM73qiVPp6TLcaC4SMUUbV6MIfAysWh4SRGSQnAfzkDpQWqdO8hVqNCenXzdZ0MCEGU-dx3b0y1wfR87UvJp9Eo47T-erWA1-b5brK6wZXe6feTrv-8-RhJewNZ1SAEmQjJit6dw-GkhDsQ_6qIATkI8cO3RzdkI1n1FtqsIu2k8YZlQqRCaNkgW2wAnz05VJrzn8FUpMXrjy9gtHRh2Ci0CyqJL7dZkbyes2_xDQv1YITlyjoaspheMESHpqcsov8SQFWIsLF951ADWbQkbVcCnQcLrTIpwhAiDw2mYuJmhtabBfujJtfuSQ9GSIqEY0MgqxdBHD6cJINzRIPNEHDPYTjgucCtphQfqfvN_OaS3groxRNMTCAIhzGvNBVndiBkdc"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/insights/vietnam-tax",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202611110101/show_ads_impl.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261118/r20190131/zrt_lookup.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-6597747524430001&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1795351075&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fvietnamlawyers.ai%2Finsights%2Fvietnam-tax&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU4LjAuODEyNy4zNiIsbnVsbCwwLG51bGwsIjY0IixbWyJDaHJvbWl1bSIsIjE1OC4wLjgxMjcuMzYiXSxbIk5vdC5BL0JyYW5kIiwiMjQuMC4wLjAiXSxbIkdvb2dsZSBDaHJvbWUiLCIxNTguMC44MTI3LjM2Il1dLDBd&dt=1795351074862&bpp=4&bdt=659&idt=178&shv=r20261118&mjsv=m202611110101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=4383122856240&frm=20&pv=2&u_tz=420&u_his=2&u_h=900&u_w=1440&u_ah=900&u_aw=1440&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=1440&bih=900&scr_x=0&scr_y=0&eid=95404664%2C42533294&oid=2&pvsid=7935201640839902&tmod=1608102326&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C1440%2C0%2C1440%2C900%2C1440%2C900&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&pgls=CAk.&ifi=1&uci=a!1&fsb=1&dtd=206",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261118&st=env&sjk=7935201640839902",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/mLS674hHVtur73iCXkyUCVM8preAJceFlf7bFz1J360.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261118&jk=7935201640839902&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?Og_LeQ",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261118&jk=7935201640839902&bg=!Tk2lTS_NAAbNhJMf7YQ7AEcBdsCQk8KPFGBcGwLUZrrhQyPF2q1fAppTBgl6oLuGAomWOoWMAbsQJcxoUcyzHJtuF7ITLY-ml0A-yOfWC918guhPb2w9iAIAAABYUgAAAANoAQd-ADbiFf5Ajgu8Y9QE9jCrGGMD0Rq_uxFbwxRZ0yqsk1P43l3HV_oAEbDUFmigAOBucuSpcmMZjduZAoieq4CgniAIb_wyydRl5QoMuWb5OLjgaTb_w47Qj0pf_eNYXoC0srTLqEUzA_sQOYI_PAcKBDnj-9ZhdCSseC-Uut_RZwRCjzQEvc2XA0jqdLEdTw7gnYhgKdwfXfMzShsXo3SnCM_SsIF0T1Zewp5PzsTqx7s6MKhSb3sth7YImG0OWfFrrXAKoQ7862wXexFa5dn4Ow_5N5_q3WvG1F6_p4Y6IRr3rBTJNhfHH-c3yubYEA7QKaLk1OyxEzhX7bu4C0YE3KqAEyHL_gqNLaxXVETcDJp35PmBLRM8bQpJUMDA-tWnJTDXfYmC8fHo0bIK21YvG56oYmtTQdpa8HppVfUoLzGPUfI106BnPCbZSw0vFJgnQp8UrAqr97CCodQek-oDBwLsRtRDgZ8Vrq06WWIpb2fZVXjsC5HgPmS1PyXQNNVUhpawSJEv-g-rCjJIqkNjrpxehYfIiBWoO9KIDRjL087RvD0GUMUmy2HAPAcVJMD3T-UeyB0MAplhpZ00UiJSG-o8BSl8sXD69nVAR-uSG-4bjcfA25OeLwhNs_dSj1oRK6MrLCjnB1esRnJjBauATILlHJQ_T7Pe2UTUYnAkYnGRajtVblcyFAzhnO7LlQ-svVr0R7qO9Hr7eWQjM5TkDk4OMXhDflwIhKQOycxvy2zs3WZjZ1S21yiDPO5BXdjdfwrSK1D9aIi3dLip32tr52h7imPPM6-ChH_qZ13SMK7W4kiRuXtmGIKp_wUsC4wMo9YBq4k7KkiW_NOyDtPJUO2V8PWfuoZF9HBOmTNvbe3jNOQRoYNPZsvH2GvTjmybP6atNuz0L-YbELSGvLicMJJfSJqePabKMFq7pMYZQIOUnuM"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/insights/vietnam-securities",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202611110101/show_ads_impl.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261118/r20190131/zrt_lookup.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-6597747524430001&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1795351077&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fvietnamlawyers.ai%2Finsights%2Fvietnam-securities&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU4LjAuODEyNy4zNiIsbnVsbCwwLG51bGwsIjY0IixbWyJDaHJvbWl1bSIsIjE1OC4wLjgxMjcuMzYiXSxbIk5vdC5BL0JyYW5kIiwiMjQuMC4wLjAiXSxbIkdvb2dsZSBDaHJvbWUiLCIxNTguMC44MTI3LjM2Il1dLDBd&dt=1795351077585&bpp=3&bdt=449&idt=121&shv=r20261118&mjsv=m202611110101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=8655461652574&frm=20&pv=2&u_tz=420&u_his=2&u_h=900&u_w=1440&u_ah=900&u_aw=1440&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=1440&bih=900&scr_x=0&scr_y=0&eid=95404669%2C95409873%2C95411484&oid=2&pvsid=5330424819761583&tmod=1791254505&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C1440%2C0%2C1440%2C900%2C1440%2C900&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&pgls=CAk.&ifi=1&uci=a!1&fsb=1&dtd=143",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261118&st=env&sjk=5330424819761583",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/mLS674hHVtur73iCXkyUCVM8preAJceFlf7bFz1J360.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261118&jk=5330424819761583&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?VcxasQ",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261118&jk=5330424819761583&bg=!bW6lbgzNAAbNhJMf7YQ7AEcBdsCQkwlm4P6LRKJyBgK0cW0YBe2lqrN4F_SURTbJLvS6Za4Kwc27tm_QtfceOeaCBLmNB0CqfUexOF7oBywHIznDf9OLgwIAAABqUgAAAAJoAQd-ADYeXVXrD_IznNco8HKsMmhN7UfU0U1T5k9SRSFsnbx6zaDekkYx5cITmPcWazQT9CG4NVxB5LSZApPpIUgFeWsPnDa04LynaecMDz7G76noZyg_BTWlFFb0nb_8KbUImgI0COIv9Lk7SV0YUYkckG4SfHUEqNGh7RVSplkRsHNMnWmWBGEbAk70MHZRWALaPaGq-kB5lh6jBD6Ob65JvXv9FKA9xmKJRj7d35OesDkTJSHKMdIJdJiaEIijG8BFTNnC0PnMphyJIH6T-v7qkB4N_TUCuEsgGmy_M3o63BapxIs-FY0XmMvl6VqOF8t6WJ9rrRHQ_nZKXA86A1KrPkpOF5sg0Ma7PbW2Ih5tkkzeLMjL7IBfAWv0fzaCjXvKjelW8HpVwfolz5GfA7hOZ4APKy6YwEqbFlVqukARUx6KmU3JBruEbOwUHPZl3OZbdgpxZdATT1NaGvuXIRim4uzcxD70Fa9UHUKXGYbWtwM-lVVfSO8jRuN-PPaoOc701rzBXOkYhqwd2-CzY9vgujrzk-EUQ9tufQ9OSER-xEzMxtpzcZPV3kT5B5PAipPJragiaMwWbmQ2NOH-2afic9Cm5qZoDjkLbPso3oMkzMUG_O43DqxX_GeexGSyNqkQKo37gS9v80fAbzH8LBL-fCaFYad8nlb2n0MQgevKq6Bf4lIkXJ-rYlacRkcIEt9K5tDMjoHEwii-KbgmCvnzZ7hFSp3Dy9ruwRZaIrabexe66l1bs86P-oPfTRahM5U41NOK9hW5tWHCFILnhBITGSbaPdnhc_KFV36qDPCbRFjHiELwrZEVy6biR9AcphKO3G_bsDrhm4LTsCB4NqKG5dGSrb7tprdI33ZYLTlcsFVL_GtqwqJZ8Wp09nAWKMZdsy_pKr0TsUc48x6xFwWzlxcbhdTXJmYmSLxS44qJ1qxnBYXKgLl-jbTVDLJoaA"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/goc-nhin",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202611110101/show_ads_impl.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261118/r20190131/zrt_lookup.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-6597747524430001&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1795351080&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fvietnamlawyers.ai%2Fvi%2Fgoc-nhin&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU4LjAuODEyNy4zNiIsbnVsbCwwLG51bGwsIjY0IixbWyJDaHJvbWl1bSIsIjE1OC4wLjgxMjcuMzYiXSxbIk5vdC5BL0JyYW5kIiwiMjQuMC4wLjAiXSxbIkdvb2dsZSBDaHJvbWUiLCIxNTguMC44MTI3LjM2Il1dLDBd&dt=1795351079926&bpp=4&bdt=232&idt=119&shv=r20261118&mjsv=m202611110101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=4837369853334&frm=20&pv=2&u_tz=420&u_his=2&u_h=900&u_w=1440&u_ah=900&u_aw=1440&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=1440&bih=900&scr_x=0&scr_y=0&eid=95404669%2C95409689%2C95410045%2C122882242&oid=2&pvsid=4782547783825528&tmod=1757161498&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C1440%2C0%2C1440%2C900%2C1440%2C900&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&pgls=CAk.&ifi=1&uci=a!1&fsb=1&dtd=142",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261118&st=env&sjk=4782547783825528",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/mLS674hHVtur73iCXkyUCVM8preAJceFlf7bFz1J360.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261118&jk=4782547783825528&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?zhrDnA",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261118&jk=4782547783825528&bg=!IiGlIUPNAAbNhJMf7YQ7AEcBdsCQk_iHQWIcg9sPjvoHbBQmaEcexSg_vy6zzTbc1zGWDt2L0HTNjhvBoR2HWWPqQbHoxdE9Z6xa68xj4pk22vn2InE4gwIAAABkUgAAAARoAQd-ADZq6GMAze3W4YgxLBse47ZyrpfcJGrGjP2RqZ5C94WFO2FK1byJ3XGtuw69J-12AxTxQTN39myZAoTUZ_zb56iMZ9BKEr2J_pjUTfzYsd3LORKNSfXAui0flqf-_Z2RBUDMbh9NPRJyipRFDSUsiCOLzYaJ8UDuprlAZXwVv9Wu2G6GcRmYsxtWwLpQKwAURjaIQAdQR8s297WdHUJRjRHUgIn5tfMsyYkeF2hKRtDvsLu-7RZlGKEGmzqnv0jmMC44SDz-9yLfqUOLkJo3TJ2U3YflkMP9aG3UWo-qXDi2tEaDZuOZOxLjbEh9KqjuCEclAafepXsHijeLFkk7fIbX_6RDqiRlSsxVQYKeKM_Z7fTjxtX8-l2k8tAbrcpS7-2WSab6qh9feYEc49fy_bR5NuVE4hC9GhoYToDBtc6xrImozTuTM5ahBRgYX2GXcXtUNHvS7aYpoBYqq6lS2THTdiy4C14PKCn47aBKTKMFfsQnCQxbb4KDdDhXwQaYY7bmhIQ5ywwXg4gIFlWt9lneww962doNxniTh8676mPLdWBSJCvq7yfXCuvtPwUAifGHZSBH_N60n-a4dq0BbUtwJBlPVRDpH1NqnEJzNlUj-LzvsFq3MdI7dOC5cfAt52AXyj5zNEvyL3mfHXHvLdgaahkL9CRQM8tFOwUHAxp2CmSFH7wQXY32dNQZoVIMJd3MMWznTwkEHtZ1XgQjqnKh9gAdtzgWd8wIhD576PMIkGNItzZBcRWnFgLvSqmH5GiJ03WTLOtDsBGw8iHjyA7BH61rBFEYDDt3qLueKuABvu_t8H5QboxqMfsSj_BhCzMbR9VfnurzoEhpf0Pa66TUa99xZv0K2Alk3APHn7thqv9kuLgL31BToU3C_-GLyahh-Gw6hl2Z4CzImzFY10XrtW6UTnp2wPynveRt_Q"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/thi-thuc-lao-dong-trung-quoc",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202611110101/show_ads_impl.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261118/r20190131/zrt_lookup.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-6597747524430001&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1795351082&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fvietnamlawyers.ai%2Fvi%2Fthi-thuc-lao-dong-trung-quoc&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU4LjAuODEyNy4zNiIsbnVsbCwwLG51bGwsIjY0IixbWyJDaHJvbWl1bSIsIjE1OC4wLjgxMjcuMzYiXSxbIk5vdC5BL0JyYW5kIiwiMjQuMC4wLjAiXSxbIkdvb2dsZSBDaHJvbWUiLCIxNTguMC44MTI3LjM2Il1dLDBd&dt=1795351082098&bpp=4&bdt=256&idt=122&shv=r20261118&mjsv=m202611110101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=1884040825070&frm=20&pv=2&u_tz=420&u_his=2&u_h=900&u_w=1440&u_ah=900&u_aw=1440&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=1440&bih=900&scr_x=0&scr_y=0&eid=95404663%2C95408434%2C95409873%2C122882243%2C95410875&oid=2&pvsid=8680916569220139&tmod=677090397&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C1440%2C0%2C1440%2C900%2C1440%2C900&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&pgls=CAk.&ifi=1&uci=a!1&fsb=1&dtd=148",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261118&st=env&sjk=8680916569220139",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261118&jk=8680916569220139&rc=",
+        "https://pagead2.googlesyndication.com/bg/mLS674hHVtur73iCXkyUCVM8preAJceFlf7bFz1J360.js",
+        "https://ep2.adtrafficquality.google/generate_204?fPL56w",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261118&jk=8680916569220139&bg=!BQalBmTNAAbNhJMf7YQ7AEcBdsCQk979vxmNS9ClB_A265ANz69HMIORgojcbjpMlPqYK8E7LsmV0ZR0f0xgh6-W9ZQcehjjlKJCN0TiL_FBTn6jLxgS3wIAAABWUgAAAANoAQd-ADat655rNF_XQ3rzfSqW4aSA0BhjdbZh86aqtz42WNuD117qxjlkhY58DWAoZ9222z6ePbCg336ZAo4Xbrhvq1xlcoonZYGv4phlsWSRk3Pb2lCRz2GBI50UPe6I8EVbtMk2LHZ-HpDxAFz75SFlcA4MeDCHV8K836Z9kJaU_G-iHiHIMJ_WIZhOhOFzCdI0qnEeMvHeWIVTgsLFLSUIwr_FJmEngUQtKXlUxvLVQC4jnF6osya-wrgB23YzxtGD9xm_MHUfEKx6Z_smbst1DcXMJCqfOhLRhP4bxMOOrQv9jWObkbvrWYgYkUa3fsIK0Q-kZ0zS3Uj5cSUf6vChpq45MtXN2lNmPaqODovIcZxjX_vZMqHriAm4AUp8tGBo7t-Zy1Zn5zao-9DaRXCYjEfPg7vaBx_aQjyfy0dAPcJKEjsAOr_QkeY37nCqodOq7s5pbXvBy6Z7nlX3YzPr3pZi6SmWvNLAvFEhUrHMLHhJqiGP7yCFL_iPPDVWT5xtc0jnv5ATh38Qc8JnNU4oRK2vG5Q0zhwRmIBU39OfrqBvARstJU-CVYocw7sMxtoQQkp4UeDhVxXnlC5i9AjJD4dWnoyUnUH-jOs5doc7JQLCKNj8IaU2SpKp7eHKYpysoKbNPNdcChK8rQwFSICqA9be-Eo8tYLxNWy4O9-nkJleM2uZqCQY8_yfTEm4JOtWTyihBdwLfI-5D7hDNR_y8QxkNSE2ex7s8Ef9Nh4bEKU8xu87bH0M7J8RHgnOoAJB4XY5Nmfli3bYfIJ8ngztMktSbe-za0xuWiXuYrs4OfjwgwnMphpflu8PdgH47cYZz3PLxHUc-9sa9XJFd41PYStSbNZ-iXhI3W0Y-_CgdRGM4_tQXEqG2FFmYrrtf7fdIfobQs_-_e2LrY2sQtMhaFKrOy55-ISE5vWk7IEVTnJO2mB0GmDDsks"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/thi-thuc-lao-dong-trung-quoc/giay-to-va-lo-trinh",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202611110101/show_ads_impl.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261118/r20190131/zrt_lookup.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-6597747524430001&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1795351084&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fvietnamlawyers.ai%2Fvi%2Fthi-thuc-lao-dong-trung-quoc%2Fgiay-to-va-lo-trinh&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU4LjAuODEyNy4zNiIsbnVsbCwwLG51bGwsIjY0IixbWyJDaHJvbWl1bSIsIjE1OC4wLjgxMjcuMzYiXSxbIk5vdC5BL0JyYW5kIiwiMjQuMC4wLjAiXSxbIkdvb2dsZSBDaHJvbWUiLCIxNTguMC44MTI3LjM2Il1dLDBd&dt=1795351084272&bpp=4&bdt=252&idt=119&shv=r20261118&mjsv=m202611110101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=2678855598557&frm=20&pv=2&u_tz=420&u_his=2&u_h=900&u_w=1440&u_ah=900&u_aw=1440&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=1440&bih=900&scr_x=0&scr_y=0&eid=95404664%2C95408436%2C95409937%2C122882244%2C95411486&oid=2&pvsid=4258434766975161&tmod=739809202&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C1440%2C0%2C1440%2C900%2C1440%2C900&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&pgls=CAk.&ifi=1&uci=a!1&fsb=1&dtd=141",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261118&st=env&sjk=4258434766975161",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/bg/mLS674hHVtur73iCXkyUCVM8preAJceFlf7bFz1J360.js",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261118&jk=4258434766975161&rc=",
+        "https://ep2.adtrafficquality.google/generate_204?1zexLQ",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261118&jk=4258434766975161&bg=!JSalJkTNAAbNhJMf7YQ7AEcBdsCQk3yBzGDLIHAMQj5kPawLrkfYSQzX8sGn6APbf0RyXnqa-bFFs4rJCWsfRaFgwPHfQorczHL10U5Qg94Xg71ulDYmnQIAAAB2UgAAAANoAQd-ADbNwpAc7BFIH_V91ty8ccajfhsyvvjSJhkICJGAZv6aX3LUqavbD5ZftpcH1hIoqChJ7A62eLSZApar8ZkTOdU4F2XfPCXN91zXTEejQWytHH8kYbskYF8lze0lGSadl8YtaElgQyR6V5m_DjkguWoKdcch4JF4AH3PUl_PolTOOv6scWVZTgZQDhZpN-XIg1rAp_7FNvrbL--g5mz0S__FqTY6Dh7b1AmXgWqGzf8spsP_1neOLTMZ6_jfH7bI1tv-tV5hcw_sgWzToPvtCR9OmYlhRg3PyFYYia38O_4N9sVATYgeI1q-rfHO_oloTtSFhXrg9kBoKQkVed0VQ4jgGJjkoQBZQc0bBCeBwYe0ypIrTEp4tMbLxXYHaQ4MYrjdzgrkGeWlnMlCSnHBEogJT9cuDe-emw962SC-7Nlhly_SQU1dKasqGpH6DQDEOZGH5lVaGh_KWeQfeeVGOMS2_Cpv6-bzO0uW_foVmOPpGNNt_WRx0kb2NzcNl9tAzFxfRDR-5xV2Pz94c4zay6vVjU2GbfADnRDK05UxLgqmXWbTCisLoDKKmouKKIH-BjLXpOgAUzP2Ys7IPUD446fTAAseU4CScJzrbZ2egyBhKGDXzfKBAqM39XwB6apseD4aJVTJcv8nzPgdDA22kROZWB6_Ps7qRQm-7v1OxUCmcRaCZurm2yyGTVakYEoaHzB6_RgBg9R1djWY2jWv5wVfXSEx1QeX6k9fBUHwtlsjdUmAUMhNAlxX5vOMdjJoi79WZPcAB7HXG55_U1IEmoUvkznDx55ZXdTvhsWoOP-7SJwvRyxx2eACjOu92W15MrO1u5ejJCJid3gd4s_Y64KOTuBiClS7q497iOGcUbO4RebK576dxa96s91dPak11jMvGDhOKln7JbuLe3HnICepmsJduHdKfudDtGyWxCFttlR5DqVY-Mf8DnMUW_l6ZQ"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/thi-thuc-lao-dong-trung-quoc/quy-trinh-va-ho-so",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202611110101/show_ads_impl.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261118/r20190131/zrt_lookup.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-6597747524430001&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1795351086&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fvietnamlawyers.ai%2Fvi%2Fthi-thuc-lao-dong-trung-quoc%2Fquy-trinh-va-ho-so&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU4LjAuODEyNy4zNiIsbnVsbCwwLG51bGwsIjY0IixbWyJDaHJvbWl1bSIsIjE1OC4wLjgxMjcuMzYiXSxbIk5vdC5BL0JyYW5kIiwiMjQuMC4wLjAiXSxbIkdvb2dsZSBDaHJvbWUiLCIxNTguMC44MTI3LjM2Il1dLDBd&dt=1795351086804&bpp=4&bdt=251&idt=119&shv=r20261118&mjsv=m202611110101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=3916352266396&frm=20&pv=2&u_tz=420&u_his=2&u_h=900&u_w=1440&u_ah=900&u_aw=1440&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=1440&bih=900&scr_x=0&scr_y=0&eid=95404664%2C95410045%2C122881368&oid=2&pvsid=4926786248139299&tmod=1038208629&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C1440%2C0%2C1440%2C900%2C1440%2C900&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&pgls=CAk.&ifi=1&uci=a!1&fsb=1&dtd=149",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261118&st=env&sjk=4926786248139299",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261118&jk=4926786248139299&rc=",
+        "https://pagead2.googlesyndication.com/bg/mLS674hHVtur73iCXkyUCVM8preAJceFlf7bFz1J360.js",
+        "https://ep2.adtrafficquality.google/generate_204?TPJaBQ",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261118&jk=4926786248139299&bg=!gYKlguDNAAbNhJMf7YQ7AEcBdsCQk0gtNvSc50JXqiQzAOiAOXtzLGY7Hk9U4QoqSlmDGnQTG3_UonuM7PvJt9JhkVcaFQuhScN0s4ZfKuB9IUBE6sRT0wIAAABZUgAAAANoAQd-ADZN-uLptyDD4LKdaRrsKRp7I4EaBt3TdhDuqe-3e4BzKIbvbhebG_FJVnBWmJSf3HF9ApEl4r2ZAozZPCq7X3KqTGClDPDM5rztq2yIPhdEwCoadIl7fNTCkrtJHP4teL8QjOhlQOYXYvriJgfs5wEHWgLB0K7WPcFONqRUsmeRlM2wRPa5oXsWPuXOL17PKcmEcRYfSMdblAljttvcosteTUVoWHq9gehEX_OaVxkq7xFhD3aNYhJtkKz5rHjsncnoal2SXTDYBT-lnc4AIQswP7664cmeAQKo6sg-b2bqwXngtVVZndA9SQJnvQSc3JjzdMuJeMQzFfAB5vOIIJtA8pc1FYj-vP5lzkoVcS5lPJce4WCJ-oFzp1aOgw_V1vPtkJgHU3wWkb765-xY2xjHBeJ3dLBKF9K-ooJ72VM_5RJ_9RroB8xMr5ZuvgNaDasnIe-0MG-q1Hmv2X4Ur32WI50XkjJNqTchg7Lybz96ykbR6J8FVBoE_feRdMNn1b9KfsA-ZWIqyrC2mJHk38zywGcDrQmFNRacpWMKQfZDK4sQzlPa4mJEIHhHJ2QD7a5PPyRRIT3P9d7BPW8X84KiGZ2Hzhv9XNSrmg51qw0V_TSHqxSYjFlO2lVhPQFac4X5HkuZ_cYgmVsa-cTENwuCKnbjg9EELmyWeno_VoFErevVUMl3RYF7WAJgTQBdrZJovcf5A-7Fj4tZUAWfPcITJNapXrQS3AvvHktARp_3_Mhvtf4T6273nOnWFY88GITIz2Tm9mlP43WXk7-ZW_UDlTJW50UiLjeBGy_ObV4NeBo9BfEYjVP_phWKbAx00F_mmdlQxjlL5rZO0qFKE4Gc97HCqcKK1b2aZJrM7AqYDKr7Q6b1HT-r_ywCHZac2KYNan0_rJ01Z8xuCEg7FR57MW4GpdRJBHaJbi0ZxHPhSRYQ539v"
+      ]
+    },
+    {
+      "site": "plural",
+      "route": "/vi/thi-thuc-lao-dong-trung-quoc/doi-chieu-va-hieu-dinh",
+      "status": 200,
+      "errors": [],
+      "bad": [],
+      "layouts": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320
+        }
+      ],
+      "violations": [],
+      "thirdParty": [
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6597747524430001",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202611110101/show_ads_impl.js",
+        "https://googleads.g.doubleclick.net/pagead/html/r20261118/r20190131/zrt_lookup.html",
+        "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-6597747524430001&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1795351089&plat=3%3A16%2C4%3A16%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fvietnamlawyers.ai%2Fvi%2Fthi-thuc-lao-dong-trung-quoc%2Fdoi-chieu-va-hieu-dinh&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTU4LjAuODEyNy4zNiIsbnVsbCwwLG51bGwsIjY0IixbWyJDaHJvbWl1bSIsIjE1OC4wLjgxMjcuMzYiXSxbIk5vdC5BL0JyYW5kIiwiMjQuMC4wLjAiXSxbIkdvb2dsZSBDaHJvbWUiLCIxNTguMC44MTI3LjM2Il1dLDBd&dt=1795351089134&bpp=3&bdt=233&idt=124&shv=r20261118&mjsv=m202611110101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=6652480454608&frm=20&pv=2&u_tz=420&u_his=2&u_h=900&u_w=1440&u_ah=900&u_aw=1440&u_cd=24&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=1440&bih=900&scr_x=0&scr_y=0&eid=95408439%2C122882244%2C42533294%2C95410875&oid=2&pvsid=6524117977340122&tmod=1440810858&uas=0&nvt=1&fsapi=1&fc=1920&brdim=10%2C10%2C10%2C10%2C1440%2C0%2C1440%2C900%2C1440%2C900&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&ifi=1&uci=a!1&fsb=1&dtd=150",
+        "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261118&st=env&sjk=6524117977340122",
+        "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+        "https://www.google.com/recaptcha/api2/aframe",
+        "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gda_r20261118&jk=6524117977340122&rc=",
+        "https://pagead2.googlesyndication.com/bg/mLS674hHVtur73iCXkyUCVM8preAJceFlf7bFz1J360.js",
+        "https://ep2.adtrafficquality.google/generate_204?iEpQBw",
+        "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gda_r20261118&jk=6524117977340122&bg=!NzSlNFbNAAbNhJMf7YQ7AEcBdsCQk7xSyBtji3FsMk58nWan0VMd5a55EdixTAvdCUkpN_Dwszx7XdLyX3jXUJSAjoiYvIsVCECgiOvsITLL8Kf6x-mY5AIAAABfUgAAAAJoAQd-ADZDVHCEgWpi6ektZyq9SKJtKw1gWLNaRtT-kooObuMlb2NW5szYBJLzSQRn9LwgT-MMl176E7IKAIhYWmUfBtQkEJ8pnQ9XyoO_pCyTK6wqw1gxQeaI2yhy9-uaLUTFScm0lmo7s4qyGXbt3rU_DddjUbP7QJsgwnwTTEpxcygUh02Vx8JEck5Io-C7GkAH7ll3XEm-fFxjoZaKNgUn276GE9ILxMXoaVw4O3_7wwrh07-mt4iXgT9FT7pxZeV-604AmQKJqHzfQlDLeywrJE25A2ntwJ0zrj7EIqBrrb3Wy5bvbpar6olDTBfR-xwTSpVWBHdHjE3P0d4fjfxoEnMrt5iZz5llhBCqKjW5s-V9wh1jjCKuDTude9tqmufOnS5ALZhlaM1vo1w1kuOfiACfEpFBDNPscbFCB8ExoaTt22W5yqucfNeyCuTP3CgpoLDt3FDw1m3h4y74RTscIoUaYp8sP-tSDzxHuNOlAjhRBE252QKKLNVryws7up1xEViMWU9mfWmsVoUmmddGi5r08gvns61Hg5o5gjvgrgMIlKWdguePXnTe_1jAwv2fiXG31VjGcai8IR8IPCvbjt-_7bRj6B8I2LrVV0CtazNW4n8mHozKFdmDpdorEyKoCnFtA30EC4zdwh1jGE0vcB5PoQjGScus8DWBJt89ogLZ8Esmb7y6VtmOAzdaWgV2KAm18R5NoI4g6vPu_FvCNIr6uBw4w3WGansVcDlCRADZgsKmbw7FhQn_n7SR-L-sHC-l6FwimIfC214pgzeZ1a_GBzqUSRIx0ZEA0IBIlw8SAi5sKAc7qinmGrxRSVe2lbcqfPkbzzKeKl_NludWzxTSPghFLk2QxP5ZLW3vT0h0eIhCle9-1ci2TdDzqC5hPQBOHfdcSO_xmXkz-p5mn8C-ylUYwgHjJaZuLHpjwqNrqhwSntx2L222tUMXZzbg53FR5dzZqqwta_ZXufrZXyTSK91pAFxfbkFsnUvBDb1D6FgUpVOg9pl388HmRLc_yNOCQ1NesBPnJfW3oycRxjndrd4buBJIwTidtBm8k1ExrekcKajSCtby0U9NPvA0VvnJ9TRJaSujxxiDpBcBYzsUhZ-xZdTmYw9PWnhKeg"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "site": "plural",
+      "filterPass": true
+    },
+    {
+      "site": "plural",
+      "nojsRoute": "/insights/vietnam-tax",
+      "h1": 1,
+      "links": 44,
+      "tables": 0
+    },
+    {
+      "site": "plural",
+      "nojsRoute": "/vi/thi-thuc-lao-dong-trung-quoc/quy-trinh-va-ho-so",
+      "h1": 1,
+      "links": 19,
+      "tables": 3
+    },
+    {
+      "site": "plural",
+      "nojsRoute": "/vi",
+      "h1": 1,
+      "links": 16,
+      "tables": 0
+    }
+  ],
+  "passed": true
+}

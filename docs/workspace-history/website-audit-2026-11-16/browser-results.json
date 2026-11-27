@@ -1,0 +1,2132 @@
+[
+  {
+    "route": "/",
+    "status": 200,
+    "errors": [],
+    "bad": [],
+    "accessibility": {
+      "version": "4.11.0",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "url": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "article:nth-child(1) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.38 (foreground color: #c99245, background color: #f3efe7, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1",
+              "html": "<span>0<!-- -->1</span>"
+            },
+            {
+              "target": [
+                "article:nth-child(2) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.38 (foreground color: #c99245, background color: #f3efe7, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1",
+              "html": "<span>0<!-- -->2</span>"
+            },
+            {
+              "target": [
+                "article:nth-child(3) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.38 (foreground color: #c99245, background color: #f3efe7, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1",
+              "html": "<span>0<!-- -->3</span>"
+            },
+            {
+              "target": [
+                "article:nth-child(4) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.38 (foreground color: #c99245, background color: #f3efe7, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1",
+              "html": "<span>0<!-- -->4</span>"
+            },
+            {
+              "target": [
+                ".stage-row:nth-child(1) > .stage-row__number"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.61 (foreground color: #c99245, background color: #fbfaf7, font size: 21.0pt (28px), font weight: normal). Expected contrast ratio of 3:1",
+              "html": "<div class=\"stage-row__number\">01</div>"
+            },
+            {
+              "target": [
+                ".stage-row:nth-child(2) > .stage-row__number"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.61 (foreground color: #c99245, background color: #fbfaf7, font size: 21.0pt (28px), font weight: normal). Expected contrast ratio of 3:1",
+              "html": "<div class=\"stage-row__number\">02</div>"
+            },
+            {
+              "target": [
+                ".stage-row:nth-child(3) > .stage-row__number"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.61 (foreground color: #c99245, background color: #fbfaf7, font size: 21.0pt (28px), font weight: normal). Expected contrast ratio of 3:1",
+              "html": "<div class=\"stage-row__number\">03</div>"
+            },
+            {
+              "target": [
+                ".stage-row:nth-child(4) > .stage-row__number"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.61 (foreground color: #c99245, background color: #fbfaf7, font size: 21.0pt (28px), font weight: normal). Expected contrast ratio of 3:1",
+              "html": "<div class=\"stage-row__number\">04</div>"
+            },
+            {
+              "target": [
+                ".stage-row:nth-child(5) > .stage-row__number"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.61 (foreground color: #c99245, background color: #fbfaf7, font size: 21.0pt (28px), font weight: normal). Expected contrast ratio of 3:1",
+              "html": "<div class=\"stage-row__number\">05</div>"
+            },
+            {
+              "target": [
+                ".stage-row:nth-child(6) > .stage-row__number"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.61 (foreground color: #c99245, background color: #fbfaf7, font size: 21.0pt (28px), font weight: normal). Expected contrast ratio of 3:1",
+              "html": "<div class=\"stage-row__number\">06</div>"
+            },
+            {
+              "target": [
+                ".stage-row:nth-child(7) > .stage-row__number"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.61 (foreground color: #c99245, background color: #fbfaf7, font size: 21.0pt (28px), font weight: normal). Expected contrast ratio of 3:1",
+              "html": "<div class=\"stage-row__number\">07</div>"
+            },
+            {
+              "target": [
+                ".insight-card--featured > .card-tag"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.31 (foreground color: #ecd8b8, background color: #0f6f68, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1",
+              "html": "<p class=\"card-tag\">管理层决策</p>"
+            },
+            {
+              "target": [
+                ".insight-card--featured > p:nth-child(3)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.95 (foreground color: #bcd7d5, background color: #0f6f68, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<p>先确定商业目标、准入、地点、控制、资金、团队与退出，再决定公司如何设立。</p>"
+            },
+            {
+              "target": [
+                "div:nth-child(1) > .eyebrow--light.eyebrow"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.31 (foreground color: #ecd8b8, background color: #0f6f68, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1",
+              "html": "<p class=\"eyebrow eyebrow--light\">START WITH THE DECISION, NOT THE FORM</p>"
+            },
+            {
+              "target": [
+                ".cta-band__inner > div:nth-child(2) > p"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #cadfde, background color: #0f6f68, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<p>告诉我们企业所处阶段、商业目标与关键时间节点。首次联系请勿提交机密信息或附件。</p>"
+            },
+            {
+              "target": [
+                ".footer-bottom > p:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.03 (foreground color: #707884, background color: #08172b, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<p>© 2026 <!-- -->越南和义观达律师事务所</p>"
+            },
+            {
+              "target": [
+                ".footer-bottom > p:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.03 (foreground color: #707884, background color: #08172b, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<p>本网站内容仅供一般信息参考，不构成针对具体事项的法律、税务或投资意见。正式服务须经利益冲突审查、范围确认与书面委托。</p>"
+            }
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "url": "https://dequeuniversity.com/rules/axe/4.11/region?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                ".legal-strip"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+              "html": "<div class=\"legal-strip\"><div class=\"container legal-strip__inner\"><span>Công ty Luật TNHH Hòa Nghĩa Quan Đạt Việt Nam</span><span class=\"legal-strip__meta\">HANOI · VIETNAM</span></div></div>"
+            }
+          ]
+        },
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "url": "https://dequeuniversity.com/rules/axe/4.11/target-size?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "a[title=\"中文\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (10.8px by 17.5px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 16.4px instead of at least 24px.",
+              "html": "<a href=\"/\" title=\"中文\">中</a>"
+            },
+            {
+              "target": [
+                "a[title=\"Tiếng Việt\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (11.5px by 17.5px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 16.4px instead of at least 24px.",
+              "html": "<a href=\"/vi\" title=\"Tiếng Việt\">VI</a>"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 15
+        }
+      ]
+    },
+    "metrics": {
+      "lang": "zh-CN",
+      "nav": [
+        {
+          "ttfb": 1502.0999999996275,
+          "dom": 1798.5,
+          "load": 1798.7999999998137,
+          "transfer": 10295,
+          "decoded": 41582
+        }
+      ],
+      "lcp": [
+        {
+          "time": 1888,
+          "size": 99687,
+          "tag": "H2",
+          "text": "真正的在地能力，必须同时经得起四种检验。",
+          "url": ""
+        }
+      ],
+      "shifts": [],
+      "resources": [
+        {
+          "url": "https://vietnamlawyers.ai/images/chen-jinlin-portrait.webp",
+          "bytes": 71676,
+          "decoded": 71376,
+          "duration": 120.40000000037253
+        },
+        {
+          "url": "https://vietnamlawyers.ai/images/enterprise-exchange-hanoi.webp",
+          "bytes": 163450,
+          "decoded": 163150,
+          "duration": 171.3999999994412
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/index-Deejp_HX.css",
+          "bytes": 8928,
+          "decoded": 33793,
+          "duration": 64.40000000037253
+        },
+        {
+          "url": "https://vietnamlawyers.ai/images/regional-network-abnr.webp",
+          "bytes": 120238,
+          "decoded": 119938,
+          "duration": 160.29999999981374
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/layout-segment-context-fglUerUK.js",
+          "bytes": 516,
+          "decoded": 288,
+          "duration": 80
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-S-ySWqyJ.js",
+          "bytes": 731,
+          "decoded": 694,
+          "duration": 81.70000000018626
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/index-UYMv_MHM.js",
+          "bytes": 26181,
+          "decoded": 82606,
+          "duration": 103.8999999994412
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/SiteHeader-C7U2ZGK2.js",
+          "bytes": 1319,
+          "decoded": 2308,
+          "duration": 78
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/framework-CXnKph_e.js",
+          "bytes": 61051,
+          "decoded": 189805,
+          "duration": 146.90000000037253
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/link-CMUQOr-_.js",
+          "bytes": 4198,
+          "decoded": 9615,
+          "duration": 68.59999999962747
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/site-BQTVNj7h.js",
+          "bytes": 2437,
+          "decoded": 4636,
+          "duration": 79.5
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/SiteFooter-CynlS1qE.js",
+          "bytes": 1746,
+          "decoded": 2431,
+          "duration": 59.40000000037253
+        },
+        {
+          "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "bytes": 0,
+          "decoded": 0,
+          "duration": 167
+        },
+        {
+          "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+          "bytes": 300,
+          "decoded": 0,
+          "duration": 41.200000000186265
+        },
+        {
+          "url": "https://vietnamlawyers.ai/favicon.png",
+          "bytes": 1633,
+          "decoded": 1333,
+          "duration": 50
+        },
+        {
+          "url": "https://vietnamlawyers.ai/favicon.png",
+          "bytes": 300,
+          "decoded": 1333,
+          "duration": 46.799999999813735
+        },
+        {
+          "url": "https://vietnamlawyers.ai/.rsc?_rsc=KsQaSH2L7Z4e6Q5N",
+          "bytes": 6797,
+          "decoded": 20966,
+          "duration": 56.700000000186265
+        },
+        {
+          "url": "https://vietnamlawyers.ai/about.rsc?_rsc=KsQaSH2L7Z4e6Q5N",
+          "bytes": 4949,
+          "decoded": 12324,
+          "duration": 62.09999999962747
+        },
+        {
+          "url": "https://vietnamlawyers.ai/services.rsc?_rsc=KsQaSH2L7Z4e6Q5N",
+          "bytes": 4427,
+          "decoded": 12133,
+          "duration": 118.90000000037253
+        },
+        {
+          "url": "https://vietnamlawyers.ai/team.rsc?_rsc=KsQaSH2L7Z4e6Q5N",
+          "bytes": 4154,
+          "decoded": 9982,
+          "duration": 100.59999999962747
+        },
+        {
+          "url": "https://vietnamlawyers.ai/insights.rsc?_rsc=KsQaSH2L7Z4e6Q5N",
+          "bytes": 3534,
+          "decoded": 9154,
+          "duration": 67.5
+        },
+        {
+          "url": "https://vietnamlawyers.ai/contact.rsc?_rsc=KsQaSH2L7Z4e6Q5N",
+          "bytes": 2947,
+          "decoded": 7002,
+          "duration": 93.70000000018626
+        },
+        {
+          "url": "https://vietnamlawyers.ai/vi.rsc?_rsc=KsQaSH2L7Z4e6Q5N",
+          "bytes": 3674,
+          "decoded": 8702,
+          "duration": 74.80000000074506
+        },
+        {
+          "url": "https://vietnamlawyers.ai/services/international-guarantees.rsc?_rsc=KsQaSH2L7Z4e6Q5N",
+          "bytes": 4409,
+          "decoded": 11942,
+          "duration": 80.80000000074506
+        }
+      ],
+      "images": [
+        {
+          "src": "https://vietnamlawyers.ai/images/chen-jinlin-portrait.webp",
+          "natural": [
+            720,
+            720
+          ],
+          "rendered": [
+            373,
+            373
+          ],
+          "top": 3397.25,
+          "loading": "auto",
+          "priority": "auto",
+          "ratio": "1 / 1"
+        },
+        {
+          "src": "https://vietnamlawyers.ai/images/enterprise-exchange-hanoi.webp",
+          "natural": [
+            1800,
+            1350
+          ],
+          "rendered": [
+            685,
+            473
+          ],
+          "top": 5121.140625,
+          "loading": "auto",
+          "priority": "auto",
+          "ratio": "1.45 / 1"
+        },
+        {
+          "src": "https://vietnamlawyers.ai/images/regional-network-abnr.webp",
+          "natural": [
+            1280,
+            960
+          ],
+          "rendered": [
+            473,
+            354
+          ],
+          "top": 5121.140625,
+          "loading": "auto",
+          "priority": "auto",
+          "ratio": "4 / 3"
+        }
+      ],
+      "languageLinks": [
+        {
+          "text": "中",
+          "href": "/"
+        },
+        {
+          "text": "VI",
+          "href": "/vi"
+        },
+        {
+          "text": "中文",
+          "href": "/"
+        },
+        {
+          "text": "Tiếng Việt",
+          "href": "/vi"
+        }
+      ],
+      "og": [
+        {
+          "property": "og:title",
+          "content": "越南和义观达律师事务所｜企业家的越南拓展顾问"
+        },
+        {
+          "property": "og:description",
+          "content": "越南和义观达律师事务所是企业家的越南拓展顾问，立足河内，为中国企业及国际客户连接投资、交易、治理、经营与本地执行资源。"
+        },
+        {
+          "property": "og:url",
+          "content": "https://vietnamlawyers.ai"
+        },
+        {
+          "property": "og:site_name",
+          "content": "越南和义观达律师事务所"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "property": "og:locale",
+          "content": "zh_CN"
+        },
+        {
+          "property": "og:image",
+          "content": "https://vietnamlawyers.ai/og.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1734"
+        },
+        {
+          "property": "og:image:height",
+          "content": "907"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "越南和义观达律师事务所社交分享卡"
+        }
+      ]
+    },
+    "layouts": [
+      {
+        "width": 1440,
+        "scrollWidth": 1671,
+        "overflow": []
+      },
+      {
+        "width": 768,
+        "scrollWidth": 1021,
+        "overflow": []
+      },
+      {
+        "width": 390,
+        "scrollWidth": 591,
+        "overflow": []
+      },
+      {
+        "width": 320,
+        "scrollWidth": 515,
+        "overflow": []
+      }
+    ],
+    "menu": {
+      "opened": true,
+      "afterEscape": true,
+      "afterNavigate": true,
+      "url": "https://vietnamlawyers.ai/about",
+      "title": "关于我们｜越南和义观达律师事务所"
+    }
+  },
+  {
+    "route": "/vi",
+    "status": 200,
+    "errors": [],
+    "bad": [],
+    "accessibility": {
+      "version": "4.11.0",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "url": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "article:nth-child(1) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.61 (foreground color: #c99245, background color: #fbfaf7, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1",
+              "html": "<span>0<!-- -->1</span>"
+            },
+            {
+              "target": [
+                "article:nth-child(2) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.61 (foreground color: #c99245, background color: #fbfaf7, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1",
+              "html": "<span>0<!-- -->2</span>"
+            },
+            {
+              "target": [
+                "article:nth-child(3) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.61 (foreground color: #c99245, background color: #fbfaf7, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1",
+              "html": "<span>0<!-- -->3</span>"
+            },
+            {
+              "target": [
+                "article:nth-child(4) > span"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.61 (foreground color: #c99245, background color: #fbfaf7, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1",
+              "html": "<span>0<!-- -->4</span>"
+            },
+            {
+              "target": [
+                ".footer-bottom > p:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.03 (foreground color: #707884, background color: #08172b, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<p>© 2026 <!-- -->越南和义观达律师事务所</p>"
+            },
+            {
+              "target": [
+                ".footer-bottom > p:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.03 (foreground color: #707884, background color: #08172b, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<p>Nội dung website chỉ mang tính thông tin chung, không phải ý kiến pháp lý, thuế hoặc đầu tư cho trường hợp cụ thể. Dịch vụ chính thức cần kiểm tra xung đột lợi ích, xác định phạm vi và ký hợp đồng bằng văn bản.</p>"
+            }
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "url": "https://dequeuniversity.com/rules/axe/4.11/region?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                ".legal-strip"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+              "html": "<div class=\"legal-strip\"><div class=\"container legal-strip__inner\"><span>Công ty Luật TNHH Hòa Nghĩa Quan Đạt Việt Nam</span><span class=\"legal-strip__meta\">HANOI · VIETNAM</span></div></div>"
+            }
+          ]
+        },
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "url": "https://dequeuniversity.com/rules/axe/4.11/target-size?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "a[title=\"中文\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (10.8px by 17.5px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 16.4px instead of at least 24px.",
+              "html": "<a href=\"/\" title=\"中文\">中</a>"
+            },
+            {
+              "target": [
+                "a[title=\"Tiếng Việt\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (11.5px by 17.5px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 16.4px instead of at least 24px.",
+              "html": "<a href=\"/vi\" title=\"Tiếng Việt\">VI</a>"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "link-in-text-block",
+          "nodes": 1
+        }
+      ]
+    },
+    "metrics": {
+      "lang": "zh-CN",
+      "nav": [
+        {
+          "ttfb": 1226.5999999996275,
+          "dom": 1434.5,
+          "load": 1524.5999999996275,
+          "transfer": 6186,
+          "decoded": 20432
+        }
+      ],
+      "lcp": [
+        {
+          "time": 1452,
+          "size": 183212,
+          "tag": "H1",
+          "text": "Cố vấn mở rộng tại Việt Nam cho doanh nhân.",
+          "url": ""
+        }
+      ],
+      "shifts": [],
+      "resources": [
+        {
+          "url": "https://vietnamlawyers.ai/images/chen-jinlin-portrait.webp",
+          "bytes": 71676,
+          "decoded": 71376,
+          "duration": 60
+        },
+        {
+          "url": "https://vietnamlawyers.ai/images/franc-liu-speaking.webp",
+          "bytes": 48686,
+          "decoded": 48386,
+          "duration": 288.8999999994412
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/index-Deejp_HX.css",
+          "bytes": 8928,
+          "decoded": 33793,
+          "duration": 60.299999999813735
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/layout-segment-context-fglUerUK.js",
+          "bytes": 516,
+          "decoded": 288,
+          "duration": 76
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-S-ySWqyJ.js",
+          "bytes": 731,
+          "decoded": 694,
+          "duration": 76.20000000018626
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/index-UYMv_MHM.js",
+          "bytes": 26181,
+          "decoded": 82606,
+          "duration": 75.79999999981374
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/framework-CXnKph_e.js",
+          "bytes": 61051,
+          "decoded": 189805,
+          "duration": 86.59999999962747
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/SiteHeader-C7U2ZGK2.js",
+          "bytes": 1319,
+          "decoded": 2308,
+          "duration": 60.19999999925494
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/site-BQTVNj7h.js",
+          "bytes": 2437,
+          "decoded": 4636,
+          "duration": 74.8999999994412
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/SiteFooter-CynlS1qE.js",
+          "bytes": 1746,
+          "decoded": 2431,
+          "duration": 76.40000000037253
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/link-CMUQOr-_.js",
+          "bytes": 4198,
+          "decoded": 9615,
+          "duration": 75.79999999981374
+        },
+        {
+          "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "bytes": 0,
+          "decoded": 0,
+          "duration": 180.70000000018626
+        },
+        {
+          "url": "https://vietnamlawyers.ai/.rsc?_rsc=5erSwghk5HuB1WsA",
+          "bytes": 6797,
+          "decoded": 20966,
+          "duration": 51.200000000186265
+        },
+        {
+          "url": "https://vietnamlawyers.ai/vi/gioi-thieu.rsc?_rsc=5erSwghk5HuB1WsA",
+          "bytes": 3927,
+          "decoded": 9153,
+          "duration": 70.79999999981374
+        },
+        {
+          "url": "https://vietnamlawyers.ai/vi/dich-vu.rsc?_rsc=5erSwghk5HuB1WsA",
+          "bytes": 2857,
+          "decoded": 7118,
+          "duration": 57.39999999944121
+        },
+        {
+          "url": "https://vietnamlawyers.ai/vi/doi-ngu.rsc?_rsc=5erSwghk5HuB1WsA",
+          "bytes": 2980,
+          "decoded": 7438,
+          "duration": 51.60000000055879
+        },
+        {
+          "url": "https://vietnamlawyers.ai/vi/goc-nhin.rsc?_rsc=5erSwghk5HuB1WsA",
+          "bytes": 2789,
+          "decoded": 6211,
+          "duration": 66.59999999962747
+        },
+        {
+          "url": "https://vietnamlawyers.ai/vi/lien-he.rsc?_rsc=5erSwghk5HuB1WsA",
+          "bytes": 3135,
+          "decoded": 7085,
+          "duration": 58.89999999944121
+        },
+        {
+          "url": "https://vietnamlawyers.ai/vi.rsc?_rsc=5erSwghk5HuB1WsA",
+          "bytes": 3707,
+          "decoded": 8702,
+          "duration": 66.29999999981374
+        },
+        {
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/chen-jinlin.rsc?_rsc=5erSwghk5HuB1WsA",
+          "bytes": 3749,
+          "decoded": 8835,
+          "duration": 65
+        },
+        {
+          "url": "https://vietnamlawyers.ai/vi/chuyen-gia/feng-liu.rsc?_rsc=5erSwghk5HuB1WsA",
+          "bytes": 4167,
+          "decoded": 10078,
+          "duration": 72.70000000018626
+        },
+        {
+          "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+          "bytes": 300,
+          "decoded": 0,
+          "duration": 40.40000000037253
+        },
+        {
+          "url": "https://vietnamlawyers.ai/favicon.png",
+          "bytes": 1633,
+          "decoded": 1333,
+          "duration": 49.200000000186265
+        },
+        {
+          "url": "https://vietnamlawyers.ai/favicon.png",
+          "bytes": 300,
+          "decoded": 1333,
+          "duration": 50.69999999925494
+        }
+      ],
+      "images": [
+        {
+          "src": "https://vietnamlawyers.ai/images/chen-jinlin-portrait.webp",
+          "natural": [
+            720,
+            720
+          ],
+          "rendered": [
+            164,
+            164
+          ],
+          "top": 337.421875,
+          "loading": "auto",
+          "priority": "auto",
+          "ratio": "1 / 1"
+        },
+        {
+          "src": "https://vietnamlawyers.ai/images/franc-liu-speaking.webp",
+          "natural": [
+            720,
+            720
+          ],
+          "rendered": [
+            164,
+            164
+          ],
+          "top": 337.421875,
+          "loading": "auto",
+          "priority": "auto",
+          "ratio": "1 / 1"
+        }
+      ],
+      "languageLinks": [
+        {
+          "text": "中",
+          "href": "/"
+        },
+        {
+          "text": "VI",
+          "href": "/vi"
+        },
+        {
+          "text": "中文",
+          "href": "/"
+        },
+        {
+          "text": "Tiếng Việt",
+          "href": "/vi"
+        }
+      ],
+      "og": [
+        {
+          "property": "og:title",
+          "content": "越南和义观达律师事务所｜企业家的越南拓展顾问"
+        },
+        {
+          "property": "og:description",
+          "content": "越南和义观达律师事务所是企业家的越南拓展顾问，立足河内，为中国企业及国际客户连接投资、交易、治理、经营与本地执行资源。"
+        },
+        {
+          "property": "og:url",
+          "content": "https://vietnamlawyers.ai"
+        },
+        {
+          "property": "og:site_name",
+          "content": "越南和义观达律师事务所"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "property": "og:locale",
+          "content": "zh_CN"
+        },
+        {
+          "property": "og:image",
+          "content": "https://vietnamlawyers.ai/og.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1734"
+        },
+        {
+          "property": "og:image:height",
+          "content": "907"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "越南和义观达律师事务所社交分享卡"
+        }
+      ]
+    },
+    "layouts": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": []
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": []
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": []
+      },
+      {
+        "width": 320,
+        "scrollWidth": 320,
+        "overflow": []
+      }
+    ],
+    "menu": null
+  },
+  {
+    "route": "/contact",
+    "status": 200,
+    "errors": [],
+    "bad": [],
+    "accessibility": {
+      "version": "4.11.0",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "url": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                ".footer-bottom > p:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.03 (foreground color: #707884, background color: #08172b, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<p>© 2026 <!-- -->越南和义观达律师事务所</p>"
+            },
+            {
+              "target": [
+                ".footer-bottom > p:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.03 (foreground color: #707884, background color: #08172b, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<p>本网站内容仅供一般信息参考，不构成针对具体事项的法律、税务或投资意见。正式服务须经利益冲突审查、范围确认与书面委托。</p>"
+            }
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "url": "https://dequeuniversity.com/rules/axe/4.11/region?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                ".legal-strip"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+              "html": "<div class=\"legal-strip\"><div class=\"container legal-strip__inner\"><span>Công ty Luật TNHH Hòa Nghĩa Quan Đạt Việt Nam</span><span class=\"legal-strip__meta\">HANOI · VIETNAM</span></div></div>"
+            }
+          ]
+        },
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "url": "https://dequeuniversity.com/rules/axe/4.11/target-size?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "a[title=\"中文\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (10.8px by 17.5px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 16.4px instead of at least 24px.",
+              "html": "<a href=\"/contact\" title=\"中文\">中</a>"
+            },
+            {
+              "target": [
+                "a[title=\"Tiếng Việt\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (11.5px by 17.5px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 16.4px instead of at least 24px.",
+              "html": "<a href=\"/vi/lien-he\" title=\"Tiếng Việt\">VI</a>"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ]
+    },
+    "metrics": {
+      "lang": "zh-CN",
+      "nav": [
+        {
+          "ttfb": 1374.4000000003725,
+          "dom": 1599.1000000005588,
+          "load": 1599.300000000745,
+          "transfer": 5130,
+          "decoded": 16726
+        }
+      ],
+      "lcp": [
+        {
+          "time": 1620,
+          "size": 129823,
+          "tag": "H1",
+          "text": "从一次清晰的事项研判开始。",
+          "url": ""
+        }
+      ],
+      "shifts": [],
+      "resources": [
+        {
+          "url": "https://vietnamlawyers.ai/assets/index-Deejp_HX.css",
+          "bytes": 8928,
+          "decoded": 33793,
+          "duration": 59.40000000037253
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/layout-segment-context-fglUerUK.js",
+          "bytes": 516,
+          "decoded": 288,
+          "duration": 109
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-S-ySWqyJ.js",
+          "bytes": 731,
+          "decoded": 694,
+          "duration": 54.200000000186265
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/framework-CXnKph_e.js",
+          "bytes": 61051,
+          "decoded": 189805,
+          "duration": 94.20000000018626
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/index-UYMv_MHM.js",
+          "bytes": 26181,
+          "decoded": 82606,
+          "duration": 108.09999999962747
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/site-BQTVNj7h.js",
+          "bytes": 2437,
+          "decoded": 4636,
+          "duration": 99.5
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/SiteHeader-C7U2ZGK2.js",
+          "bytes": 1319,
+          "decoded": 2308,
+          "duration": 99.79999999981374
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/link-CMUQOr-_.js",
+          "bytes": 4198,
+          "decoded": 9615,
+          "duration": 99
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/SiteFooter-CynlS1qE.js",
+          "bytes": 1746,
+          "decoded": 2431,
+          "duration": 93.5
+        },
+        {
+          "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "bytes": 0,
+          "decoded": 0,
+          "duration": 177.30000000074506
+        },
+        {
+          "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+          "bytes": 300,
+          "decoded": 0,
+          "duration": 55.19999999925494
+        },
+        {
+          "url": "https://vietnamlawyers.ai/favicon.png",
+          "bytes": 1633,
+          "decoded": 1333,
+          "duration": 69.90000000037253
+        },
+        {
+          "url": "https://vietnamlawyers.ai/favicon.png",
+          "bytes": 300,
+          "decoded": 1333,
+          "duration": 55.39999999944121
+        },
+        {
+          "url": "https://vietnamlawyers.ai/.rsc?_rsc=h3TpfQ0FYh4cR_A6",
+          "bytes": 6816,
+          "decoded": 20966,
+          "duration": 58.59999999962747
+        },
+        {
+          "url": "https://vietnamlawyers.ai/about.rsc?_rsc=h3TpfQ0FYh4cR_A6",
+          "bytes": 4949,
+          "decoded": 12324,
+          "duration": 73.8999999994412
+        },
+        {
+          "url": "https://vietnamlawyers.ai/services.rsc?_rsc=h3TpfQ0FYh4cR_A6",
+          "bytes": 4427,
+          "decoded": 12133,
+          "duration": 62.40000000037253
+        },
+        {
+          "url": "https://vietnamlawyers.ai/team.rsc?_rsc=h3TpfQ0FYh4cR_A6",
+          "bytes": 4154,
+          "decoded": 9982,
+          "duration": 79.70000000018626
+        },
+        {
+          "url": "https://vietnamlawyers.ai/insights.rsc?_rsc=h3TpfQ0FYh4cR_A6",
+          "bytes": 3569,
+          "decoded": 9154,
+          "duration": 64.70000000018626
+        },
+        {
+          "url": "https://vietnamlawyers.ai/contact.rsc?_rsc=h3TpfQ0FYh4cR_A6",
+          "bytes": 2947,
+          "decoded": 7002,
+          "duration": 70.09999999962747
+        },
+        {
+          "url": "https://vietnamlawyers.ai/vi/lien-he.rsc?_rsc=h3TpfQ0FYh4cR_A6",
+          "bytes": 3135,
+          "decoded": 7085,
+          "duration": 49.59999999962747
+        }
+      ],
+      "images": [],
+      "languageLinks": [
+        {
+          "text": "中",
+          "href": "/contact"
+        },
+        {
+          "text": "VI",
+          "href": "/vi/lien-he"
+        },
+        {
+          "text": "中文",
+          "href": "/contact"
+        },
+        {
+          "text": "Tiếng Việt",
+          "href": "/vi/lien-he"
+        }
+      ],
+      "og": [
+        {
+          "property": "og:title",
+          "content": "越南和义观达律师事务所｜企业家的越南拓展顾问"
+        },
+        {
+          "property": "og:description",
+          "content": "越南和义观达律师事务所是企业家的越南拓展顾问，立足河内，为中国企业及国际客户连接投资、交易、治理、经营与本地执行资源。"
+        },
+        {
+          "property": "og:url",
+          "content": "https://vietnamlawyers.ai"
+        },
+        {
+          "property": "og:site_name",
+          "content": "越南和义观达律师事务所"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "property": "og:locale",
+          "content": "zh_CN"
+        },
+        {
+          "property": "og:image",
+          "content": "https://vietnamlawyers.ai/og.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1734"
+        },
+        {
+          "property": "og:image:height",
+          "content": "907"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "越南和义观达律师事务所社交分享卡"
+        }
+      ]
+    },
+    "layouts": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": []
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": []
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": []
+      },
+      {
+        "width": 320,
+        "scrollWidth": 360,
+        "overflow": [
+          {
+            "tag": "ARTICLE",
+            "class": "contact-card",
+            "right": 359.875,
+            "text": "LEGAL & BUSINESS MATTERS法律与企业事项适用于越南投资、公司设立、持续经营、并购融资、数据合规、劳"
+          },
+          {
+            "tag": "ARTICLE",
+            "class": "contact-card",
+            "right": 359.875,
+            "text": "HANOI OFFICE河内办公室Công ty Luật TNHH Hòa Nghĩa Quan Đạt Việt N"
+          }
+        ]
+      }
+    ],
+    "menu": null
+  },
+  {
+    "route": "/vi/lien-he",
+    "status": 200,
+    "errors": [],
+    "bad": [],
+    "accessibility": {
+      "version": "4.11.0",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "url": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                ".footer-bottom > p:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.03 (foreground color: #707884, background color: #08172b, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<p>© 2026 <!-- -->越南和义观达律师事务所</p>"
+            },
+            {
+              "target": [
+                ".footer-bottom > p:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.03 (foreground color: #707884, background color: #08172b, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<p>Nội dung website chỉ mang tính thông tin chung, không phải ý kiến pháp lý, thuế hoặc đầu tư cho trường hợp cụ thể. Dịch vụ chính thức cần kiểm tra xung đột lợi ích, xác định phạm vi và ký hợp đồng bằng văn bản.</p>"
+            }
+          ]
+        },
+        {
+          "id": "landmark-complementary-is-top-level",
+          "impact": "moderate",
+          "help": "Aside should not be contained in another landmark",
+          "url": "https://dequeuniversity.com/rules/axe/4.11/landmark-complementary-is-top-level?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "aside"
+              ],
+              "summary": "Fix any of the following:\n  The null landmark is contained in another landmark.",
+              "html": "<aside class=\"content-grid__aside\"><p class=\"eyebrow\">VĂN PHÒNG HÀ NỘI</p><h2>Room S15, 29/F, Lotte Center, 54 Lieu Giai, Ba Dinh, Hanoi, Vietnam</h2></aside>"
+            }
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "url": "https://dequeuniversity.com/rules/axe/4.11/region?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                ".legal-strip"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+              "html": "<div class=\"legal-strip\"><div class=\"container legal-strip__inner\"><span>Công ty Luật TNHH Hòa Nghĩa Quan Đạt Việt Nam</span><span class=\"legal-strip__meta\">HANOI · VIETNAM</span></div></div>"
+            }
+          ]
+        },
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "url": "https://dequeuniversity.com/rules/axe/4.11/target-size?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "a[title=\"中文\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (10.8px by 17.5px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 16.4px instead of at least 24px.",
+              "html": "<a href=\"/contact\" title=\"中文\">中</a>"
+            },
+            {
+              "target": [
+                "a[title=\"Tiếng Việt\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (11.5px by 17.5px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 16.4px instead of at least 24px.",
+              "html": "<a href=\"/vi/lien-he\" title=\"Tiếng Việt\">VI</a>"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        },
+        {
+          "id": "link-in-text-block",
+          "nodes": 1
+        }
+      ]
+    },
+    "metrics": {
+      "lang": "zh-CN",
+      "nav": [
+        {
+          "ttfb": 1214.2000000001863,
+          "dom": 1439.7999999998137,
+          "load": 1561.2000000001863,
+          "transfer": 5561,
+          "decoded": 17456
+        }
+      ],
+      "lcp": [
+        {
+          "time": 1448,
+          "size": 103228,
+          "tag": "H1",
+          "text": "Liên hệ Luật sư Phong",
+          "url": ""
+        }
+      ],
+      "shifts": [],
+      "resources": [
+        {
+          "url": "https://vietnamlawyers.ai/images/franc-liu-zalo.png",
+          "bytes": 210099,
+          "decoded": 209799,
+          "duration": 339.20000000018626
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/index-Deejp_HX.css",
+          "bytes": 8928,
+          "decoded": 33793,
+          "duration": 107.29999999981374
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/layout-segment-context-fglUerUK.js",
+          "bytes": 516,
+          "decoded": 288,
+          "duration": 79.29999999981374
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/framework-CXnKph_e.js",
+          "bytes": 61051,
+          "decoded": 189805,
+          "duration": 79.29999999981374
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-S-ySWqyJ.js",
+          "bytes": 731,
+          "decoded": 694,
+          "duration": 98.79999999981374
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/SiteHeader-C7U2ZGK2.js",
+          "bytes": 1319,
+          "decoded": 2308,
+          "duration": 99.20000000018626
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/index-UYMv_MHM.js",
+          "bytes": 26181,
+          "decoded": 82606,
+          "duration": 110.09999999962747
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/site-BQTVNj7h.js",
+          "bytes": 2437,
+          "decoded": 4636,
+          "duration": 103.70000000018626
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/link-CMUQOr-_.js",
+          "bytes": 4198,
+          "decoded": 9615,
+          "duration": 103.40000000037253
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/SiteFooter-CynlS1qE.js",
+          "bytes": 1746,
+          "decoded": 2431,
+          "duration": 99.20000000018626
+        },
+        {
+          "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "bytes": 0,
+          "decoded": 0,
+          "duration": 160.40000000037253
+        },
+        {
+          "url": "https://vietnamlawyers.ai/.rsc?_rsc=scHRR7NzIwmvarKk",
+          "bytes": 6797,
+          "decoded": 20966,
+          "duration": 66.69999999925494
+        },
+        {
+          "url": "https://vietnamlawyers.ai/vi/gioi-thieu.rsc?_rsc=scHRR7NzIwmvarKk",
+          "bytes": 3861,
+          "decoded": 9153,
+          "duration": 79.59999999962747
+        },
+        {
+          "url": "https://vietnamlawyers.ai/vi/dich-vu.rsc?_rsc=scHRR7NzIwmvarKk",
+          "bytes": 2854,
+          "decoded": 7118,
+          "duration": 74.70000000018626
+        },
+        {
+          "url": "https://vietnamlawyers.ai/vi/doi-ngu.rsc?_rsc=scHRR7NzIwmvarKk",
+          "bytes": 2980,
+          "decoded": 7438,
+          "duration": 89
+        },
+        {
+          "url": "https://vietnamlawyers.ai/vi/goc-nhin.rsc?_rsc=scHRR7NzIwmvarKk",
+          "bytes": 2789,
+          "decoded": 6211,
+          "duration": 67.69999999925494
+        },
+        {
+          "url": "https://vietnamlawyers.ai/vi/lien-he.rsc?_rsc=scHRR7NzIwmvarKk",
+          "bytes": 3135,
+          "decoded": 7085,
+          "duration": 82.29999999981374
+        },
+        {
+          "url": "https://vietnamlawyers.ai/contact.rsc?_rsc=scHRR7NzIwmvarKk",
+          "bytes": 2947,
+          "decoded": 7002,
+          "duration": 84.5
+        },
+        {
+          "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+          "bytes": 300,
+          "decoded": 0,
+          "duration": 41.90000000037253
+        },
+        {
+          "url": "https://vietnamlawyers.ai/favicon.png",
+          "bytes": 1633,
+          "decoded": 1333,
+          "duration": 53.60000000055879
+        },
+        {
+          "url": "https://vietnamlawyers.ai/favicon.png",
+          "bytes": 300,
+          "decoded": 1333,
+          "duration": 52
+        }
+      ],
+      "images": [
+        {
+          "src": "https://vietnamlawyers.ai/images/franc-liu-zalo.png",
+          "natural": [
+            984,
+            1200
+          ],
+          "rendered": [
+            360,
+            439
+          ],
+          "top": 938.296875,
+          "loading": "auto",
+          "priority": "auto",
+          "ratio": "auto 984 / 1200"
+        }
+      ],
+      "languageLinks": [
+        {
+          "text": "中",
+          "href": "/contact"
+        },
+        {
+          "text": "VI",
+          "href": "/vi/lien-he"
+        },
+        {
+          "text": "中文",
+          "href": "/contact"
+        },
+        {
+          "text": "Tiếng Việt",
+          "href": "/vi/lien-he"
+        }
+      ],
+      "og": [
+        {
+          "property": "og:title",
+          "content": "越南和义观达律师事务所｜企业家的越南拓展顾问"
+        },
+        {
+          "property": "og:description",
+          "content": "越南和义观达律师事务所是企业家的越南拓展顾问，立足河内，为中国企业及国际客户连接投资、交易、治理、经营与本地执行资源。"
+        },
+        {
+          "property": "og:url",
+          "content": "https://vietnamlawyers.ai"
+        },
+        {
+          "property": "og:site_name",
+          "content": "越南和义观达律师事务所"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "property": "og:locale",
+          "content": "zh_CN"
+        },
+        {
+          "property": "og:image",
+          "content": "https://vietnamlawyers.ai/og.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1734"
+        },
+        {
+          "property": "og:image:height",
+          "content": "907"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "越南和义观达律师事务所社交分享卡"
+        }
+      ]
+    },
+    "layouts": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": []
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": []
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": []
+      },
+      {
+        "width": 320,
+        "scrollWidth": 320,
+        "overflow": []
+      }
+    ],
+    "menu": null
+  },
+  {
+    "route": "/insights/vietnam-market-entry-decision-sequence",
+    "status": 200,
+    "errors": [],
+    "bad": [],
+    "accessibility": {
+      "version": "4.11.0",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "url": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                ".footer-bottom > p:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.03 (foreground color: #707884, background color: #08172b, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<p>© 2026 <!-- -->越南和义观达律师事务所</p>"
+            },
+            {
+              "target": [
+                ".footer-bottom > p:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.03 (foreground color: #707884, background color: #08172b, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<p>本网站内容仅供一般信息参考，不构成针对具体事项的法律、税务或投资意见。正式服务须经利益冲突审查、范围确认与书面委托。</p>"
+            }
+          ]
+        },
+        {
+          "id": "landmark-complementary-is-top-level",
+          "impact": "moderate",
+          "help": "Aside should not be contained in another landmark",
+          "url": "https://dequeuniversity.com/rules/axe/4.11/landmark-complementary-is-top-level?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "aside"
+              ],
+              "summary": "Fix any of the following:\n  The null landmark is contained in another landmark.",
+              "html": "<aside class=\"article-meta\"><div><span>司法辖区</span><strong>越南</strong></div><div><span>适用对象</span><strong>拟赴越南投资企业</strong></div><div><span>内容类型</span><strong>管理层决策框架</strong></div><div><span>最后核验</span><strong>2026-07-24</strong></div></aside>"
+            }
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "url": "https://dequeuniversity.com/rules/axe/4.11/region?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                ".legal-strip"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+              "html": "<div class=\"legal-strip\"><div class=\"container legal-strip__inner\"><span>Công ty Luật TNHH Hòa Nghĩa Quan Đạt Việt Nam</span><span class=\"legal-strip__meta\">HANOI · VIETNAM</span></div></div>"
+            }
+          ]
+        },
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "url": "https://dequeuniversity.com/rules/axe/4.11/target-size?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "a[title=\"中文\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (10.8px by 17.5px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 16.4px instead of at least 24px.",
+              "html": "<a href=\"/insights/vietnam-market-entry-decision-sequence\" title=\"中文\">中</a>"
+            },
+            {
+              "target": [
+                "a[title=\"Tiếng Việt\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (11.5px by 17.5px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 16.4px instead of at least 24px.",
+              "html": "<a href=\"/vi\" title=\"Tiếng Việt\">VI</a>"
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 4
+        }
+      ]
+    },
+    "metrics": {
+      "lang": "zh-CN",
+      "nav": [
+        {
+          "ttfb": 1147.2999999998137,
+          "dom": 1413.5,
+          "load": 1413.7000000001863,
+          "transfer": 6666,
+          "decoded": 20656
+        }
+      ],
+      "lcp": [
+        {
+          "time": 1432,
+          "size": 129626,
+          "tag": "H1",
+          "text": "进入越南前，管理层应先回答的七个问题",
+          "url": ""
+        }
+      ],
+      "shifts": [],
+      "resources": [
+        {
+          "url": "https://vietnamlawyers.ai/assets/index-Deejp_HX.css",
+          "bytes": 8928,
+          "decoded": 33793,
+          "duration": 70
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/layout-segment-context-fglUerUK.js",
+          "bytes": 516,
+          "decoded": 288,
+          "duration": 79.1000000005588
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-S-ySWqyJ.js",
+          "bytes": 731,
+          "decoded": 694,
+          "duration": 78.5
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/index-UYMv_MHM.js",
+          "bytes": 26181,
+          "decoded": 82606,
+          "duration": 99.8999999994412
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/SiteHeader-C7U2ZGK2.js",
+          "bytes": 1319,
+          "decoded": 2308,
+          "duration": 63.40000000037253
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/framework-CXnKph_e.js",
+          "bytes": 61051,
+          "decoded": 189805,
+          "duration": 101.79999999981374
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/site-BQTVNj7h.js",
+          "bytes": 2437,
+          "decoded": 4636,
+          "duration": 66.5
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/link-CMUQOr-_.js",
+          "bytes": 4243,
+          "decoded": 9615,
+          "duration": 93.79999999981374
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/SiteFooter-CynlS1qE.js",
+          "bytes": 1746,
+          "decoded": 2431,
+          "duration": 94.1000000005588
+        },
+        {
+          "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "bytes": 0,
+          "decoded": 0,
+          "duration": 169.20000000018626
+        },
+        {
+          "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+          "bytes": 300,
+          "decoded": 0,
+          "duration": 39.799999999813735
+        },
+        {
+          "url": "https://vietnamlawyers.ai/favicon.png",
+          "bytes": 1633,
+          "decoded": 1333,
+          "duration": 65
+        },
+        {
+          "url": "https://vietnamlawyers.ai/.rsc?_rsc=5UAjhqejUjh0_OyS",
+          "bytes": 6797,
+          "decoded": 20966,
+          "duration": 59.59999999962747
+        },
+        {
+          "url": "https://vietnamlawyers.ai/about.rsc?_rsc=5UAjhqejUjh0_OyS",
+          "bytes": 4855,
+          "decoded": 12324,
+          "duration": 75.40000000037253
+        },
+        {
+          "url": "https://vietnamlawyers.ai/services.rsc?_rsc=5UAjhqejUjh0_OyS",
+          "bytes": 4427,
+          "decoded": 12133,
+          "duration": 44.90000000037253
+        },
+        {
+          "url": "https://vietnamlawyers.ai/team.rsc?_rsc=5UAjhqejUjh0_OyS",
+          "bytes": 4154,
+          "decoded": 9982,
+          "duration": 47.60000000055879
+        },
+        {
+          "url": "https://vietnamlawyers.ai/insights.rsc?_rsc=5UAjhqejUjh0_OyS",
+          "bytes": 3576,
+          "decoded": 9154,
+          "duration": 59.09999999962747
+        },
+        {
+          "url": "https://vietnamlawyers.ai/contact.rsc?_rsc=5UAjhqejUjh0_OyS",
+          "bytes": 2947,
+          "decoded": 7002,
+          "duration": 67.70000000018626
+        },
+        {
+          "url": "https://vietnamlawyers.ai/insights/vietnam-market-entry-decision-sequence.rsc?_rsc=5UAjhqejUjh0_OyS",
+          "bytes": 4164,
+          "decoded": 9002,
+          "duration": 74.59999999962747
+        },
+        {
+          "url": "https://vietnamlawyers.ai/vi.rsc?_rsc=5UAjhqejUjh0_OyS",
+          "bytes": 3674,
+          "decoded": 8702,
+          "duration": 67.19999999925494
+        },
+        {
+          "url": "https://vietnamlawyers.ai/favicon.png",
+          "bytes": 300,
+          "decoded": 1333,
+          "duration": 50.89999999944121
+        }
+      ],
+      "images": [],
+      "languageLinks": [
+        {
+          "text": "中",
+          "href": "/insights/vietnam-market-entry-decision-sequence"
+        },
+        {
+          "text": "VI",
+          "href": "/vi"
+        },
+        {
+          "text": "中文",
+          "href": "/insights/vietnam-market-entry-decision-sequence"
+        },
+        {
+          "text": "Tiếng Việt",
+          "href": "/vi"
+        }
+      ],
+      "og": [
+        {
+          "property": "og:title",
+          "content": "越南和义观达律师事务所｜企业家的越南拓展顾问"
+        },
+        {
+          "property": "og:description",
+          "content": "越南和义观达律师事务所是企业家的越南拓展顾问，立足河内，为中国企业及国际客户连接投资、交易、治理、经营与本地执行资源。"
+        },
+        {
+          "property": "og:url",
+          "content": "https://vietnamlawyers.ai"
+        },
+        {
+          "property": "og:site_name",
+          "content": "越南和义观达律师事务所"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "property": "og:locale",
+          "content": "zh_CN"
+        },
+        {
+          "property": "og:image",
+          "content": "https://vietnamlawyers.ai/og.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1734"
+        },
+        {
+          "property": "og:image:height",
+          "content": "907"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "越南和义观达律师事务所社交分享卡"
+        }
+      ]
+    },
+    "layouts": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": []
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": []
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": []
+      },
+      {
+        "width": 320,
+        "scrollWidth": 320,
+        "overflow": []
+      }
+    ],
+    "menu": null
+  },
+  {
+    "route": "/insights/vietnam-securities/chapter-01",
+    "status": 200,
+    "errors": [],
+    "bad": [],
+    "accessibility": {
+      "version": "4.11.0",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "url": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                ".footer-bottom > p:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.03 (foreground color: #707884, background color: #08172b, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<p>© 2026 <!-- -->越南和义观达律师事务所</p>"
+            },
+            {
+              "target": [
+                ".footer-bottom > p:nth-child(2)"
+              ],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.03 (foreground color: #707884, background color: #08172b, font size: 6.8pt (9px), font weight: normal). Expected contrast ratio of 4.5:1",
+              "html": "<p>本网站内容仅供一般信息参考，不构成针对具体事项的法律、税务或投资意见。正式服务须经利益冲突审查、范围确认与书面委托。</p>"
+            }
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "url": "https://dequeuniversity.com/rules/axe/4.11/region?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                ".legal-strip"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+              "html": "<div class=\"legal-strip\"><div class=\"container legal-strip__inner\"><span>Công ty Luật TNHH Hòa Nghĩa Quan Đạt Việt Nam</span><span class=\"legal-strip__meta\">HANOI · VIETNAM</span></div></div>"
+            }
+          ]
+        },
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "url": "https://dequeuniversity.com/rules/axe/4.11/target-size?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "a[title=\"中文\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (10.8px by 17.5px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 16.4px instead of at least 24px.",
+              "html": "<a href=\"/insights/vietnam-securities/chapter-01\" title=\"中文\">中</a>"
+            },
+            {
+              "target": [
+                "a[title=\"Tiếng Việt\"]"
+              ],
+              "summary": "Fix any of the following:\n  Target has insufficient size (11.5px by 17.5px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 16.4px instead of at least 24px.",
+              "html": "<a href=\"/vi\" title=\"Tiếng Việt\">VI</a>"
+            }
+          ]
+        }
+      ],
+      "incomplete": []
+    },
+    "metrics": {
+      "lang": "zh-CN",
+      "nav": [
+        {
+          "ttfb": 1208.1000000005588,
+          "dom": 1605.2000000001863,
+          "load": 1605.7000000001863,
+          "transfer": 19939,
+          "decoded": 80415
+        }
+      ],
+      "lcp": [
+        {
+          "time": 1616,
+          "size": 114126,
+          "tag": "H1",
+          "text": "第一章 希望的起点：越南金融可控科技实验与外籍金融法官",
+          "url": ""
+        }
+      ],
+      "shifts": [],
+      "resources": [
+        {
+          "url": "https://vietnamlawyers.ai/assets/index-Deejp_HX.css",
+          "bytes": 8926,
+          "decoded": 33793,
+          "duration": 123
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/layout-segment-context-fglUerUK.js",
+          "bytes": 516,
+          "decoded": 288,
+          "duration": 82
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/rolldown-runtime-S-ySWqyJ.js",
+          "bytes": 731,
+          "decoded": 694,
+          "duration": 81.59999999962747
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/index-UYMv_MHM.js",
+          "bytes": 26181,
+          "decoded": 82606,
+          "duration": 122.19999999925494
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/framework-CXnKph_e.js",
+          "bytes": 61051,
+          "decoded": 189805,
+          "duration": 171
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/SiteHeader-C7U2ZGK2.js",
+          "bytes": 1319,
+          "decoded": 2308,
+          "duration": 63.80000000074506
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/link-CMUQOr-_.js",
+          "bytes": 4198,
+          "decoded": 9615,
+          "duration": 59.299999999813735
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/site-BQTVNj7h.js",
+          "bytes": 2437,
+          "decoded": 4636,
+          "duration": 84.79999999981374
+        },
+        {
+          "url": "https://vietnamlawyers.ai/assets/SiteFooter-CynlS1qE.js",
+          "bytes": 1746,
+          "decoded": 2431,
+          "duration": 81.40000000037253
+        },
+        {
+          "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+          "bytes": 0,
+          "decoded": 0,
+          "duration": 173.09999999962747
+        },
+        {
+          "url": "https://vietnamlawyers.ai/cdn-cgi/rum?",
+          "bytes": 300,
+          "decoded": 0,
+          "duration": 80.5
+        },
+        {
+          "url": "https://vietnamlawyers.ai/favicon.png",
+          "bytes": 1633,
+          "decoded": 1333,
+          "duration": 126.70000000018626
+        },
+        {
+          "url": "https://vietnamlawyers.ai/.rsc?_rsc=D7MU_Pu6sppfqU2N",
+          "bytes": 6816,
+          "decoded": 20966,
+          "duration": 105
+        },
+        {
+          "url": "https://vietnamlawyers.ai/about.rsc?_rsc=D7MU_Pu6sppfqU2N",
+          "bytes": 4855,
+          "decoded": 12324,
+          "duration": 56.19999999925494
+        },
+        {
+          "url": "https://vietnamlawyers.ai/services.rsc?_rsc=D7MU_Pu6sppfqU2N",
+          "bytes": 4427,
+          "decoded": 12133,
+          "duration": 53.59999999962747
+        },
+        {
+          "url": "https://vietnamlawyers.ai/team.rsc?_rsc=D7MU_Pu6sppfqU2N",
+          "bytes": 4154,
+          "decoded": 9982,
+          "duration": 102.20000000018626
+        },
+        {
+          "url": "https://vietnamlawyers.ai/insights.rsc?_rsc=D7MU_Pu6sppfqU2N",
+          "bytes": 3534,
+          "decoded": 9154,
+          "duration": 101.29999999981374
+        },
+        {
+          "url": "https://vietnamlawyers.ai/contact.rsc?_rsc=D7MU_Pu6sppfqU2N",
+          "bytes": 2947,
+          "decoded": 7002,
+          "duration": 101
+        },
+        {
+          "url": "https://vietnamlawyers.ai/vi.rsc?_rsc=D7MU_Pu6sppfqU2N",
+          "bytes": 3674,
+          "decoded": 8702,
+          "duration": 100.59999999962747
+        },
+        {
+          "url": "https://vietnamlawyers.ai/favicon.png",
+          "bytes": 300,
+          "decoded": 1333,
+          "duration": 57.40000000037253
+        }
+      ],
+      "images": [],
+      "languageLinks": [
+        {
+          "text": "中",
+          "href": "/insights/vietnam-securities/chapter-01"
+        },
+        {
+          "text": "VI",
+          "href": "/vi"
+        },
+        {
+          "text": "中文",
+          "href": "/insights/vietnam-securities/chapter-01"
+        },
+        {
+          "text": "Tiếng Việt",
+          "href": "/vi"
+        }
+      ],
+      "og": [
+        {
+          "property": "og:title",
+          "content": "第一章 希望的起点：越南金融可控科技实验与外籍金融法官"
+        },
+        {
+          "property": "og:description",
+          "content": "本章定位 中国企业在越南经营一段时间后，往往会遇到同一个转折：订单和产能增长了，越南公司的信用、资金和治理能力却没有同步形成。企业需要银行授信、供应链融资或外部投资时，才开始整理资本金、关联借款、交易数据和担保文件。 越南的金融科技受控测试、国际金融中心和专门法院制度，值得从这个经营问题出发理解。它"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        }
+      ]
+    },
+    "layouts": [
+      {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "overflow": []
+      },
+      {
+        "width": 768,
+        "scrollWidth": 768,
+        "overflow": []
+      },
+      {
+        "width": 390,
+        "scrollWidth": 390,
+        "overflow": []
+      },
+      {
+        "width": 320,
+        "scrollWidth": 320,
+        "overflow": []
+      }
+    ],
+    "menu": null
+  }
+]

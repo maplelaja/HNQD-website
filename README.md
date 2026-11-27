@@ -1,78 +1,39 @@
-# vietnamlawyers.ai — 律所网站
+# vietnamlawyers.ai — 越南和义观达律师事务所网站
 
-## 当前定位与维护入口
+中文服务在越南的中国企业家；越南语服务需要中国律师的越南企业家。两个频道按不同客户需求组织，不是全站互译。
 
-中文服务在越南的中国企业家；越南语服务需要中国律师的越南企业家。两个频道按不同客户需求组织内容。
+- 正式网站：[vietnamlawyers.ai](https://vietnamlawyers.ai)
+- GitHub：[maplelaja/HNQD-website](https://github.com/maplelaja/HNQD-website)
+- Gitee：[SynergyConsulting/hnqd-website](https://gitee.com/SynergyConsulting/hnqd-website)
+- 开始维护先读：[AGENTS.md](AGENTS.md)、[POSITIONING.md](POSITIONING.md)、[SEO.md](SEO.md)。最新定位以2026-11-26确认内容为准。
 
-2026-11-22用户确认的完整要求见 [POSITIONING.md](POSITIONING.md)。开始任何维护前阅读 [AGENTS.md](AGENTS.md)，实施和发布状态见 [SEO.md](SEO.md)。以下保留原有技术说明；原模板描述不构成业务定位或功能已经启用的证明。
+## 构建与检查
 
----
+Node.js >=22.13.0；使用package-lock.json锁定依赖。从仓库根目录执行：
 
-# 越南和义观达律师事务所官网
+~~~sh
+npm ci
+npm run build
+node node_modules/typescript/bin/tsc --noEmit
+node --test tests/*.test.mjs
+~~~
 
-本项目为越南和义观达律师事务所的中文、越南语双语核心官方网站，定位为“企业家的越南拓展顾问”，围绕越南在地能力、中国企业理解、国际化交易视角与学术支持组织内容。
+日常开发用npm run dev。部署到Cloudflare的步骤、数据库与密钥要求见[部署与上线指南](DEPLOYMENT_GUIDE_zh-CN.md)。源码包含可直接构建的导入内容，构建不依赖原电脑上的Word、外部稿件目录或工作区脚本。
 
-## 当前页面
+## 项目内容
 
-- 首页
-- 关于我们
-- 专业服务
-- 专业团队
-- 陈金林律师详细个人实体页
-- 张建立律师个人实体页
-- 刘锋律师个人实体页
-- 张黄娥律师、法学博士与廖晓颖博士学术支持页
-- 越南语首页及陈金林、刘锋律师越南语页
-- 洞察中心
-- 两篇首发GEO文章
-- 联系页
-- `robots.txt`与`sitemap.xml`
+| 目录／文档 | 用途 |
+| --- | --- |
+| app、components、lib | 中文／越南语页面、SEO、导航与共享逻辑 |
+| content、public | 已导入的连载、指南、图片和公开静态文件；含ads.txt |
+| worker、migrations | 正式域名路由、员工编辑器、公开动态与D1结构迁移 |
+| tests、scripts、build | 回归测试、内容导入、图片优化及构建支持 |
+| docs | 发布、验收、员工操作、AdSense及SEO记录 |
+| [工作区归档](docs/workspace-history/README.md) | 补充审计报告、历史实施／验证脚本、JSON证据与截图；保留原始运行环境说明 |
+| [内容来源](docs/content-sources/README.md) | 已发布越南语指南的输入稿件；当前构建使用content中的审定导入结果 |
 
-## 内容原则
+最后一次律所网站发布为2026-11-25 P2批次，运行源码28ddbb6，Cloudflare版本a28a83a6-9a12-4273-8a33-4cbcbc1be8f5；详细检查范围见[验收记录](docs/seo-validation-2026-11-25-p2.json)。2026-11-27本次工作只整理仓库和文档，不重新部署网站。
 
-- 不使用“唯一”“第一”“仅有四家”等缺乏稳定公开核验口径的表述。
-- 律所实体、地址、团队配置、资格和机构关系在公开发布前逐项确认。
-- 法律规则、实务解释和专业判断分开表达。
-- 首次联系不收集机密文件或附件。
-- 不在网站、元数据或附件中披露报价、成本、费率、预算、佣金、折扣或付款安排。
-- 中文以陈金林律师为主要专业人物，张建立律师适度呈现，刘锋律师降低曝光并明确其中国执业机构。
-- 团队页将律师服务团队与学术支持分开呈现，不以人员“新增”或近期变动作为宣传点。
-- 越南语兼顾陈金林律师与刘锋律师。
-- 英文律所页面暂不建设；刘锋律师的英文页面留待其个人品牌与GEO项目实施。
+员工入口为/editor，说明见[员工动态发布指南](docs/员工动态发布指南.md)。员工稿件、照片和会话在D1数据库中，Git仓库不是数据库备份。密钥与本地.dev.vars、依赖缓存和构建产物不纳入同步。
 
-## 本地运行
-
-项目使用Node.js 22或以上版本。
-
-Windows PowerShell：
-
-```powershell
-$env:WRANGLER_LOG_PATH='.wrangler/wrangler.log'
-npx vinext dev
-```
-
-构建：
-
-```powershell
-$env:WRANGLER_LOG_PATH='.wrangler/wrangler.log'
-npx vinext build
-node --test tests/rendered-html.test.mjs
-```
-
-## 公网部署
-
-当前Cloudflare Workers公开地址：
-
-<https://vietnamlawyers.ai>
-
-部署命令：
-
-```powershell
-npm run deploy:cloudflare
-```
-
-`SITE_URL`已配置为上述生产地址，`robots.txt`与`sitemap.xml`会输出该正式基址。`www.vietnamlawyers.ai`永久跳转到主域名。个人站使用独立域名`vietnamlawyer.ai`，不属于本项目的路由或跳转范围。
-
-## 后续上线事项
-
-请先完成[部署与上线指南](./DEPLOYMENT_GUIDE_zh-CN.md)中的事实核验、越南语复核、域名、隐私及搜索平台配置。
+个人网站vietnamlawyer.ai独立维护于[franc-liu-website](https://github.com/maplelaja/franc-liu-website)。本仓库的旧说明保存在[历史README](docs/history/2026-11-27-before-README.md)，其中人员、页面数量或旧定位不得覆盖最新维护要求。
