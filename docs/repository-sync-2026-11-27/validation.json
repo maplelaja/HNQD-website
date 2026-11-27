@@ -21,5 +21,12 @@
   "runtimeDeployed": false,
   "github": "https://github.com/maplelaja/HNQD-website",
   "gitee": "https://gitee.com/SynergyConsulting/hnqd-website",
-  "remoteVerification": "Recorded after pushes in SEO.md"
+  "remoteVerification": {
+    "date": "2026-11-27",
+    "githubMain": "54e169894e96cb601907538d4aa1af815b2a80fa",
+    "giteeMain": "54e169894e96cb601907538d4aa1af815b2a80fa",
+    "equal": true,
+    "method": "git ls-remote; both pushes exit 0",
+    "note": "Evidence commit precedes this documentation-only follow-up."
+  }
 }
