@@ -32,8 +32,8 @@ node --test tests/*.test.mjs
 | [工作区归档](docs/workspace-history/README.md) | 补充审计报告、历史实施／验证脚本、JSON证据与截图；保留原始运行环境说明 |
 | [内容来源](docs/content-sources/README.md) | 已发布越南语指南的输入稿件；当前构建使用content中的审定导入结果 |
 
-最后一次律所网站发布为2026-11-25 P2批次，运行源码28ddbb6，Cloudflare版本a28a83a6-9a12-4273-8a33-4cbcbc1be8f5；详细检查范围见[验收记录](docs/seo-validation-2026-11-25-p2.json)。2026-11-27本次工作只整理仓库和文档，不重新部署网站。
+最新律所网站发布为2026-12-03越南语编辑器批次，运行源码9b04633，Cloudflare版本57a0d52c-d74c-4a80-b499-b6a52d46bd65。构建、TypeScript、47项回归及浏览器流程检查通过；[正式域名验收](docs/vnwriter-production-validation-2026-12-03.json)确认新账号登录、语言权限和公开入口正常，没有向生产添加测试文章。
 
-员工入口为/editor，说明见[员工动态发布指南](docs/员工动态发布指南.md)。员工稿件、照片和会话在D1数据库中，Git仓库不是数据库备份。密钥与本地.dev.vars、依赖缓存和构建产物不纳入同步。
+双语员工入口为/editor（editor账号）；越南语专用入口为/vi/editor（vnwriter账号）。支持导入、SEO建议、预览、发布和HTML／Markdown／JSON单篇导出。说明见[员工动态发布指南](docs/员工动态发布指南.md)及[越南语指南](docs/huong-dan-bien-tap-tieng-viet.md)。员工稿件、照片和会话在D1数据库中，Git仓库不是数据库备份。密钥与本地.dev.vars、依赖缓存和构建产物不纳入同步。
 
 个人网站vietnamlawyer.ai独立维护于[franc-liu-website](https://github.com/maplelaja/franc-liu-website)。本仓库的旧说明保存在[历史README](docs/history/2026-11-27-before-README.md)，其中人员、页面数量或旧定位不得覆盖最新维护要求。
