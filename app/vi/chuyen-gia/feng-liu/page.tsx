@@ -32,7 +32,6 @@ export default function FengLiuVietnamesePage() {
       name: "Franc Liu",
       alternateName: ["刘锋", "Luật sư Phong"],
       email: vietnameseContact.email,
-      telephone: vietnameseContact.telephone,
       jobTitle: "Luật sư thành viên cao cấp",
       image: "https://vietnamlawyers.ai/images/franc-liu-speaking.webp",
       alumniOf: [{ "@type": "CollegeOrUniversity", name: "Peking University" }, { "@type": "CollegeOrUniversity", name: "University of Southern California" }],

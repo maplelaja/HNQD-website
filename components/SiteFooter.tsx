@@ -50,8 +50,9 @@ export function SiteFooter() {
         <div>
           <p className="footer-title">{isVietnamese ? "Văn phòng Hà Nội" : "河内办公室"}</p>
           <address>{site.address}</address>
-          {isVietnamese && <p>{vietnameseContact.name}</p>}
+          {isVietnamese && <p>Email và Zalo: {vietnameseContact.name}</p>}
           <a href={`mailto:${email}`}>{email}</a>
+          {isVietnamese && <p>Điện thoại: {vietnameseContact.phoneName}</p>}
           <a href={`tel:${phone.replace(/\s/g, "")}`}>{phone}</a>
           {isVietnamese && <><Link prefetch={false} href="/vi/lien-he">Kết nối qua Zalo →</Link><Link prefetch={false} href="/vi/cam-nang-trung-quoc">Cẩm nang Trung Quốc cho người Việt →</Link></>}
         </div>

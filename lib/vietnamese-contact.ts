@@ -1,8 +1,9 @@
 export const vietnameseContact = {
   name: 'Luật sư Phong',
   email: 'Franc.f.LIU@gmail.com',
-  phone: '+84 396 317 185',
-  phoneLocal: '0396 317 185',
-  telephone: '+84396317185',
+  phoneName: 'Luật sư Trần Kim Lâm',
+  phone: '+84 978 764 010',
+  phoneLocal: '0978 764 010',
+  telephone: '+84978764010',
   zaloQr: '/images/franc-liu-zalo.png',
 };

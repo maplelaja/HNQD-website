@@ -19,7 +19,7 @@ export function FirmIdentity({ vietnamese = false }: { vietnamese?: boolean }) {
           <p>{vietnamese ? 'Tên tiếng Trung: 越南和义观达律师事务所' : site.name}</p>
           <h3>{vietnamese ? 'Văn phòng liên hệ tại Hà Nội' : '河内联络办公室'}</h3>
           <address>{site.address}</address>
-          <p><a href={`tel:${phone.replace(/\s/g, '')}`}>{phone}</a><br /><a href={`mailto:${email}`}>{email}</a></p>
+          <p>{vietnamese && `Điện thoại: ${vietnameseContact.phoneName} — `}<a href={`tel:${phone.replace(/\s/g, '')}`}>{phone}</a><br />{vietnamese && `Email: ${vietnameseContact.name} — `}<a href={`mailto:${email}`}>{email}</a></p>
           <h3>{vietnamese ? 'Thông tin cần đối chiếu' : '可以核对哪些事项'}</h3>
           <p>{vietnamese
             ? 'Trước khi ký hợp đồng, vui lòng xác định tên đơn vị ký kết, người phụ trách, phạm vi dịch vụ và điều kiện hành nghề phù hợp với công việc. Có thể liên hệ để đề nghị đối chiếu thông tin đăng ký của tổ chức và tư cách người thực hiện. Địa chỉ liên hệ ở trên phục vụ việc trao đổi và đặt lịch; thông tin đăng ký pháp lý cần đối chiếu với hồ sơ có hiệu lực của cơ quan có thẩm quyền.'

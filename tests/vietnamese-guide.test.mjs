@@ -44,7 +44,7 @@ test('all 27 Vietnamese articles render complete reader text, truthful metadata 
   if (!a.services.length) assert.match(html, /không có nghĩa công ty luật nhận mọi hồ sơ/);
   else assert.match(html, /Trao đổi nhu cầu pháp lý của doanh nghiệp/);
   assert.ok(schemas.some(s=>s['@type']==='BreadcrumbList'));
-  assert.ok(sitemap.includes(path));assert.ok(html.includes('tel:+84396317185'));assert.ok(html.includes('Franc.f.LIU@gmail.com'));
+  assert.ok(sitemap.includes(path));assert.ok(html.includes('tel:+84978764010'));assert.ok(html.includes('Franc.f.LIU@gmail.com'));
   for(const m of body.matchAll(/href="(\/vi\/[^"#]*)(#[^"]*)?"/g)){
    const target=await render(m[1]);assert.equal(target.status,200,`${path} -> ${m[1]}`);
    if(m[2])assert.ok(target.html.includes(`id="${m[2].slice(1)}"`));

@@ -71,7 +71,7 @@ test('different service intents do not claim to be translations; entity profiles
 });
 
 test('Vietnamese contact, Zalo and China network are localized',async()=>{
- for(const path of routes.filter(p=>p.startsWith('/vi'))){const html=await(await render(path)).text();assert.ok(html.includes('Franc.f.LIU@gmail.com'),path);assert.ok(html.includes('tel:+84396317185'),path);assert.ok(html.includes('Luật sư Phong'),path);assert.ok(!html.includes('chenjinlin001@126.com'),path);}
+ for(const path of routes.filter(p=>p.startsWith('/vi'))){const html=await(await render(path)).text();assert.ok(html.includes('Franc.f.LIU@gmail.com'),path);assert.ok(html.includes('tel:+84978764010'),path);assert.ok(html.includes('Luật sư Phong'),path);assert.ok(!html.includes('chenjinlin001@126.com'),path);}
  for(const path of ['/vi/lien-he','/vi/chuyen-gia/feng-liu'])assert.ok((await(await render(path)).text()).includes('/images/franc-liu-zalo.png'));
  for(const path of ['/vi','/vi/gioi-thieu'])assert.ok((await(await render(path)).text()).includes('gần 500 hãng luật hợp tác'));
  const chinese=await(await render('/contact')).text();assert.ok(chinese.includes('chenjinlin001@126.com'));assert.ok(chinese.includes('mailto:Franc.f.LIU@Gmail.com'));

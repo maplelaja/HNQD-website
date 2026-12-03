@@ -8,20 +8,20 @@ import './vi-contact.css';
 
 export const metadata: Metadata = pageMetadata("/vi/lien-he", {
   title: { absolute: "Liên hệ luật sư về giao dịch và tranh chấp tại Trung Quốc | HNQD" },
-  description: "Doanh nghiệp Việt Nam liên hệ Luật sư Phong bằng tiếng Việt qua email, điện thoại hoặc Zalo để trao đổi về hợp đồng, công nợ và tranh chấp với công ty Trung Quốc.",
+  description: "Doanh nghiệp Việt Nam cần luật sư Trung Quốc: gọi Luật sư Trần Kim Lâm, gửi email hoặc Zalo cho Luật sư Phong để trao đổi về hợp đồng, công nợ và tranh chấp.",
   alternates: { canonical: "/vi/lien-he", languages: { "zh-CN": "/contact", vi: "/vi/lien-he" } },
 });
 
 export default function VietnameseContactPage() {
   return <div lang="vi" className="vi-contact-page">
-    <JsonLd data={{'@context':'https://schema.org','@type':'ContactPage',url:'https://vietnamlawyers.ai/vi/lien-he',inLanguage:'vi',mainEntity:{'@type':'Person','@id':'https://vietnamlawyers.ai/professionals/feng-liu/#person',name:'Franc Liu',alternateName:'Luật sư Phong',email:contact.email,telephone:contact.telephone}}} />
+    <JsonLd data={{'@context':'https://schema.org','@type':'ContactPage',url:'https://vietnamlawyers.ai/vi/lien-he',inLanguage:'vi',mainEntity:[{'@type':'Person','@id':'https://vietnamlawyers.ai/professionals/chen-jinlin/#person',name:'Trần Kim Lâm',alternateName:'Chen Jinlin',telephone:contact.telephone},{'@type':'Person','@id':'https://vietnamlawyers.ai/professionals/feng-liu/#person',name:'Franc Liu',alternateName:'Luật sư Phong',email:contact.email}]}} />
     <section className="vi-contact-hero">
       <div className="container">
         <p className="eyebrow">LIÊN HỆ</p>
-        <h1>Liên hệ Luật sư Phong</h1>
-        <p className="vi-contact-hero__identity">Luật sư thành viên cao cấp · Franc Liu</p>
+        <h1>Liên hệ luật sư</h1>
+        <p className="vi-contact-hero__identity">Điện thoại: {contact.phoneName}. Email và Zalo: {contact.name} (Franc Liu).</p>
         <nav className="vi-contact-actions" aria-label="Cách liên hệ">
-          <a className="button button--dark" href={`tel:${contact.telephone}`}>Gọi {contact.phoneLocal}</a>
+          <a className="button button--dark" href={`tel:${contact.telephone}`}>Gọi Luật sư Trần Kim Lâm: {contact.phoneLocal}</a>
           <a className="button vi-contact-actions__secondary" href={`mailto:${contact.email}`}>Gửi email</a>
           <a className="button vi-contact-actions__secondary" href="#zalo-contact">Liên hệ qua Zalo</a>
         </nav>

@@ -59,11 +59,11 @@ export function PolicyPage({ kind, language }: { kind: PolicyKind; language: Pol
         <section aria-labelledby="policy-contact-title">
           <h2 id="policy-contact-title">{vi ? "Liên hệ về nội dung trang này" : "本页事项联系"}</h2>
           <p lang="vi">{site.vietnameseName}</p>
-          <p>{contact.name}</p>
+          {!vi && <p>{contact.name}</p>}
           <address>{site.address}</address>
           <ul>
-            <li><a href={`mailto:${contact.email}`}>{contact.email}</a></li>
-            <li><a href={`tel:${contact.phone.replace(/\s/g, "")}`}>{contact.phone}</a></li>
+            <li>{vi && `Email: ${vietnameseContact.name} — `}<a href={`mailto:${contact.email}`}>{contact.email}</a></li>
+            <li>{vi && `Điện thoại: ${vietnameseContact.phoneName} — `}<a href={`tel:${contact.phone.replace(/\s/g, "")}`}>{contact.phone}</a></li>
             <li><Link prefetch={false} href={vi ? "/vi/lien-he" : "/contact"}>{vi ? "Thông tin liên hệ và cách trao đổi ban đầu" : "联系方式与首次接洽说明"}</Link></li>
           </ul>
           <p><Link prefetch={false} href={policyPaths[relatedKind][language]}>{related.title}</Link></p>

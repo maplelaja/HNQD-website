@@ -90,7 +90,7 @@ test('Vietnamese titles specify China and a Chinese-only profile is labelled bef
 });
 
 test('contact actions precede office details and remain native links without requiring scripts', async () => {
-  for (const [route, phone, email] of [['/contact', '+84978764010', 'chenjinlin001@126.com'], ['/vi/lien-he', '+84396317185', 'Franc.f.LIU@gmail.com']]) {
+  for (const [route, phone, email] of [['/contact', '+84978764010', 'chenjinlin001@126.com'], ['/vi/lien-he', '+84978764010', 'Franc.f.LIU@gmail.com']]) {
     const { html } = await render(route);
     const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] || '';
     const phoneIndex = main.indexOf(`href="tel:${phone}"`);
@@ -102,4 +102,11 @@ test('contact actions precede office details and remain native links without req
   assert.match(vi, /href="#zalo-contact"/);
   assert.match(vi, /id="zalo-contact"/);
   assert.match(vi, /\/images\/franc-liu-zalo.png/);
+  const people = schemas(vi).find(s => s['@type'] === 'ContactPage').mainEntity;
+  assert.equal(people.find(p => p.name === 'Trần Kim Lâm').telephone, '+84978764010');
+  const liu = people.find(p => p.name === 'Franc Liu');
+  assert.equal(liu.email, 'Franc.f.LIU@gmail.com');
+  assert.equal(liu.telephone, undefined);
+  const profile = schemas((await render('/vi/chuyen-gia/feng-liu')).html).find(s => s['@type'] === 'ProfilePage');
+  assert.equal(profile.mainEntity.telephone, undefined);
 });
