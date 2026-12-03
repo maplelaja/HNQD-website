@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-03",
+  "environment": "isolated local SQLite; no production content written",
+  "login": true,
+  "txtImport": true,
+  "photoUpload": true,
+  "seoPreservesBody": true,
+  "preview": true,
+  "downloads": [
+    {
+      "format": "html",
+      "bytes": 9082
+    },
+    {
+      "format": "md",
+      "bytes": 761
+    },
+    {
+      "format": "json",
+      "bytes": 8680
+    }
+  ],
+  "offlineHtmlImage": true,
+  "publishUnpublish": true,
+  "logout": true,
+  "layouts": [
+    {
+      "width": 375,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "overflow": false
+    }
+  ],
+  "axeViolations": [],
+  "pageErrors": []
+}

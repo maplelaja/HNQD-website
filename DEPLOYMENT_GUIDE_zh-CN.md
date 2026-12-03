@@ -1,6 +1,6 @@
 # 律所网站构建、部署与维护
 
-更新日期：2026-11-27（Asia/Saigon）。生产站为https://vietnamlawyers.ai，实际托管为Cloudflare Worker hnqd-vietnam-law-firm；.openai/hosting.json中的Sites项目仅为历史记录，不是正式域名发布目标。
+更新日期：2026-12-03（Asia/Saigon）。生产站为https://vietnamlawyers.ai，实际托管为Cloudflare Worker hnqd-vietnam-law-firm；.openai/hosting.json中的Sites项目仅为历史记录，不是正式域名发布目标。
 
 ## 一、干净环境构建
 
@@ -24,10 +24,11 @@ node node_modules/wrangler/bin/wrangler.js deploy --config dist/server/wrangler.
 ## 三、数据库与员工账号
 
 - 当前D1绑定为EDITOR_DB，数据库hnqd-editor；结构迁移在migrations。员工稿件、压缩照片、草稿及会话不是源码文件。
-- 现有生产库不得重置。迁移前检查已应用状态，必要时按Cloudflare流程备份；迁移及恢复是独立运维动作。本次仓库同步不执行迁移、导出或恢复。
-- 密钥EDITOR_PASSWORD_HASH由部署环境提供，格式和算法见worker/editor.ts；使用随机盐PBKDF2，不能将密码、密钥或生产哈希写入Git。
+- 现有生产库不得重置。迁移前检查已应用状态，必要时按Cloudflare流程备份。2026-12-03的0002_editor_roles.sql只新增会话角色表，不修改文章或旧会话表。它兼容旧Worker，须先应用再部署新Worker；新代码保留没有角色记录的旧editor会话权限。当前迁移通过d1 execute --file执行，核对实际表结构，不假设d1_migrations记录完整。
+- 密钥EDITOR_PASSWORD_HASH用于editor，VNWRITER_PASSWORD_HASH用于vnwriter。格式和算法见worker/editor.ts，使用随机盐PBKDF2。管理员可从仓库根目录执行node scripts/set-editor-password.cjs vnwriter，按隐藏输入提示设置；editor替换参数即修改原账号。不能将密码、密钥或生产哈希写入Git或命令行参数。
 - 本地.dev.vars仅用于开发并被忽略。云端凭据、D1实际内容需要管理员单独移交；复制Git仓库不会复制员工密码或已发布动态。
 - 员工使用方式见[员工动态发布指南](docs/员工动态发布指南.md)。
+- 越南语入口/vi/editor，越南语指南见[Hướng dẫn biên tập](docs/huong-dan-bien-tap-tieng-viet.md)。后台单篇导出是当前草稿的HTML／Markdown／JSON，不替代D1完整备份。vnwriter权限覆盖所有动态栏目的越南语稿件，不是仅本人创建的稿件。
 
 ## 四、发布验收
 

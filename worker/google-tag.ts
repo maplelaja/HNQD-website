@@ -5,7 +5,7 @@ export const googleTagHead = `<script id="hnqd-google-tag" async fetchpriority="
 
 export async function withGoogleTag(response: Response, request: Request): Promise<Response> {
   const path = new URL(request.url).pathname;
-  if (path === '/editor' || path.startsWith('/editor/') || response.status !== 200 || !response.headers.get('content-type')?.includes('text/html')) return response;
+  if (path === '/vi/editor' || path.startsWith('/vi/editor/') || path === '/editor' || path.startsWith('/editor/') || response.status !== 200 || !response.headers.get('content-type')?.includes('text/html')) return response;
   const headers = new Headers(response.headers);
   headers.delete('Content-Length');
   headers.delete('ETag');
