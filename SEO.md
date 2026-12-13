@@ -1,6 +1,6 @@
 # vietnamlawyers.ai 与 vietnamlawyer.ai：SEO / GEO 实施记录与可复用流程
 
-更新日期：2026-11-27（Asia/Saigon）
+更新日期：2026-12-13（Asia/Saigon）
 正式网站：[vietnamlawyers.ai](https://vietnamlawyers.ai/)  
 用途：汇总截至目前有记录支持的 SEO、GEO、内容发现、双语体验与相关技术优化，供后续维护和提炼技能使用。本文是实施台账与经验材料，尚未创建或安装技能。
 
@@ -709,3 +709,30 @@ SEO skill准备：固定采用“域名—语言—客户—需求—价值主�
 - 可复用SEO维护规则：共享联系配置变化时必须检查每个显示位置及Person／ContactPage身份归属；电话、邮箱、即时通讯可以由不同人员负责，不得把多个渠道机械挂在同一人物名下。发布与双平台同步结果随后补记。
 
 发布验收：源码6cffa32已部署至正式域名，Cloudflare版本ec8737fa-38dd-48c4-be82-317ac361e55b。正式站7个重点越南语页面的新电话、刘锋邮箱、旧号码移除及ContactPage人物归属检查通过；375／768／1440宽度布局正常，刘锋Zalo二维码原地址返回200。首次浏览器检查出现一个动态模块下载失败；单独核对该资源返回200后，在全新浏览器中复验通过，无页面脚本异常。证据见[正式站联系信息验收](docs/vi-contact-production-2026-12-03.json)。两份工作目录Markdown已与仓库副本进行UTF-8及逐字节一致性检查；含密码的Excel仍仅保存在本地，未进入本次提交。
+
+## 2026-12-13 律所网站 A7s 接入与验收
+
+**网站已上线，A7s 后台待登录。** 代码提交 f47bdd6，Cloudflare 版本 8303a6b0-d4c4-419f-90d7-a8ee7b488631。依据 [A7s 站点配置](https://a7s.ai/agent.md?site=s_4xqxo0b2)、[Cloudflare Worker 示例](https://a7s.ai/docs/server-side.md)及 [GA4 并行核对说明](https://a7s.ai/docs/migrate/google-analytics.md)实施。个人站未改动。
+
+- 本站使用 Next.js App Router、vinext 和 Cloudflare Workers。worker/google-tag.ts 在正式域名公开 HTML 的共用 head 中保留原 GTM 顺序，追加队列与延迟加载的隐私脚本，覆盖中越页面及 D1 已发布动态。启用标准网址过滤、滚动深度和外链点击。浏览器自动统计页面访问，不额外监听路由。编辑后台、预览、错误页与非 HTML 响应不注入。
+- worker/security.ts 只在报告模式的 script-src 和 connect-src 中添加 A7s 来源，原强制策略及编辑端策略保持不变。未更改 Google 容器、AdSense、Cloudflare 统计或同意设置。标准配置可在 localStorage 保存访客标识。lib/site-policies.ts、components/PolicyPage.tsx 和 app/sitemap.ts 同步中越隐私说明与更新日期。
+- worker/index.ts 和 worker/a7s.ts 按 Worker 模板处理自动请求。仅当服务器已配置 A7S_SECRET_KEY 且存在 Cloudflare 请求信息及可信客户端地址时才在后台发送，超时五秒。限正式域名公开成功文档及 robots.txt、sitemap.xml、llms.txt，动态路径分组，移除查询、片段及来源网址。没有支付流程，不采集收入。
+- 本地 TypeScript、构建及 50 项测试通过。tests/google-tag-keywords.test.mjs 检查站点地图共 155 页的脚本顺序及唯一性，tests/a7s.test.mjs 覆盖动态、后台、爬虫过滤、脱敏和中越咨询入口。隔离浏览器核验路由跳转、外链、滚动、UTM 保留、广告点击标识过滤及请求不带 Referer。用实际隐私脚本模拟 19 个按钮点击，分别收到 4、3、12 个对应事件，每次只有一个事件，未向生产后台发送模拟咨询。修改文件的 ESLint 通过，全仓仍有 149 个错误和 13 个警告，来自未改动文件。
+
+### 上线验收及待办
+
+1. [正式域名验收记录](docs/a7s-production-2026-12-13.json)覆盖 13 个页面，全部返回 200。11 个公开页面各有一组 A7s 脚本，GTM 和报告模式策略检查通过。两个编辑入口没有 A7s。中越首页、服务、联系页合计 19 个事件入口，越南语律师个人页复用联系卡片但不触发本次事件。
+2. Cloudflare 仅核对密钥名称，尚未配置 A7S_SECRET_KEY，服务端上报保持关闭。需通过 Worker 的加密设置配置后使用测试爬虫核对 AI 面板。外部同意管理和 A7s 实际入库待登录核实，需分别验证拒绝和允许状态并使用 Verify live site 确认正常访客及三类事件。不要将姓名、联系方式或案情写入网址、UTM 或事件属性。
+3. 有可用数据时，可从 Settings → Import history 导入 GA4，截止日避开已采集日期。Search Console 可在 Integrations 连接。此次未导入或更改后台设置。
+
+### 已批准的三类事件与两个漏斗
+
+用户已批准下列三个事件和中越两个漏斗，并指定先上线网站、稍后登录 A7s。三个事件已由 lib/a7s-events.ts 生成声明式属性，不添加手动页面访问或额外点击监听。属性只使用预定义类别。点击反映联系意向，无法证明已通话、发送邮件或完成委托。
+
+| 事件 | 位置与触发动作 | 属性 |
+| --- | --- | --- |
+| home_contact_click | app/page.tsx 的 Home 和 app/vi/page.tsx 的 VietnameseHomePage 中点击联系按钮 | language、placement |
+| service_contact_click | app/services/page.tsx 的 ServicesPage 和 app/vi/dich-vu/page.tsx 的 VietnameseServicesPage 中点击联系按钮 | language、placement |
+| contact_click | app/contact/page.tsx 的 ContactPage 和 app/vi/lien-he/page.tsx 的 VietnameseContactPage 中点击电话、邮件或 Zalo 入口 | language、channel、purpose |
+
+**两个漏斗尚未在后台保存。** 登录有管理权限的账号后，先检查是否重名及可用配额，再打开[中文咨询漏斗](https://a7s.ai/dashboard#new-funnel?site=s_4xqxo0b2&name=Chinese%20business%20enquiries&step=page%3A%2F&step=page%3A%2Fcontact&step=event%3Acontact_click)（/ → /contact → contact_click）和[越南语咨询漏斗](https://a7s.ai/dashboard#new-funnel?site=s_4xqxo0b2&name=Vietnamese%20business%20enquiries&step=page%3A%2Fvi&step=page%3A%2Fvi%2Flien-he&step=event%3Acontact_click)（/vi → /vi/lien-he → contact_click）。保存后核对各自的三步顺序及站点。若配额只够一个，优先中文，保留越南语预填链接，不自动升级付费。

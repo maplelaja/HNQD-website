@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-13",
+  "origin": "https://vietnamlawyers.ai",
+  "source": "f47bdd6a6d577ffb6b190c593d423b9ea0ebcd7e",
+  "workerVersion": "8303a6b0-d4c4-419f-90d7-a8ee7b488631",
+  "checks": [
+    "HTTP status",
+    "single ordered A7s head pair on public pages",
+    "GTM on public pages",
+    "report-only CSP source",
+    "no A7s in editor",
+    "privacy disclosure",
+    "approved categorical event attributes"
+  ],
+  "method": "GET response inspection. No synthetic leads submitted. A7s dashboard receipt unverified.",
+  "pages": [
+    {"path":"/","status":200,"tags":1,"actions":2,"event":"home_contact_click"},
+    {"path":"/vi","status":200,"tags":1,"actions":2,"event":"home_contact_click"},
+    {"path":"/services","status":200,"tags":1,"actions":2,"event":"service_contact_click"},
+    {"path":"/vi/dich-vu","status":200,"tags":1,"actions":1,"event":"service_contact_click"},
+    {"path":"/contact","status":200,"tags":1,"actions":6,"event":"contact_click"},
+    {"path":"/vi/lien-he","status":200,"tags":1,"actions":6,"event":"contact_click"},
+    {"path":"/privacy","status":200,"tags":1,"actions":0,"event":null},
+    {"path":"/vi/chinh-sach-bao-mat","status":200,"tags":1,"actions":0,"event":null},
+    {"path":"/news","status":200,"tags":1,"actions":0,"event":null},
+    {"path":"/vi/tin-tuc","status":200,"tags":1,"actions":0,"event":null},
+    {"path":"/editor","status":200,"tags":0,"actions":0,"event":null},
+    {"path":"/vi/editor","status":200,"tags":0,"actions":0,"event":null},
+    {"path":"/vi/chuyen-gia/feng-liu","status":200,"tags":1,"actions":0,"event":null}
+  ]
+}
