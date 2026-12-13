@@ -5,8 +5,10 @@ import { canonicalRedirect, secureResponse } from "./security";
 import { languageRedirect, languageResponse } from "./language";
 import { editorRoutes, appendNewsSitemap, type EditorEnv } from "./editor";
 import { withGoogleTag } from "./google-tag";
+import { reportCrawler } from "./a7s";
 
 interface Env extends EditorEnv {
+  A7S_SECRET_KEY?: string;
   ASSETS: Fetcher;
   IMAGES: {
     input(stream: ReadableStream): {
@@ -28,7 +30,7 @@ interface ExecutionContext {
 // dangerouslyAllowSVG: true in next.config.js and uncomment below:
 // const imageConfig: ImageConfig = { dangerouslyAllowSVG: true };
 
-const worker = {
+const router = {
   async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
     const redirect = canonicalRedirect(request);
@@ -67,6 +69,14 @@ const worker = {
     let response = await handler.fetch(new Request(request, { headers: localeHeaders }), env, ctx);
     if (url.pathname === '/sitemap.xml') response = await appendNewsSitemap(response, env);
     return secureResponse(await withGoogleTag(languageResponse(response, request), request), request);
+  },
+};
+
+const worker = {
+  async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
+    const response = await router.fetch(request, env, ctx);
+    if (env.A7S_SECRET_KEY) reportCrawler(request, response, env.A7S_SECRET_KEY, ctx);
+    return response;
   },
 };
 

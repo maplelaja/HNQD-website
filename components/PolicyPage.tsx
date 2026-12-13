@@ -4,11 +4,12 @@ import { PageHero } from "@/components/PageHero";
 import { SITE_ORIGIN } from "@/lib/seo";
 import { site } from "@/lib/site";
 import { vietnameseContact } from "@/lib/vietnamese-contact";
-import { policyPaths, policyUpdatedOn, sitePolicy, type PolicyKind, type PolicyLanguage } from "@/lib/site-policies";
+import { policyPaths, policyUpdatedOn, privacyUpdatedOn, sitePolicy, type PolicyKind, type PolicyLanguage } from "@/lib/site-policies";
 
 export function PolicyPage({ kind, language }: { kind: PolicyKind; language: PolicyLanguage }) {
   const vi = language === "vi";
   const document = sitePolicy(kind, language);
+  const updatedOn = kind === "privacy" ? privacyUpdatedOn : policyUpdatedOn;
   const path = policyPaths[kind][language];
   const home = vi ? "/vi" : "/";
   const contact = vi ? vietnameseContact : { name: "陈金林律师", email: site.email, phone: site.phoneVietnam };
@@ -21,7 +22,7 @@ export function PolicyPage({ kind, language }: { kind: PolicyKind; language: Pol
       {
         "@context": "https://schema.org", "@type": "WebPage", "@id": `${SITE_ORIGIN}${path}#webpage`,
         url: `${SITE_ORIGIN}${path}`, name: document.title, description: document.description,
-        inLanguage: vi ? "vi" : "zh-CN", datePublished: policyUpdatedOn, dateModified: policyUpdatedOn,
+        inLanguage: vi ? "vi" : "zh-CN", datePublished: policyUpdatedOn, dateModified: updatedOn,
         publisher: { "@id": `${SITE_ORIGIN}/#organization`, "@type": "Organization", name: site.vietnameseName },
       },
       {
@@ -36,7 +37,7 @@ export function PolicyPage({ kind, language }: { kind: PolicyKind; language: Pol
       meta={vi ? "Cập nhật: 22/11/2026" : "更新日期：2026年11月22日"} />
     <article className="article-shell">
       <div className="article-meta">
-        <div><span>{vi ? "Cập nhật trang" : "页面更新"}</span><strong>{policyUpdatedOn}</strong></div>
+        <div><span>{vi ? "Cập nhật trang" : "页面更新"}</span><strong>{updatedOn}</strong></div>
         <div><span>{vi ? "Loại nội dung" : "内容类型"}</span><strong>{vi ? "Thông tin website" : "网站信息"}</strong></div>
       </div>
       <div className="article-body">

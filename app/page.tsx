@@ -1,3 +1,4 @@
+import { consultationLink } from "@/lib/a7s-events";
 import { SiteImage } from "@/components/SiteImage";
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
@@ -92,7 +93,7 @@ export default function Home() {
               面向在越南经营的中国公司和中国企业家，我们协助处理投资设立、合同交易、劳动用工、合规经营、融资担保与争议解决。由理解中国企业的中方律师与越南律师协同，衔接企业决策与本地执行。
             </p>
             <div className="hero-actions">
-              <Link className="button button--gold" href="/contact">
+              <Link className="button button--gold" href="/contact" {...consultationLink('home', 'zh', 'hero')}>
                 预约事项研判 <span aria-hidden="true">↗</span>
               </Link>
               <Link className="text-link" href="/services">
@@ -263,7 +264,7 @@ export default function Home() {
             <p>
               告诉我们企业所处阶段、商业目标与关键时间节点。首次联系请勿提交机密信息或附件。
             </p>
-            <Link className="button button--gold" href="/contact">
+            <Link className="button button--gold" href="/contact" {...consultationLink('home', 'zh', 'closing')}>
               发起事项研判 <span aria-hidden="true">↗</span>
             </Link>
           </div>

@@ -9,6 +9,10 @@ test('Google tag is early, once, and language keywords remain correct across exi
  for(const m of sitemap.matchAll(/<loc>(.*?)<\/loc>/g)){
  const p=new URL(m[1]).pathname,{status,html}=await render(p);assert.equal(status,200,p);const head=html.split('</head>')[0];assert.match(head,/<head><script id="hnqd-google-tag"/);assert.equal((head.match(/gtm\.js\?id=GTM-K68X9HM3/g)||[]).length,1,p);assert.match(head,/gtag\('js', new Date\(\)\)/);assert.match(head,new RegExp('name="keywords" content="[^"<>]*'+(p==='/vi'||p.startsWith('/vi/')?'luật sư Trung Quốc':'越南律师')));
  if(p==='/vi'||p.startsWith('/vi/'))assert.match(head,/bảo vệ quyền lợi tại Trung Quốc/);
+ assert.equal(html.split('https://a7s.ai/js/a7s-privacy.js').length, 2, p);
+ assert.equal(html.split('window.a7s=window.a7s||').length, 2, p);
+ assert.ok(head.includes('<script>window.a7s=window.a7s||function(){(window.a7s.q=window.a7s.q||[]).push(arguments)};</script><script defer data-site="s_4xqxo0b2" data-scroll-depth data-outbound-links data-url-privacy="standard" referrerpolicy="no-referrer" src="https://a7s.ai/js/a7s-privacy.js"></script>'), p);
+ if(['/privacy','/vi/chinh-sach-bao-mat'].includes(p)) assert.match(html,/A7s.{1,220}localStorage/);
  }
 });
 test('private editor, preview payloads, errors and non-HTML responses do not acquire tracking',async()=>{

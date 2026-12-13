@@ -1,3 +1,4 @@
+import { consultationLink } from "@/lib/a7s-events";
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -144,7 +145,7 @@ export default function ServicesPage() {
         <p>我们先明确总部和越南企业各自的目标、文件及责任，由中方律师与越南律师根据法律适用和执业条件协同。法律意见、财税专业工作和实际执行事项分别确定负责人及交付方式。</p>
         <h2>首次联系需要提供什么？</h2>
         <p>先提供公司名称、所在城市、业务类型、事项概况和关键时间节点。正式接收机密材料前，需完成利益冲突审查并确认接收方式及服务范围。</p>
-        <Link className="button button--dark" href="/contact">联系在越南的企业法律服务团队 →</Link>
+        <Link className="button button--dark" href="/contact" {...consultationLink('service', 'zh', 'content')}>联系在越南的企业法律服务团队 →</Link>
       </div></section>
       <section className="cta-band">
         <div className="container cta-band__inner">
@@ -156,7 +157,7 @@ export default function ServicesPage() {
             <p>
               每项服务均须根据具体事实、届时有效的越南法律及主管机关实践确定范围和交付方式。本所仅提供法律服务；证券、投资、保险或融资产品的选择和推介不属于本网站服务内容，也不构成个性化投资建议。
             </p>
-            <Link className="button button--gold" href="/contact">
+            <Link className="button button--gold" href="/contact" {...consultationLink('service', 'zh', 'closing')}>
               联系项目团队 <span aria-hidden="true">↗</span>
             </Link>
           </div>

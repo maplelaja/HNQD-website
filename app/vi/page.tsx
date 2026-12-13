@@ -1,3 +1,4 @@
+import { consultationLink } from "@/lib/a7s-events";
 import { SiteImage } from "@/components/SiteImage";
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
@@ -55,7 +56,7 @@ export default function VietnameseHomePage() {
             <h1>Luật sư Trung Quốc cho doanh nghiệp và doanh nhân Việt Nam.</h1>
             <div className="vi-business-actions">
               <a className="button button--gold" href="#business-start">Chọn nhu cầu <span aria-hidden="true">↓</span></a>
-              <Link className="button button--outline-light" href="/vi/lien-he">Liên hệ Luật sư Phong <span aria-hidden="true">↗</span></Link>
+              <Link className="button button--outline-light" href="/vi/lien-he" {...consultationLink('home', 'vi', 'hero')}>Liên hệ Luật sư Phong <span aria-hidden="true">↗</span></Link>
             </div>
             <p className="language-hero__lead">
               Trao đổi ban đầu bằng tiếng Việt về đối tác, hợp đồng, tiền hàng và tranh chấp tại Trung Quốc. Chúng tôi hỗ trợ làm rõ vấn đề và phối hợp luật sư có đủ điều kiện theo từng vụ việc.
@@ -125,7 +126,7 @@ export default function VietnameseHomePage() {
         </ol>
         <h2>Ai thực hiện công việc tại Trung Quốc?</h2><p>{chinaServiceBoundary}</p>
         <p>Trao đổi ban đầu chưa tạo thành quan hệ luật sư – khách hàng. Khả năng tiếp nhận và kết quả phụ thuộc vào vụ việc; không có cam kết thu hồi công nợ hoặc kết quả tranh chấp trước khi đánh giá.</p>
-        <Link className="button button--dark" href="/vi/lien-he">Trao đổi bằng tiếng Việt với Luật sư Phong →</Link>
+        <Link className="button button--dark" href="/vi/lien-he" {...consultationLink('home', 'vi', 'closing')}>Trao đổi bằng tiếng Việt với Luật sư Phong →</Link>
       </div></section>
       <div className="vi-general-reading"><section className="content-section"><div className="container audience-content"><h2>Bảo vệ quyền lợi tại Trung Quốc</h2><p>Doanh nghiệp Việt Nam cần luật sư Trung Quốc có thể trao đổi bằng tiếng Việt về hợp đồng, công nợ và tranh chấp. Việc bảo vệ quyền và lợi ích hợp pháp tại Trung Quốc cần được đánh giá theo hồ sơ, thời hạn và thẩm quyền của luật sư thực hiện.</p><Link href="/vi/dich-vu">Tìm hiểu phạm vi hỗ trợ pháp lý</Link></div></section>
       <WorkPermitTeaser /><VietnameseGuideTeaser /></div>

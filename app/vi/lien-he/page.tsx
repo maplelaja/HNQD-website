@@ -1,3 +1,4 @@
+import { contactAction } from "@/lib/a7s-events";
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { site } from "@/lib/site";
@@ -21,9 +22,9 @@ export default function VietnameseContactPage() {
         <h1>Liên hệ luật sư</h1>
         <p className="vi-contact-hero__identity">Điện thoại: {contact.phoneName}. Email và Zalo: {contact.name} (Franc Liu).</p>
         <nav className="vi-contact-actions" aria-label="Cách liên hệ">
-          <a className="button button--dark" href={`tel:${contact.telephone}`}>Gọi Luật sư Trần Kim Lâm: {contact.phoneLocal}</a>
-          <a className="button vi-contact-actions__secondary" href={`mailto:${contact.email}`}>Gửi email</a>
-          <a className="button vi-contact-actions__secondary" href="#zalo-contact">Liên hệ qua Zalo</a>
+          <a {...contactAction('vi', 'phone')} className="button button--dark" href={`tel:${contact.telephone}`}>Gọi Luật sư Trần Kim Lâm: {contact.phoneLocal}</a>
+          <a {...contactAction('vi', 'email')} className="button vi-contact-actions__secondary" href={`mailto:${contact.email}`}>Gửi email</a>
+          <a {...contactAction('vi', 'zalo')} className="button vi-contact-actions__secondary" href="#zalo-contact">Liên hệ qua Zalo</a>
         </nav>
         <p className="vi-contact-hero__lead">Doanh nghiệp và doanh nhân Việt Nam có thể trao đổi bằng tiếng Việt về hợp đồng, công nợ, hàng hóa hoặc tranh chấp với công ty Trung Quốc.</p>
         <p className="vi-contact-hero__notice">Lần liên hệ đầu chỉ cần mô tả ngắn; chưa gửi hồ sơ mật hoặc dữ liệu cá nhân nhạy cảm.</p>
@@ -33,7 +34,7 @@ export default function VietnameseContactPage() {
       <div className="container content-grid">
         <div className="content-grid__aside"><p className="eyebrow">VĂN PHÒNG HÀ NỘI</p><h2>{site.address}</h2></div>
         <div className="content-grid__body">
-          <div id="zalo-contact" className="vi-contact-details" tabIndex={-1}><VietnameseContact /></div>
+          <div id="zalo-contact" className="vi-contact-details" tabIndex={-1}><VietnameseContact trackContact /></div>
           <p>Vui lòng giới thiệu doanh nghiệp, loại vấn đề, địa điểm và thời hạn cần hỗ trợ. Không gửi tài liệu mật hoặc dữ liệu cá nhân nhạy cảm trước khi thống nhất quy trình tiếp nhận.</p>
           <h2>Trước khi bắt đầu dịch vụ</h2>
           <ol><li>Kiểm tra xung đột lợi ích.</li><li>Xác định phạm vi công việc.</li><li>Ký hợp đồng bằng văn bản.</li></ol>
