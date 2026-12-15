@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
+import { reflectionPairs } from "@/lib/reflection-paths";
 import { languageNav, primaryNav, site, vietnamesePrimaryNav } from "@/lib/site";
 
 export function SiteHeader() {
@@ -11,6 +12,7 @@ export function SiteHeader() {
   useEffect(() => { if (menuRef.current) menuRef.current.open = false; }, [pathname]);
   const isVietnamese = pathname.startsWith("/vi");
   const pairs: Record<string,string> = {'/':'/vi','/about':'/vi/gioi-thieu','/services':'/vi/dich-vu','/team':'/vi/doi-ngu','/insights':'/vi/goc-nhin','/contact':'/vi/lien-he','/credentials':'/vi/thong-tin-phap-ly','/privacy':'/vi/chinh-sach-bao-mat','/terms':'/vi/dieu-khoan-su-dung','/professionals/chen-jinlin':'/vi/chuyen-gia/chen-jinlin','/professionals/feng-liu':'/vi/chuyen-gia/feng-liu'};
+  Object.assign(pairs, reflectionPairs);
   const chinesePath = isVietnamese ? Object.keys(pairs).find(key=>pairs[key]===pathname) || '/' : pathname;
   // Full document navigation lets the server remember an explicit choice, even without JS.
   const languageHref = (href:string) => `${href === '/vi' ? pairs[chinesePath] || '/vi' : chinesePath}?lang=${href === '/vi' ? 'vi' : 'zh'}`;

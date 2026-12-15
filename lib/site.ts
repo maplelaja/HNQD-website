@@ -17,6 +17,7 @@ export const primaryNav = [
   { href: "/services", label: "专业服务" },
   { href: "/team", label: "专业人士" },
   { href: "/insights", label: "洞察" },
+  { href: "/reflections", label: "随感" },
   { href: "/contact", label: "联系" },
 ];
 
@@ -25,6 +26,7 @@ export const vietnamesePrimaryNav = [
   { href: "/vi/dich-vu", label: "Dịch vụ" },
   { href: "/vi/doi-ngu", label: "Đội ngũ" },
   { href: "/vi/goc-nhin", label: "Góc nhìn" },
+  { href: "/vi/tan-van", label: "Tản văn" },
   { href: "/vi/lien-he", label: "Liên hệ" },
 ];
 

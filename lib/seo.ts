@@ -1,10 +1,12 @@
 import shareImage from "@/lib/share-image.json";
+import { reflectionPairs } from "@/lib/reflection-paths";
 import type { Metadata } from "next";
 
 export const SITE_ORIGIN = "https://vietnamlawyers.ai";
 // Only pages about the same entity/content are language alternatives.
 // The two service hubs, insight hubs and contact journeys serve different needs.
 export const equivalentPages: Record<string, string> = {
+  ...reflectionPairs,
   "/credentials": "/vi/thong-tin-phap-ly",
   "/about": "/vi/gioi-thieu",
   "/team": "/vi/doi-ngu",

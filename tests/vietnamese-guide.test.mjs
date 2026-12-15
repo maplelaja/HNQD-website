@@ -66,6 +66,6 @@ test('guide hub and existing customer journeys make articles discoverable and se
   assert.ok(s.html.includes(`${guide.basePath}/${a.slug}`),`Backlink from ${service} to ${a.id}`);
  }
  const map=(await render('/sitemap.xml')).html;
- assert.equal((map.match(/<loc>/g)||[]).length,155);
+ assert.equal((map.match(/<loc>/g)||[]).length,159);
  assert.doesNotMatch(map,/\.md<|bilingual|ZH_REVIEW/);
 });
