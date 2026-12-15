@@ -26,7 +26,8 @@
 .essay img, .essay-preview img { width:100%; height:auto; }
 .essay-body, .essay nav { max-width:43rem; margin:clamp(2rem,5vw,3.75rem) auto 0; }
 .essay-body { font-size:clamp(1.0625rem,1.8vw,1.1875rem); line-height:2; }
-.essay:lang(vi) .essay-body { font-family:Georgia,serif; font-size:1.25rem; line-height:1.8; }
+.essay:lang(vi), .essay-index:lang(vi) { --serif: "Times New Roman", serif; text-rendering:auto; }
+.essay:lang(vi) .essay-body { font-family:var(--serif); font-size:1.25rem; line-height:1.8; }
 .essay-body p + p { margin-top:1.2em; }
 .essay-body h2 { font-size:1.6rem; margin-block:2.5em 1em; }
 .essay-body h3 { font-size:1.35rem; margin-block:1.8em .9em; color:var(--jade); }
