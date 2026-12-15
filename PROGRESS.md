@@ -1,5 +1,9 @@
 # Progress
 
+## 2026-12-15 — Bilingual reflections
+
+Based on ea9413f. Added bilingual navigation, separate collection and essay pages, article-level language switching, social images, sitemap entries and regression checks. Released and verified hearing first (241673b), then dirty-work (6a664f0). Matched both Chinese texts to their source Markdown and kept the two translations aligned by section. Switched Vietnamese prose to Times New Roman after mobile review of diacritics.
+
 ## 当前交付状态 — 2026-11-27
 
 律所最后发布源码为28ddbb6，Cloudflare版本a28a83a6-9a12-4273-8a33-4cbcbc1be8f5（2026-11-25）；77篇中文连载标题／目录、27篇越南语指南分流、4个服务页交付边界已上线，46项回归、157页SEO及11页×4宽度验收见[SEO.md](SEO.md)。2026-11-26更新的是个人站发布基线和两站定位文档；2026-11-27补齐律所仓库文档、历史验证脚本与内容输入，不重新部署律所网站。

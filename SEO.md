@@ -1,8 +1,16 @@
 # vietnamlawyers.ai 与 vietnamlawyer.ai：SEO / GEO 实施记录与可复用流程
 
-更新日期：2026-12-13（Asia/Saigon）
+更新日期：2026-12-15（Asia/Saigon）
 正式网站：[vietnamlawyers.ai](https://vietnamlawyers.ai/)  
 用途：汇总截至目前有记录支持的 SEO、GEO、内容发现、双语体验与相关技术优化，供后续维护和提炼技能使用。本文是实施台账与经验材料，尚未创建或安装技能。
+
+## 2026-12-15 — 随感 / Tản văn
+
+- Independent personal essays on the firm site, not a legal advisory series. The approved byline 栏杆拍遍 appears on both translations and originals. Verbatim originals checked against the supplied Markdown; cover art generated for each essay, distributed as 640px and 1440px WebP. No inferred author identity.
+- Published 241673b first at [随感](https://vietnamlawyers.ai/reflections) and [Tản văn](https://vietnamlawyers.ai/vi/tan-van), slug hearing. Verified on the formal domain before adding dirty-work in 6a664f0. Cloudflare versions and prior production baseline: [STATUS.md](STATUS.md).
+- Both builds and TypeScript checks passed, 51/51 tests per release. The static route baseline is now 161 excluding dynamic news. Formal-domain tests verified both indexes and all four full texts, bylines, reciprocal links, canonical metadata, sitemap, illustration bytes and 404s. No claim of search indexing or traffic gains.
+- Browser review included 320, 390, 768, 1110 and 1440px widths. Mobile axe checks on the six pages reported no violations; the existing Vietnamese footer brand link was flagged for manual review (link-in-text-block). No claim of full accessibility certification.
+- On this Windows checkout npm 11.4.2 rejected npm ci for missing optional emnapi entries. Local npm install --no-save populated the environment without modifying manifests or the lockfile. No database or credentials changes.
 
 ## 1. 使用方式与状态口径
 

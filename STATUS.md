@@ -1,5 +1,9 @@
 # Status
 
+## 2026-12-15 — Bilingual reflections
+
+Cloudflare Worker hnqd-vietnam-law-firm: initial 8303a6b0-d4c4-419f-90d7-a8ee7b488631, first release 5cf58335-c737-4d66-bab7-60259158ff7e, second release cef7b81d-9f17-4062-91ab-fe195db7c532. See SEO.md for production checks. No editor or database changes.
+
 ## 当前交付状态 — 2026-11-27
 
 律所最后发布源码为28ddbb6，Cloudflare版本a28a83a6-9a12-4273-8a33-4cbcbc1be8f5（2026-11-25）；77篇中文连载标题／目录、27篇越南语指南分流、4个服务页交付边界已上线，46项回归、157页SEO及11页×4宽度验收见[SEO.md](SEO.md)。2026-11-26更新的是个人站发布基线和两站定位文档；2026-11-27补齐律所仓库文档、历史验证脚本与内容输入，不重新部署律所网站。
