@@ -1,8 +1,14 @@
 # vietnamlawyers.ai 与 vietnamlawyer.ai：SEO / GEO 实施记录与可复用流程
 
-更新日期：2026-12-15（Asia/Saigon）
+更新日期：2026-12-18（Asia/Saigon）
 正式网站：[vietnamlawyers.ai](https://vietnamlawyers.ai/)  
 用途：汇总截至目前有记录支持的 SEO、GEO、内容发现、双语体验与相关技术优化，供后续维护和提炼技能使用。本文是实施台账与经验材料，尚未创建或安装技能。
+
+## 2026-12-18 — 律所网站 PVUV.ai 访问统计
+
+- 仅在 vietnamlawyers.ai 中越文公开 HTML 成功响应中加载一次延迟执行的 PVUV.ai 脚本（站点 GB4QpEHs），保留 GTM 与 A7s。编辑、预览、错误页和非 HTML 不注入。同步更新双语隐私说明及只报告的内容安全策略。
+- 代码版本 b76c39b；Cloudflare Worker hnqd-vietnam-law-firm 从 cef7b81d-9f17-4062-91ab-fe195db7c532 更新至 48238703-d6e1-4a43-80c6-9d0a1ca387d8。
+- 51 项测试和类型检查通过，覆盖站点地图 161 页。正式站抽查 12 个路径通过；Chrome 实测 / 与 /vi 的 f.js 返回 200，带指定站点编号的 POST 请求均返回 204。未核对 PVUV.ai 后台聚合报表。
 
 ## 2026-12-15 — 随感 / Tản văn
 
