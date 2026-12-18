@@ -9,7 +9,7 @@ const assets = {
   },
 };
 
-test('A7s shares the public news head and stays out of private and non-document responses', async () => {
+test('A7s and PVUV share the public news head and stay out of private and non-document responses', async () => {
   const html = '<html><head></head><body></body></html>';
   for (const path of ['/news/post', '/vi/tin-tuc/post', '/editor', '/vi/editor', '/editor/api/preview',
     '/vi/editor/preview', '/missing', '/contact.rsc', '/sitemap.xml', 'https://preview.example/']) {
@@ -19,7 +19,9 @@ test('A7s shares the public news head and stays out of private and non-document 
     const body = await result.text();
     if (path.endsWith('/post')) {
       assert.match(body, /<head><script id="hnqd-google-tag".*window\.a7s=.*a7s-privacy\.js"><\/script><\/head>/);
-    } else assert.doesNotMatch(body, /a7s/i, path);
+      assert.ok(body.includes('<script defer src="https://www.pvuv.ai/f.js" data-site="GB4QpEHs" data-api="https://in.pvuv.ai"></script>'), path);
+      assert.equal(body.split('https://www.pvuv.ai/f.js').length, 2, path);
+    } else assert.doesNotMatch(body, /a7s|pvuv|GB4QpEHs/i, path);
   }
 });
 
@@ -51,6 +53,9 @@ test('Cloudflare reporting runs in the background with masked URLs and fails saf
   assert.match(await res.text(), /a7s-privacy\.js/);
   assert.equal(res.headers.get('Content-Security-Policy'), "base-uri 'self'; object-src 'none'; frame-ancestors 'self'");
   assert.equal(res.headers.get('Content-Security-Policy-Report-Only').match(/https:\/\/a7s\.ai/g)?.length, 2);
+  const reportOnly = res.headers.get('Content-Security-Policy-Report-Only');
+  assert.ok(reportOnly.split(';').some(rule => rule.trim().startsWith('script-src ') && rule.includes('https://www.pvuv.ai')));
+  assert.ok(reportOnly.split(';').some(rule => rule.trim().startsWith('connect-src ') && rule.includes('https://in.pvuv.ai')));
   for (const path of ['/robots.txt', '/sitemap.xml', '/llms.txt']) await crawler(path);
   await Promise.all(pending);
   assert.deepEqual(sent.map(x => x.event.u), ['/insights/:slug', '/robots.txt', '/sitemap.xml', '/llms.txt'].map(path => origin + path));

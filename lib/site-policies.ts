@@ -18,7 +18,7 @@ export type PolicyDocument = {
 };
 
 export const policyUpdatedOn = "2026-11-25";
-export const privacyUpdatedOn = "2026-12-13";
+export const privacyUpdatedOn = "2026-12-18";
 export const policyPaths = {
   privacy: { zh: "/privacy", vi: "/vi/chinh-sach-bao-mat" },
   terms: { zh: "/terms", vi: "/vi/dieu-khoan-su-dung" },
@@ -50,6 +50,7 @@ const privacyZh: PolicyDocument = {
       id: "providers", title: "5. 托管、通信与外部链接",
       paragraphs: ["网站使用 Cloudflare 提供托管、内容传送与网络服务。Cloudflare 会为提供和保护这些服务处理请求技术信息；其全球网络及服务安排可能涉及您所在国家或地区以外的处理。相关服务商对数据的处理详见其隐私说明。", "正式网站还加载 Cloudflare Web Analytics 性能统计组件，用于了解页面访问和加载体验。它会处理页面地址、来源页面及浏览器性能指标。根据 Cloudflare 的产品说明，该统计组件不依赖 Cookie、localStorage 或 sessionStorage；这并不意味着访问网站时没有任何技术信息被处理，也不改变上述托管与网络处理说明。",
         "公开页面使用 A7s 统计访问、阅读深度和外链点击。浏览器可在本地存储（localStorage）中保存随机访客标识，您可通过浏览器清除或限制网站存储。统计数据可包括页面路径、推广参数、广告点击标记、来源网站及外链的域名和路径。启用服务器端统计后，网站还会向 A7s 发送疑似自动访问的 IP 地址、用户代理、访问时间、经过处理的公开路径和响应状态。员工编辑页面不加载 A7s。",
+        "公开页面使用 PVUV.ai 统计浏览量和访客数，并识别自动访问。浏览器可能向 PVUV.ai 发送页面地址、来源、设备信息、下载及外链点击等数据，并通过 Cookie 或本地存储保存访客和会话标识。您可以在浏览器设置中限制或清除这些数据。员工编辑和草稿预览页面不加载该脚本。",
         "邮件、电话及 Zalo 由您选用的通信服务提供支持；这些服务商可能依其规则处理通信及账户信息。网站展示 Zalo 联系二维码，打开图片本身不等于向 Zalo 发送咨询；您扫码或打开相应应用后，应同时查看该服务的隐私规则。", "文章中的官方法源、机构及其他外部链接在您点击后由相应网站提供。外部网站的数据处理受其自身规则约束。"],
       links: [{ href: "https://www.cloudflare.com/privacypolicy/", label: "Cloudflare 隐私政策" }, { href: "https://developers.cloudflare.com/speed/observatory/rum-beacon/", label: "Cloudflare 页面性能统计及隐私说明" }],
     },
@@ -102,6 +103,7 @@ const privacyVi: PolicyDocument = {
       id: "providers", title: "5. Lưu trữ, liên lạc và liên kết bên ngoài",
       paragraphs: ["Website sử dụng Cloudflare cho lưu trữ, truyền tải nội dung và dịch vụ mạng. Cloudflare xử lý thông tin kỹ thuật của yêu cầu để cung cấp và bảo vệ dịch vụ. Mạng lưới toàn cầu và cách tổ chức dịch vụ có thể dẫn đến việc xử lý ngoài quốc gia hoặc khu vực của bạn. Vui lòng xem chính sách của nhà cung cấp để biết cách họ xử lý dữ liệu.", "Website chính thức còn tải thành phần Cloudflare Web Analytics để tìm hiểu lượt truy cập và trải nghiệm tải trang. Thành phần này xử lý địa chỉ trang, trang giới thiệu và chỉ số hiệu suất của trình duyệt. Theo tài liệu sản phẩm Cloudflare, thành phần thống kê này không dựa vào Cookie, localStorage hoặc sessionStorage. Điều đó không có nghĩa là hoàn toàn không xử lý thông tin kỹ thuật khi truy cập và không thay đổi phần giải thích về lưu trữ, mạng ở trên.",
         "Các trang công khai dùng A7s để thống kê lượt truy cập, độ sâu cuộn trang và lượt nhấp vào liên kết ngoài. Trình duyệt có thể lưu một mã khách truy cập ngẫu nhiên trong localStorage. Bạn có thể xóa hoặc giới hạn dữ liệu lưu trữ trong cài đặt trình duyệt. Dữ liệu thống kê có thể gồm đường dẫn trang, tham số chiến dịch, dấu hiệu nhấp vào quảng cáo, trang giới thiệu, tên miền và đường dẫn của liên kết ngoài. Khi bật thống kê phía máy chủ, website còn gửi cho A7s địa chỉ IP, chuỗi nhận diện phần mềm truy cập (User-Agent), thời gian, đường dẫn công khai đã xử lý và mã trạng thái phản hồi của các lượt truy cập có dấu hiệu tự động. Trang biên tập nội bộ không tải A7s.",
+        "Các trang công khai sử dụng PVUV.ai để thống kê lượt xem trang, số người truy cập và nhận diện truy cập tự động. Trình duyệt có thể gửi cho PVUV.ai địa chỉ trang, nguồn truy cập, thông tin thiết bị, lượt tải tệp và lượt nhấp vào liên kết ngoài, đồng thời lưu mã nhận diện khách truy cập và phiên truy cập qua cookie hoặc bộ nhớ cục bộ. Bạn có thể hạn chế hoặc xóa dữ liệu này trong cài đặt trình duyệt. Trang biên tập và trang xem trước bản nháp không tải mã này.",
         "Email, điện thoại và Zalo được cung cấp qua các dịch vụ liên lạc mà bạn lựa chọn; các nhà cung cấp đó có thể xử lý thông tin liên lạc và tài khoản theo quy định riêng. Việc mở ảnh mã QR trên website chưa đồng nghĩa với gửi yêu cầu qua Zalo. Khi quét mã hoặc mở ứng dụng, bạn cần xem thêm quy tắc quyền riêng tư của dịch vụ đó.", "Các liên kết đến văn bản pháp luật, cơ quan hoặc website khác sẽ dẫn bạn đến dịch vụ tương ứng khi bấm vào. Việc xử lý dữ liệu trên các trang bên ngoài tuân theo quy tắc riêng của họ."],
       links: [{ href: "https://www.cloudflare.com/privacypolicy/", label: "Chính sách bảo mật của Cloudflare" }, { href: "https://developers.cloudflare.com/speed/observatory/rum-beacon/", label: "Thống kê hiệu suất trang và quyền riêng tư tại Cloudflare" }],
     },
